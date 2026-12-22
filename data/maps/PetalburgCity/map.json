@@ -243,15 +243,6 @@
     },
     {
       "type": "trigger",
-      "x": 15,
-      "y": 9,
-      "elevation": 0,
-      "var": "VAR_SPLIT1_STATE",
-      "var_value": "2",
-      "script": "PetalburgCity_EventScript_Split1Rival"
-    },
-    {
-      "type": "trigger",
       "x": 16,
       "y": 9,
       "elevation": 0,

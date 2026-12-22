@@ -605,3 +605,21 @@ PetalburgWoods_EventScript_Boy2_Text_GiftAfter:
 PetalburgWoods_EventScript_Boy2_Text_GiftDone:
 	.string "Some items are hidden on the ground.\n"
 	.string "Look carefully!$"
+
+@ ---- BOFA: new Split 2 trainer
+PetalburgWoods_EventScript_WoodsBugManiac::
+	trainerbattle_single TRAINER_WOODS_BUG_MANIAC, PetalburgWoods_Text_WoodsBugManiacIntro, PetalburgWoods_Text_WoodsBugManiacDefeat
+	msgbox PetalburgWoods_Text_WoodsBugManiacPost, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_Text_WoodsBugManiacIntro:
+	.string "Shh! You'll scare off the bugs!\n"
+	.string "…Oh, you want to battle? Fine!$"
+
+PetalburgWoods_Text_WoodsBugManiacDefeat:
+	.string "My bugs… squashed…$"
+
+PetalburgWoods_Text_WoodsBugManiacPost:
+	.string "LARVESTA turns into something\n"
+	.string "amazing someday. Just wait.$"
+

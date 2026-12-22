@@ -1705,7 +1705,8 @@ static inline bool32 IsRematchForbidden(s32 rematchTableId)
 
 static void SetRematchIdForTrainer(const struct RematchTrainer *table, u32 tableId)
 {
-#if FREE_MATCH_CALL == FALSE
+#define BOFA_NO_REMATCHES TRUE  // BOFA: no rematches; every fight is a hand-built team, no vanilla rollover teams
+#if FREE_MATCH_CALL == FALSE && BOFA_NO_REMATCHES == FALSE
     s32 i;
 
     for (i = 1; i < REMATCHES_COUNT; i++)

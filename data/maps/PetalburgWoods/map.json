@@ -221,6 +221,19 @@
       "trainer_sight_or_berry_tree_id": "BERRY_TREE_PETALBURG_WOODS_SITRUS",
       "script": "BerryTreeScript",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER",
+      "x": 16,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "PetalburgWoods_EventScript_WoodsBugManiac",
+      "flag": "0"
     }
   ],
   "warp_events": [

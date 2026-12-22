@@ -3,31 +3,84 @@
 #include "event_data.h"
 #include "caps.h"
 #include "pokemon.h"
+#include "constants/opponents.h"
 
+
+// BOFA hard level caps. Each cap is the ace level of the next "cap boss"; it lasts until any one of
+// that boss's flags is set (badge flag, or the trainer's defeated flag; the rival has one per
+// starter and per Brendan/May). See development_reports/Trainer_Redesign_Plan.md.
+#define BEAT(trainer) (TRAINER_FLAGS_START + (trainer))
+#define RIVAL(place) {BEAT(TRAINER_BRENDAN_##place##_TREECKO), BEAT(TRAINER_BRENDAN_##place##_TORCHIC), \
+                      BEAT(TRAINER_BRENDAN_##place##_MUDKIP), BEAT(TRAINER_MAY_##place##_TREECKO),     \
+                      BEAT(TRAINER_MAY_##place##_TORCHIC), BEAT(TRAINER_MAY_##place##_MUDKIP)}
+
+struct LevelCapStep
+{
+    u16 flags[6];   // the cap ends when any of these is set; unused slots are 0
+    u8 cap;
+};
+
+static const struct LevelCapStep sLevelCaps[] =
+{
+    // Split 1 - Norman
+    {RIVAL(PETALBURG), 14},           // rival at the south end of Petalburg Coast
+    {{FLAG_BADGE01_GET}, 17},
+    // Split 2 - Roxanne
+    {{BEAT(TRAINER_SIDNEY_ROUTE116)}, 24},
+    {{FLAG_BADGE02_GET}, 26},
+    // Split 3 - Brawly
+    {{BEAT(TRAINER_ARCHIE_WRAITHWOOD)}, 32},   // Archie on the Route 106 beach outside Granite Cave
+    {{FLAG_BADGE03_GET}, 35},
+    // Split 4 - Wattson
+    {RIVAL(ROUTE_110), 41},
+    {{BEAT(TRAINER_WALLY_MAUVILLE)}, 44},
+    {{FLAG_BADGE04_GET}, 47},
+    // Split 5 - Flannery
+    // Tabitha has no cap: Mt Chimney is a back-to-back gauntlet that ends with Maxie
+    {{BEAT(TRAINER_MAXIE_MT_CHIMNEY)}, 54},
+    {{FLAG_BADGE05_GET}, 58},
+    // Split 6 - Winona
+    {{BEAT(TRAINER_SHELLY_WEATHER_INSTITUTE)}, 65},
+    {RIVAL(ROUTE_119), 66},
+    {{FLAG_BADGE06_GET}, 70},
+    // Split 7 - Tate & Liza
+    {RIVAL(LILYCOVE), 73},
+    {{BEAT(TRAINER_MAXIE_MAGMA_HIDEOUT)}, 80},
+    {{BEAT(TRAINER_MATT)}, 82},
+    {{FLAG_BADGE07_GET}, 86},
+    // Split 8 - Juan
+    {{BEAT(TRAINER_MAXIE_MOSSDEEP), BEAT(TRAINER_TABITHA_MOSSDEEP)}, 89},
+    {{BEAT(TRAINER_ARCHIE)}, 91},
+    {{FLAG_BADGE08_GET}, 93},
+    // Victory Road and the Elite Four
+    {{BEAT(TRAINER_WALLY_VR_1)}, 97},
+    {{FLAG_IS_CHAMPION}, MAX_LEVEL},
+};
+
+#undef RIVAL
+#undef BEAT
+
+static bool32 LevelCapStepCleared(const struct LevelCapStep *step)
+{
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(step->flags) && step->flags[i] != 0; i++)
+    {
+        if (FlagGet(step->flags[i]))
+            return TRUE;
+    }
+    return FALSE;
+}
 
 u32 GetCurrentLevelCap(void)
 {
-    static const u32 sLevelCapFlagMap[][2] =
-    {
-        {FLAG_BADGE01_GET, 15},
-        {FLAG_BADGE02_GET, 19},
-        {FLAG_BADGE03_GET, 24},
-        {FLAG_BADGE04_GET, 29},
-        {FLAG_BADGE05_GET, 31},
-        {FLAG_BADGE06_GET, 33},
-        {FLAG_BADGE07_GET, 42},
-        {FLAG_BADGE08_GET, 46},
-        {FLAG_IS_CHAMPION, 58},
-    };
-
     u32 i;
 
     if (B_LEVEL_CAP_TYPE == LEVEL_CAP_FLAG_LIST)
     {
-        for (i = 0; i < ARRAY_COUNT(sLevelCapFlagMap); i++)
+        for (i = 0; i < ARRAY_COUNT(sLevelCaps); i++)
         {
-            if (!FlagGet(sLevelCapFlagMap[i][0]))
-                return sLevelCapFlagMap[i][1];
+            if (!LevelCapStepCleared(&sLevelCaps[i]))
+                return sLevelCaps[i].cap;
         }
     }
     else if (B_LEVEL_CAP_TYPE == LEVEL_CAP_VARIABLE)

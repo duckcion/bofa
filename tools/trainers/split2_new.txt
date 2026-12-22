@@ -1,0 +1,26 @@
+# BOFA Split 2 - three regular trainers (no Aqua grunts). Short split, so one per area.
+# Caps: Sidney 24, Roxanne 26. Picked for the types Split 2 is light on: Fire, Fighting, Fairy, Dragon.
+# Format: Species @ Item | Ability | Nature | Level | moves
+
+cap 24
+# ---------------------------------------------------------------- Petalburg Woods (north half, before the exit)
+=== TRAINER_WOODS_BUG_MANIAC
+Larvesta @ Eviolite | Flame Body | Adamant | 21 | Flame Charge, Bug Bite, Leech Life, String Shot
+Venonat @ Eviolite | Tinted Lens | Modest | 20 | Psybeam, Bug Buzz, Poison Powder, Supersonic
+Volbeat @ Light Clay | Prankster | Bold | 20 | Moonlight, Confuse Ray, Bug Bite, Tailwind
+Surskit @ Oran Berry | Swift Swim | Modest | 20 | Bubble Beam, Quick Attack, Haze, Struggle Bug
+
+# ---------------------------------------------------------------- Route 104 North (on the bridge to Rustboro)
+=== TRAINER_R104_BATTLE_GIRL
+Hawlucha @ Sitrus Berry | Unburden | Jolly | 22 | Karate Chop, Wing Attack, Hone Claws, Aerial Ace
+Riolu @ Eviolite | Adaptability | Jolly | 21 | Force Palm, Quick Attack, Counter, Feint
+Tyrogue @ Eviolite | Scrappy | Adamant | 21 | Mach Punch, Fake Out, Rock Smash, Bullet Punch
+Throh @ Leftovers | Guts | Impish | 21 | Seismic Toss, Bulk Up, Storm Throw, Revenge
+
+# ---------------------------------------------------------------- Route 116 (between the tag pairs)
+=== TRAINER_R116_COOLTRAINER
+Jigglypuff @ Eviolite | Aftermath | Bold | 23 | Sing, Disarming Voice, Wish, Body Slam
+Dedenne @ Oran Berry | Cheek Pouch | Timid | 23 | Nuzzle, Parabolic Charge, Charm, Tail Whip
+Dratini @ Eviolite | Marvel Scale | Adamant | 22 | Twister, Thunder Wave, Slam, Agility
+Noibat @ Eviolite | Infiltrator | Timid | 22 | Air Cutter, Bite, Supersonic, Gust
+Gible @ Eviolite | Rough Skin | Jolly | 22 | Dragon Rage, Sand Tomb, Bite, Sand Attack

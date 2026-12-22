@@ -53,3 +53,37 @@ GraniteCave_1F_Text_PercyPostBattle:
 	.string "PERCY: Watch your step further in,\n"
 	.string "it's easy to get turned around.$"
 
+@ ---- BOFA: new Split 3 trainer
+GraniteCave_1F_EventScript_GranitePsychic::
+	trainerbattle_single TRAINER_GRANITE_PSYCHIC, GraniteCave_1F_Text_GranitePsychicIntro, GraniteCave_1F_Text_GranitePsychicDefeat
+	msgbox GraniteCave_1F_Text_GranitePsychicPost, MSGBOX_AUTOCLOSE
+	end
+
+GraniteCave_1F_Text_GranitePsychicIntro:
+	.string "I foresaw you coming out of the\n"
+	.string "depths. I also foresaw my victory.$"
+
+GraniteCave_1F_Text_GranitePsychicDefeat:
+	.string "My vision was… cloudy.$"
+
+GraniteCave_1F_Text_GranitePsychicPost:
+	.string "Someone is waiting for you outside.\n"
+	.string "Someone dangerous.$"
+
+@ ---- BOFA: new Split 3 trainer
+GraniteCave_1F_EventScript_GraniteCooltrainer::
+	trainerbattle_single TRAINER_GRANITE_COOLTRAINER, GraniteCave_1F_Text_GraniteCooltrainerIntro, GraniteCave_1F_Text_GraniteCooltrainerDefeat
+	msgbox GraniteCave_1F_Text_GraniteCooltrainerPost, MSGBOX_AUTOCLOSE
+	end
+
+GraniteCave_1F_Text_GraniteCooltrainerIntro:
+	.string "Made it this far through the cave?\n"
+	.string "Then you're worth a real battle.$"
+
+GraniteCave_1F_Text_GraniteCooltrainerDefeat:
+	.string "Not bad. Not bad at all.$"
+
+GraniteCave_1F_Text_GraniteCooltrainerPost:
+	.string "The exit's just ahead. DEWFORD is\n"
+	.string "south along the beach.$"
+

@@ -1,0 +1,83 @@
+{
+ "type_fill": {
+  "Grass": "006400",
+  "Poison": "C375F7",
+  "Fire": "FFB6C1",
+  "Flying": "9FFFFF",
+  "Water": "6495ED",
+  "Bug": "90EE90",
+  "Normal": "D9D9D9",
+  "Electric": "BF9000",
+  "Ground": "CFA26E",
+  "Fighting": "B95B5B",
+  "Psychic": "EC938C",
+  "Rock": "BDB76B",
+  "Steel": "A9A9A9",
+  "Ice": "00FFFF",
+  "Ghost": "E6E6FA",
+  "Dragon": "3C51BA",
+  "Dark": "A9A9A9"
+ },
+ "type_font": {
+  "Grass": "000000",
+  "Poison": "000000",
+  "Fire": "000000",
+  "Flying": "000000",
+  "Water": "000000",
+  "Bug": "000000",
+  "Normal": "000000",
+  "Electric": "000000",
+  "Ground": "000000",
+  "Fighting": "000000",
+  "Psychic": "000000",
+  "Rock": "000000",
+  "Steel": "000000",
+  "Ice": "000000",
+  "Ghost": "000000",
+  "Dragon": "000000",
+  "Dark": "000000"
+ },
+ "move_type_fill": {
+  "Normal": "EFEFEF",
+  "Flying": "96DADF",
+  "Poison": "CB8BDD",
+  "Grass": "93C47D",
+  "Dark": "6D6A6A",
+  "Bug": "D8D179",
+  "???": "3D85C6",
+  "Electric": "FFD966",
+  "Ice": "CAFFFF",
+  "Psychic": "FFB6C1",
+  "Fire": "E44646",
+  "Ghost": "B4A7D6",
+  "Water": "A4C2F4",
+  "Dragon": "9D9AF5",
+  "Fighting": "D86D58",
+  "Steel": "B7B7B7",
+  "Rock": "CFA26E",
+  "Ground": "F6B26B"
+ },
+ "stat_up": {
+  "D": "FF9900",
+  "I": "6AA84F",
+  "F": "FF00FF",
+  "G": "9900FF",
+  "H": "F1C232",
+  "E": "4A86E8",
+  "C": "CC4125"
+ },
+ "stat_down": {
+  "D": "FF9900",
+  "H": "F1C232",
+  "F": "FF00FF",
+  "G": "9900FF",
+  "I": "6AA84F",
+  "E": "4A86E8",
+  "C": "CC4125"
+ },
+ "ability_changed": {
+  "fill": null,
+  "bold": false,
+  "row": 20
+ }
+}

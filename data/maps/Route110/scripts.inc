@@ -992,3 +992,130 @@ Route110_Text_KeepAnEyeOutForRival:
 	.string "Well, I had better get going.\n"
 	.string "See you again, {PLAYER}{KUN}!$"
 
+@ ---- BOFA: new lower Route 110 trainers
+Route110_EventScript_Celeste::
+	trainerbattle_single TRAINER_R110_CELESTE, Route110_Text_CelesteIntro, Route110_Text_CelesteDefeat
+	msgbox Route110_Text_CelestePost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Fiona::
+	trainerbattle_single TRAINER_R110_FIONA, Route110_Text_FionaIntro, Route110_Text_FionaDefeat
+	msgbox Route110_Text_FionaPost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Alistair::
+	trainerbattle_single TRAINER_R110_ALISTAIR, Route110_Text_AlistairIntro, Route110_Text_AlistairDefeat
+	msgbox Route110_Text_AlistairPost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Blaise::
+	trainerbattle_single TRAINER_R110_BLAISE, Route110_Text_BlaiseIntro, Route110_Text_BlaiseDefeat
+	msgbox Route110_Text_BlaisePost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Rowan::
+	trainerbattle_single TRAINER_R110_ROWAN, Route110_Text_RowanIntro, Route110_Text_RowanDefeat
+	msgbox Route110_Text_RowanPost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Koji::
+	trainerbattle_single TRAINER_R110_KOJI, Route110_Text_KojiIntro, Route110_Text_KojiDefeat
+	msgbox Route110_Text_KojiPost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Draven::
+	trainerbattle_single TRAINER_R110_DRAVEN, Route110_Text_DravenIntro, Route110_Text_DravenDefeat
+	msgbox Route110_Text_DravenPost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Marcel::
+	trainerbattle_single TRAINER_R110_MARCEL, Route110_Text_MarcelIntro, Route110_Text_MarcelDefeat
+	msgbox Route110_Text_MarcelPost, MSGBOX_AUTOCLOSE
+	end
+
+Route110_Text_CelesteIntro:
+	.string "Slateport's sea breeze is lovely,\n"
+	.string "but a proper battle is lovelier!$"
+
+Route110_Text_CelesteDefeat:
+	.string "Oh my… how unrefined of me\n"
+	.string "to lose.$"
+
+Route110_Text_CelestePost:
+	.string "Do mind the long road to Mauville.\n"
+	.string "It tests everyone.$"
+
+Route110_Text_FionaIntro:
+	.string "Breathe in… Smell that?\n"
+	.string "It's the scent of your defeat!$"
+
+Route110_Text_FionaDefeat:
+	.string "The aroma faded…$"
+
+Route110_Text_FionaPost:
+	.string "Status moves win more battles\n"
+	.string "than people think.$"
+
+Route110_Text_AlistairIntro:
+	.string "A gentleman never refuses a duel.\n"
+	.string "Shall we?$"
+
+Route110_Text_AlistairDefeat:
+	.string "Splendid! Truly splendid.$"
+
+Route110_Text_AlistairPost:
+	.string "Coverage, young one. Always carry\n"
+	.string "coverage.$"
+
+Route110_Text_BlaiseIntro:
+	.string "This route's about to get a lot\n"
+	.string "hotter!$"
+
+Route110_Text_BlaiseDefeat:
+	.string "Burned out…$"
+
+Route110_Text_BlaisePost:
+	.string "Fire's great until it meets\n"
+	.string "something that doesn't care.$"
+
+Route110_Text_RowanIntro:
+	.string "My bugs set up before you even\n"
+	.string "blink!$"
+
+Route110_Text_RowanDefeat:
+	.string "Squashed…$"
+
+Route110_Text_RowanPost:
+	.string "Never let a bug set up twice.$"
+
+Route110_Text_KojiIntro:
+	.string "Hah! Show me your fighting spirit!$"
+
+Route110_Text_KojiDefeat:
+	.string "Your spirit is stronger!$"
+
+Route110_Text_KojiPost:
+	.string "Train every day. Even on bridges.$"
+
+Route110_Text_DravenIntro:
+	.string "Dragons answer only to the strong.\n"
+	.string "Prove you are!$"
+
+Route110_Text_DravenDefeat:
+	.string "Hmph… you have a dragon's will.$"
+
+Route110_Text_DravenPost:
+	.string "Ice is a dragon's worst fear.\n"
+	.string "I keep some anyway.$"
+
+Route110_Text_MarcelIntro:
+	.string "Almost to Mauville! One more\n"
+	.string "climb… over you!$"
+
+Route110_Text_MarcelDefeat:
+	.string "Rockslide! I'm buried!$"
+
+Route110_Text_MarcelPost:
+	.string "Sand wears down anything given\n"
+	.string "time.$"
+

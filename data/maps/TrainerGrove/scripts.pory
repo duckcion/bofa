@@ -103,3 +103,23 @@ movement TrainerGrove_Movement_StepBack{
 text TrainerGrove_Text_PathClosed{
     "The grove is full of TRAINERS.\nBetter find DAD on ROUTE 104 first."
 }
+
+raw `
+@ ---- BOFA: new Split 1 trainer
+TrainerGrove_EventScript_GroveHexManiac::
+	trainerbattle_single TRAINER_GROVE_HEX_MANIAC, TrainerGrove_Text_GroveHexManiacIntro, TrainerGrove_Text_GroveHexManiacDefeat
+	msgbox TrainerGrove_Text_GroveHexManiacPost, MSGBOX_AUTOCLOSE
+	end
+
+TrainerGrove_Text_GroveHexManiacIntro:
+	.string "The grove's old trees hide\n"
+	.string "restless spirits… Shall we play?$"
+
+TrainerGrove_Text_GroveHexManiacDefeat:
+	.string "The spirits… scattered…$"
+
+TrainerGrove_Text_GroveHexManiacPost:
+	.string "Something shiny washed up on the\n"
+	.string "coast. The spirits told me.$"
+
+`

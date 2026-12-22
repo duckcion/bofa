@@ -8,7 +8,7 @@ The rival (Brendan/May) keeps its in-game names; it is not Spark.
 
 PLAN_TAG = "In ROM, not playtested yet"
 
-_RIVAL_NOTE = ("Rival - fights once, on the tile in front of the gym door, after the Everstone quest. "
+_RIVAL_NOTE = ("Rival - fights at the far south end of Petalburg Coast, right after you pick up the Everstone; cap 14. "
                "Same approved six-Pokemon Gen 6 team in every variant (Brendan/May x player's starter).")
 
 SPLIT1_TRAINERS = [
@@ -34,8 +34,13 @@ SPLIT1_TRAINERS = [
      "note": "Camper Grant."},
     {"order": 11, "from_id": "TRAINER_TRAINERGROVET2", "loc": "TrainerGrove", "status": "REQUIRED",
      "note": "Picnicker Maisie, Gen 5 specialist."},
-    # 12 Rival at the gym entrance (6 variants)
-    *[{"order": 12, "from_id": f"TRAINER_{r}_PETALBURG_{s}", "loc": "PetalburgCity_GymEntrance",
+    {"order": 4.5, "from_id": "TRAINER_R102_TWINS", "loc": "Route102", "status": "REQUIRED", "note": "Twins Kay & Jo, double battle. New."},
+    {"order": 8.5, "from_id": "TRAINER_R104_RICH_BOY", "loc": "Route104", "status": "REQUIRED", "note": "Rich Boy Chester: Serene Grace Togepi with Metronome. New."},
+    {"order": 11.3, "from_id": "TRAINER_COAST_SAILOR", "loc": "PetalburgCoast", "status": "REQUIRED", "note": "Sailor Roland. New."},
+    {"order": 11.4, "from_id": "TRAINER_COAST_TUBER", "loc": "PetalburgCoast", "status": "REQUIRED", "note": "Tuber Marina: Huge Power Azurill. New."},
+    {"order": 11.5, "from_id": "TRAINER_COAST_BEAUTY", "loc": "PetalburgCoast", "status": "REQUIRED", "note": "Beauty Coralie: Skill Link Double Slap Minccino (Oran Berry). New."},
+    # 12 Rival at the south end of Petalburg Coast (6 variants)
+    *[{"order": 12, "from_id": f"TRAINER_{r}_PETALBURG_{s}", "loc": "PetalburgCoast",
        "status": "REQUIRED", "note": f"{_RIVAL_NOTE} This one: player chose {s.title()}."}
       for r in ("BRENDAN", "MAY") for s in ("TREECKO", "TORCHIC", "MUDKIP")],
     # 13-16 Petalburg Gym (unchanged)
@@ -47,9 +52,9 @@ SPLIT1_TRAINERS = [
      "note": "Gym Ace Trainer. Girafarig intentionally has three moves."},
     {"order": 16, "from_id": "TRAINER_NORMAN_1", "loc": "PetalburgCity_Gym", "status": "REQUIRED"},
     # Optional: Viridian Forest
-    {"order": 11.1, "from_id": "TRAINER_VIRIDIAN_FOREST_1", "loc": "ViridianForest_Optional", "status": "Opt-in",
+    {"order": 12.1, "from_id": "TRAINER_VIRIDIAN_FOREST_1", "loc": "ViridianForest_Optional", "status": "Opt-in",
      "note": "Bug Catcher. Team finalized."},
-    {"order": 11.2, "from_id": "TRAINER_VIRIDIAN_FOREST_3", "loc": "ViridianForest_Optional", "status": "Opt-in",
+    {"order": 12.2, "from_id": "TRAINER_VIRIDIAN_FOREST_3", "loc": "ViridianForest_Optional", "status": "Opt-in",
      "note": "Gen 1 specialist. Beedrill intentionally has only Leech Life + Poison Sting."},
 ]
 
@@ -261,25 +266,32 @@ ENCOUNTER_SPLIT = {"MAP_TRAINER_GROVE": "Split 1", "MAP_PETALBURG_COAST": "Split
 # ---------------------------------------------------------------- fight order, Splits 1-3
 # (trainer ID, map folder, status, battle format, note). Format: Single / Double / Tag (2 trainers) / Tag with partner.
 # The docs build the Split 1-3 trainer tabs from this list, in this order. Only trainers placed on the maps belong here.
-_RIVAL_NOTE = "Rival battle in front of the gym. Team depends on your starter; May's teams mirror Brendan's."
+_RIVAL_NOTE = "Rival battle at the far south end of Petalburg Coast, right after the Everstone (cap 14). Team depends on your starter; May's teams mirror Brendan's."
 FIGHT_ORDER = {
     "Split 1": [
         ("TRAINER_CALVIN_1", "Route102", "REQUIRED", "Single", None),
         ("TRAINER_RICK", "Route102", "REQUIRED", "Single", None),
         ("TRAINER_ALLEN", "Route102", "REQUIRED", "Single", None),
         ("TRAINER_TIANA", "Route102", "REQUIRED", "Single", None),
+        ("TRAINER_R102_TWINS", "Route102", "REQUIRED", "Double", "New"),
         ("TRAINER_BILLY", "Route104", "REQUIRED", "Single", "Route 104 South"),
         ("TRAINER_DARIAN", "Route104", "REQUIRED", "Single", "Route 104 South"),
         ("TRAINER_GRUNT_ROUTE_104_AQUA", "Route104", "REQUIRED", "Single", "Route 104 South"),
         ("TRAINER_GRUNT_ROUTE_104_MAGMA", "Route104", "REQUIRED", "Single", "Route 104 South"),
+        ("TRAINER_R104_RICH_BOY", "Route104", "REQUIRED", "Single", "Route 104 South. New"),
         ("TRAINER_TRAINERGROVET1", "TrainerGrove", "REQUIRED", "Single", None),
         ("TRAINER_TRAINERGROVET3", "TrainerGrove", "REQUIRED", "Single", None),
         ("TRAINER_TRAINERGROVET2", "TrainerGrove", "REQUIRED", "Single", None),
+        ("TRAINER_GROVE_HEX_MANIAC", "TrainerGrove", "REQUIRED", "Single", "Dark/Psychic/Steel, Illusion Zorua. New"),
+        ("TRAINER_COAST_SAILOR", "PetalburgCoast", "REQUIRED", "Single", "New"),
+        ("TRAINER_COAST_TUBER", "PetalburgCoast", "REQUIRED", "Single", "New"),
+        ("TRAINER_COAST_HIKER", "PetalburgCoast", "REQUIRED", "Single", "Rock/Ice/Dragon. New"),
+        ("TRAINER_COAST_BEAUTY", "PetalburgCoast", "REQUIRED", "Single", "New"),
+        ("TRAINER_BRENDAN_PETALBURG_TREECKO", "PetalburgCoast", "REQUIRED", "Single", _RIVAL_NOTE + " (Treecko)"),
+        ("TRAINER_BRENDAN_PETALBURG_TORCHIC", "PetalburgCoast", "REQUIRED", "Single", _RIVAL_NOTE + " (Torchic)"),
+        ("TRAINER_BRENDAN_PETALBURG_MUDKIP", "PetalburgCoast", "REQUIRED", "Single", _RIVAL_NOTE + " (Mudkip)"),
         ("TRAINER_VIRIDIAN_FOREST_1", "ViridianForest", "Opt-in", "Single", "Optional"),
         ("TRAINER_VIRIDIAN_FOREST_3", "ViridianForest", "Opt-in", "Single", "Optional"),
-        ("TRAINER_BRENDAN_PETALBURG_TREECKO", "PetalburgCity", "REQUIRED", "Single", _RIVAL_NOTE + " (Treecko)"),
-        ("TRAINER_BRENDAN_PETALBURG_TORCHIC", "PetalburgCity", "REQUIRED", "Single", _RIVAL_NOTE + " (Torchic)"),
-        ("TRAINER_BRENDAN_PETALBURG_MUDKIP", "PetalburgCity", "REQUIRED", "Single", _RIVAL_NOTE + " (Mudkip)"),
         ("TRAINER_RANDALL", "PetalburgCity_Gym", "REQUIRED", "Single", None),
         ("TRAINER_ALEXIA", "PetalburgCity_Gym", "REQUIRED", "Single", None),
         ("TRAINER_JODY", "PetalburgCity_Gym", "REQUIRED", "Single", None),
@@ -289,15 +301,18 @@ FIGHT_ORDER = {
         ("TRAINER_JAMES_1", "PetalburgWoods", "REQUIRED", "Single", None),
         ("TRAINER_GRUNT_PETALBURG_WOODS", "PetalburgWoods", "REQUIRED", "Single", "Aqua Grunt 1 (idealist)"),
         ("TRAINER_GRUNT_PETALBURG_WOODS_2", "PetalburgWoods", "REQUIRED", "Single", "Aqua Grunt 2 (pragmatist)"),
+        ("TRAINER_WOODS_BUG_MANIAC", "PetalburgWoods", "Forces on sight", "Single", "Larvesta lead. New"),
         ("TRAINER_GRUNT_PETALBURG_WOODS_3", "PetalburgWoods", "REQUIRED", "Single", "Aqua Grunt 3 (hardliner)"),
         ("TRAINER_ROUTE104_AROMA_LADY", "Route104", "REQUIRED", "Single", "Route 104 North"),
         ("TRAINER_WINSTON_1", "Route104", "REQUIRED", "Single", "Route 104 North"),
         ("TRAINER_GINA_AND_MIA_1", "Route104", "REQUIRED", "Double", "Route 104 North"),
         ("TRAINER_HALEY_1", "Route104", "REQUIRED", "Single", "Route 104 North"),
+        ("TRAINER_R104_BATTLE_GIRL", "Route104", "Forces on sight", "Single", "Route 104 North, on the bridge. New"),
         ("TRAINER_CLARK", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Camper Ethan"),
         ("TRAINER_ROUTE116_ETHAN", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Hiker Clark"),
         ("TRAINER_ROUTE116_DIANA", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Skier Chloe"),
         ("TRAINER_ROUTE116_CHLOE", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Picnicker Diana"),
+        ("TRAINER_R116_COOLTRAINER", "Route116", "Forces on sight", "Single", "Fairy/Dragon. New"),
         ("TRAINER_ROUTE116_PRESTON", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Hex Maniac Tasha"),
         ("TRAINER_ROUTE116_TASHA", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Psychic Preston"),
         ("TRAINER_ROUTE116_COLE", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Cooltrainer Maya"),
@@ -314,9 +329,17 @@ FIGHT_ORDER = {
         ("TRAINER_WRAITHWOOD_GRUNT_2", "WraithwoodForest", "Forces on sight", "Single", "Aqua Grunt 2 (rain team)"),
         ("TRAINER_WRAITHWOOD_GRUNT_3", "WraithwoodForest", "Forces on sight", "Single", "Aqua Grunt 3 (trap / control)"),
         ("TRAINER_WRAITHWOOD_GRUNT_4", "WraithwoodForest", "Forces on sight", "Single", "Aqua Grunt 4 (screens)"),
-        ("TRAINER_ARCHIE_WRAITHWOOD", "WraithwoodForest", "REQUIRED", "Single", "Blocks the exit to Hollowbrook"),
+        ("TRAINER_GRANITE_HIKER", "GraniteCave_B2F", "Forces on sight", "Single", "New"),
+        ("TRAINER_GRANITE_PICNICKER", "GraniteCave_B2F", "Forces on sight", "Single", "New"),
         ("TRAINER_ANSEL", "GraniteCave_B2F", "Forces on sight", "Single", "Fossil Expert"),
         ("TRAINER_DALTON", "GraniteCave_B1F", "Forces on sight", "Double", "Cave Researcher"),
+        ("TRAINER_GRANITE_HEX_MANIAC", "GraniteCave_B1F", "Forces on sight", "Single", "New"),
+        ("TRAINER_GRANITE_BLACK_BELT", "GraniteCave_B1F", "Forces on sight", "Single", "New"),
+        ("TRAINER_GRANITE_PSYCHIC", "GraniteCave_1F", "Forces on sight", "Single", "New"),
+        ("TRAINER_GRANITE_COOLTRAINER", "GraniteCave_1F", "Forces on sight", "Single", "New"),
+        ("TRAINER_ARCHIE_WRAITHWOOD", "Route106", "REQUIRED", "Single", "Waits on the beach right outside Granite Cave (cap 32)"),
+        ("TRAINER_R106_KINDLER", "Route106", "Forces on sight", "Single", "Fire team. New"),
+        ("TRAINER_R106_SWIMMER", "Route106", "Forces on sight", "Single", "Rain team. New"),
         ("TRAINER_ROUTE106_1", "Route106", "Forces on sight", "Single", "Last overworld trainer before Dewford"),
         ("TRAINER_LAURA", "DewfordTown_Gym", "REQUIRED", "Single", "Gym Trainer 1"),
         ("TRAINER_BRENDEN", "DewfordTown_Gym", "REQUIRED", "Single", "Gym Trainer 2"),
@@ -330,3 +353,16 @@ FIGHT_ORDER = {
 # Trainers still in the data but not on any map any more (scripts left over); the docs skip them.
 REMOVED_FROM_MAP += ["TRAINER_DESMOND", "TRAINER_OTTOLINE", "TRAINER_RUFUS", "TRAINER_MORTIMER", "TRAINER_PRUDENCE",
                      "TRAINER_PERCY", "TRAINER_TAKAO", "TRAINER_LILITH", "TRAINER_ELLIOT_1", "TRAINER_CINDY_1"]
+# Split 4: vanilla trainers with no custom team, taken off their maps (Trick House, Abandoned Ship, Route 108/109 swimmers).
+REMOVED_FROM_MAP += ["TRAINER_" + t for t in """ALAN ALEXIS ALICE ALVARO BENNY CAROLINA CHARLIE CORA CORY_1 DAVID
+    DEMETRIUS DUNCAN EDDIE EVERETT GARRISON GEORGIA JANI JEROME JOSHUA JUSTIN KEIRA KIRA_AND_DAN_1 LEROY MARIELA
+    MARTHA MATTHEW MISSY PATRICIA PAUL PAULA ROBIN SALLY SEBASTIAN SOPHIA TARA TED THALIA_1 VINCENT YUJI""".split()]
+# Split 4 trimmed to Platinum Kaizo's fight count (PK's 4th split: ~31 real fights once its 3 rival variants,
+# 3 tag-partner copies and 2-entry tag battle are folded): these were taken off their maps.
+REMOVED_FROM_MAP += ["TRAINER_" + t for t in """ELIJAH CHANDLER R110_CELESTE R110_FIONA TIMMY KALEB ISAAC_1 MELINA
+    ABIGAIL_1 ANTHONY JACOB JASMINE""".split()]
+# Split 5: trainers with no custom team, off their maps (trimmed to PK's fight count, or removed earlier).
+# Beau stays on Route 111: he stands in the desert, which opens in Split 6.
+REMOVED_FROM_MAP += ["TRAINER_" + t for t in """ANGELINA BECKY BIANCA BRICE BRYAN CLAUDE DAISUKE DIANA_1 DILLON DREW DUSTY_1
+    ETHAN_1 GRUNT_JAGGED_PASS HEIDI IRENE JAYLEN LARRY LAWRENCE LENNY MELISSA NANCY NOLAN SHANE SHEILA SHELBY_1
+    SHIRLEY SOPHIE TRAVIS TYRON WILTON_1 GRUNT_MUSEUM_1 GRUNT_MUSEUM_2""".split()]

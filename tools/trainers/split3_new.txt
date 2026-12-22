@@ -1,0 +1,64 @@
+# BOFA Split 3 - regular trainers through Granite Cave and on the Route 106 beach (no new Aqua grunts).
+# Order: Wraithwood -> Hollowbrook -> Granite Cave B2F -> B1F -> 1F -> Archie (Route 106, right outside the cave) -> beach -> Dewford Gym.
+# Caps: Archie 32, Brawly 35. Cave trainers 30-31 (a little under Archie), beach trainers after Archie 33.
+# Format: Species @ Item | Ability | Nature | Level | moves
+
+cap 32
+# ---------------------------------------------------------------- Granite Cave B2F
+=== TRAINER_GRANITE_HIKER
+Graveler @ Hard Stone | Rock Head | Adamant | 30 | Rock Slide, Bulldoze, Rock Polish, Double-Edge
+Onix @ Eviolite | Weak Armor | Impish | 29 | Stealth Rock, Rock Tomb, Dragon Breath, Iron Tail
+Pupitar @ Eviolite | Shed Skin | Adamant | 30 | Rock Slide, Crunch, Bulldoze, Dragon Dance
+Rhyhorn @ Eviolite | Rock Head | Adamant | 29 | Rock Blast, Bulldoze, Horn Attack, Scary Face
+Boldore @ Eviolite | Sturdy | Adamant | 30 | Rock Slide, Mud-Slap, Iron Defense, Headbutt
+
+=== TRAINER_GRANITE_PICNICKER
+Mawile @ Sitrus Berry | Intimidate | Adamant | 30 | Iron Head, Play Rough, Sucker Punch, Swords Dance
+Sableye @ Leftovers | Prankster | Bold | 29 | Will-O-Wisp, Night Shade, Recover, Foul Play
+Lunatone @ Leftovers | Levitate | Modest | 30 | Psychic, Ancient Power, Calm Mind, Rock Polish
+Clefairy @ Eviolite | Magic Guard | Bold | 29 | Moonblast, Cosmic Power, Moonlight, Thunder Wave
+
+# ---------------------------------------------------------------- Granite Cave B1F
+=== TRAINER_GRANITE_HEX_MANIAC
+AI: Risky
+Banette @ Focus Sash | Insomnia | Adamant | 31 | Shadow Claw, Knock Off, Will-O-Wisp, Sucker Punch
+Golett @ Eviolite | Iron Fist | Adamant | 30 | Shadow Punch, Drain Punch, Rock Tomb, Defense Curl
+Haunter @ Focus Sash | Levitate | Timid | 31 | Shadow Ball, Sludge Bomb, Hypnosis, Dream Eater
+Duskull @ Eviolite | Levitate | Bold | 30 | Will-O-Wisp, Night Shade, Confuse Ray, Pain Split
+Frillish @ Eviolite | Water Absorb | Calm | 30 | Hex, Scald, Recover, Toxic
+
+=== TRAINER_GRANITE_BLACK_BELT
+Sawk @ Black Belt | Sturdy | Adamant | 31 | Brick Break, Rock Slide, Bulk Up, Low Sweep
+Machoke @ Eviolite | Steadfast | Adamant | 30 | Brick Break, Rock Slide, Bullet Punch, Bulk Up
+Primeape @ Muscle Band | Defiant | Jolly | 30 | Cross Chop, U-turn, Rock Slide, Punishment
+Pancham @ Eviolite | Iron Fist | Adamant | 30 | Arm Thrust, Crunch, Karate Chop, Parting Shot
+
+# ---------------------------------------------------------------- Granite Cave 1F
+=== TRAINER_GRANITE_PSYCHIC
+SPECIES_MEOWSTIC_M @ Light Clay | Prankster | Bold | 31 | Reflect, Light Screen, Psychic, Fake Out
+Gothorita @ Eviolite | Frisk | Calm | 31 | Psychic, Charge Beam, Calm Mind, Fake Tears
+Grumpig @ Leftovers | Thick Fat | Calm | 31 | Psychic, Power Gem, Calm Mind, Rest
+Xatu @ Sharp Beak | Magic Bounce | Timid | 30 | Psychic, Air Slash, U-turn, Night Shade
+
+=== TRAINER_GRANITE_COOLTRAINER
+Gabite @ Eviolite | Rough Skin | Jolly | 31 | Dragon Claw, Dig, Sand Tomb, Swords Dance
+Cryogonal @ Never-Melt Ice | Levitate | Timid | 30 | Ice Beam, Rapid Spin, Recover, Reflect
+Eelektrik @ Eviolite | Levitate | Modest | 30 | Discharge, Crunch, Acid Spray, Thunder Wave
+Ivysaur @ Eviolite | Overgrow | Bold | 30 | Giga Drain, Sludge Bomb, Leech Seed, Sleep Powder
+
+cap 35
+# ---------------------------------------------------------------- Route 106 beach (after Archie)
+=== TRAINER_R106_KINDLER
+Rapidash @ Life Orb | Flame Body | Jolly | 33 | Flare Blitz, Wild Charge, Drill Run, Megahorn
+SPECIES_DARMANITAN_STANDARD @ Charcoal | Sheer Force | Adamant | 32 | Flare Blitz, Rock Slide, U-turn, Superpower
+Heatmor @ Lum Berry | Flash Fire | Adamant | 32 | Fire Punch, Sucker Punch, Thunder Punch, Bug Bite
+Simisear @ Sitrus Berry | Gluttony | Timid | 32 | Flamethrower, Grass Knot, Nasty Plot, Acrobatics
+Flareon @ Flame Orb | Guts | Adamant | 32 | Flare Blitz, Quick Attack, Superpower, Facade
+
+=== TRAINER_R106_SWIMMER
+# Rain team: Mantine sets it with Rain Dance, the Swift Swimmers sweep.
+Mantine @ Damp Rock | Swift Swim | Calm | 32 | Rain Dance, Scald, Air Slash, Haze
+Ludicolo @ Life Orb | Swift Swim | Modest | 33 | Hydro Pump, Giga Drain, Ice Beam, Fake Out
+Floatzel @ Life Orb | Swift Swim | Jolly | 32 | Waterfall, Ice Fang, Crunch, Bulk Up
+Golduck @ Wise Glasses | Swift Swim | Modest | 32 | Hydro Pump, Ice Beam, Psychic, Calm Mind
+Lumineon @ Wise Glasses | Swift Swim | Timid | 32 | Surf, Ice Beam, Signal Beam, U-turn

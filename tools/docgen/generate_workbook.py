@@ -219,7 +219,7 @@ def classify_map(mapname, table):
                           ("EverGrandeCity", "Elite Four & Champion"),
                           ("VictoryRoad", "Elite Four & Champion"),
                           ("MtPyre", "Split 7"), ("SeafloorCavern", "Split 8"),
-                          ("AquaHideout", "Split 7"), ("MagmaHideout", "Split 5"),
+                          ("AquaHideout", "Split 7"), ("MagmaHideout", "Split 7"),
                           ("SafariZone", "Postgame"), ("MirageTower", "Split 5"),
                           ("SSTidal", "Postgame"), ("AbandonedShip", "Split 4"),
                           ("NewMauville", "Split 4"), ("ScorchedSlab", "Split 6"),

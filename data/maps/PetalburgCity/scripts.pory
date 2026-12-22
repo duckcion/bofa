@@ -15,7 +15,7 @@ PetalburgCity_OnTransition:
 	setflag FLAG_VISITED_PETALBURG_CITY
 	call Common_EventScript_SetupRivalGfxId
 	call_if_set FLAG_ITEM_PETALBURG_COAST_EVERSTONE, PetalburgCity_EventScript_Split1GotEverstone
-	call_if_ge VAR_SPLIT1_STATE, 2, PetalburgCity_EventScript_Split1HideGymBlocker
+	call_if_ge VAR_SPLIT1_STATE, 3, PetalburgCity_EventScript_Split1HideGymBlocker
 	call_if_lt VAR_SPLIT1_STATE, 3, PetalburgCity_EventScript_Split1HideRival
 	call_if_eq VAR_PETALBURG_CITY_STATE, 0, PetalburgCity_EventScript_MoveGymBoyToWestEntrance
 	call_if_eq VAR_PETALBURG_CITY_STATE, 2, PetalburgCity_EventScript_DisableMapNameAndMusic
@@ -38,7 +38,7 @@ PetalburgCity_EventScript_SetGymDoorsUnlocked::
 
 @ ---------------------------------------------------------------- Split 1
 @ VAR_SPLIT1_STATE: 0 start, 1 Norman asked for the Everstone (Route 104),
-@ 2 has the Everstone, 3 beat the rival at the gym entrance.
+@ 2 has the Everstone, 3 beat the rival (Petalburg Coast, right after the Everstone).
 PetalburgCity_EventScript_Split1GotEverstone::
 	call_if_lt VAR_SPLIT1_STATE, 2, PetalburgCity_EventScript_Split1SetHasEverstone
 	return
@@ -58,8 +58,14 @@ PetalburgCity_EventScript_Split1HideRival::
 PetalburgCity_EventScript_GymBlocker::
 	lock
 	faceplayer
+	goto_if_eq VAR_SPLIT1_STATE, 2, PetalburgCity_EventScript_GymBlockerRival
 	goto_if_ge VAR_SPLIT1_STATE, 1, PetalburgCity_EventScript_GymBlockerQuest
 	msgbox PetalburgCity_Text_GymBlockerNormanAway, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgCity_EventScript_GymBlockerRival::
+	msgbox PetalburgCity_Text_GymBlockerRival, MSGBOX_DEFAULT
 	release
 	end
 
@@ -68,7 +74,7 @@ PetalburgCity_EventScript_GymBlockerQuest::
 	release
 	end
 
-@ Fires once, on the tile in front of the gym door, after the Everstone quest.
+@ Unused since the rival moved to Petalburg Coast (its trigger was removed).
 @ A loss leaves VAR_SPLIT1_STATE at 2, so the rival challenges again next time.
 PetalburgCity_EventScript_Split1Rival::
 	lockall
@@ -172,6 +178,10 @@ PetalburgCity_Text_GymBlockerNormanAway:
 	.string "EVERSTONE.\p"
 	.string "If you want to battle him, you'll\n"
 	.string "have to go find him there.$"
+
+PetalburgCity_Text_GymBlockerRival:
+	.string "Your friend {RIVAL} is still waiting\n"
+	.string "for you down on PETALBURG COAST.$"
 
 PetalburgCity_Text_GymBlockerFindEverstone:
 	.string "NORMAN won't open the GYM until\n"

@@ -724,3 +724,21 @@ Route116_Text_SidneyPost:
 Route116_Text_Pair4ABlackBelt:
 	.string "COLE: You hit like a FIGHTING type.\n"
 	.string "This BLACK BELT suits you better.$"
+
+@ ---- BOFA: new Split 2 trainer
+Route116_EventScript_R116Cooltrainer::
+	trainerbattle_single TRAINER_R116_COOLTRAINER, Route116_Text_R116CooltrainerIntro, Route116_Text_R116CooltrainerDefeat
+	msgbox Route116_Text_R116CooltrainerPost, MSGBOX_AUTOCLOSE
+	end
+
+Route116_Text_R116CooltrainerIntro:
+	.string "Cute and dangerous. That's how I\n"
+	.string "like my team. Ready?$"
+
+Route116_Text_R116CooltrainerDefeat:
+	.string "I underestimated you.$"
+
+Route116_Text_R116CooltrainerPost:
+	.string "Fairies and dragons get along\n"
+	.string "better than you'd think.$"
+

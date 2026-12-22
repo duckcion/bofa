@@ -3,6 +3,7 @@
 .set LOCALID_TABITHA, 3
 .set LOCALID_MAGMA_GRUNT_2, 22
 .set LOCALID_MAGMA_GRUNT_1, 29
+.set LOCALID_MAGMA_GRUNT_3, 27
 
 
 MtChimney_MapScripts::
@@ -59,6 +60,7 @@ MtChimney_EventScript_Maxie::
 	removeobject LOCALID_MAGMA_GRUNT_1
 	removeobject LOCALID_TABITHA
 	removeobject LOCALID_MAGMA_GRUNT_2
+	removeobject LOCALID_MAGMA_GRUNT_3
 	setflag FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA
 	fadescreen FADE_FROM_BLACK
 	setobjectxyperm LOCALID_ARCHIE, 10, 12
@@ -859,3 +861,34 @@ MtChimney_Text_SawyerPostRematch:
 	.string "Actually, it really is hot here.\n"
 	.string "I'm overdressed for these parts.$"
 
+@ ---- BOFA: Mt Chimney Magma gauntlet. Grunt 1 -> Grunt 2 -> Grunt 3 -> Tabitha -> Maxie, back to back with no break.
+@ Every Magma member here runs this script; after a loss it restarts at the first one not yet beaten.
+MtChimney_EventScript_Gauntlet::
+	trainerbattle_single TRAINER_GRUNT_MT_CHIMNEY_1, MtChimney_Text_Grunt1Intro, MtChimney_Text_Grunt1Defeat, MtChimney_EventScript_GauntletContinue
+	goto MtChimney_EventScript_GauntletContinue
+
+MtChimney_EventScript_GauntletContinue::
+	lockall
+	goto_if_defeated TRAINER_GRUNT_MT_CHIMNEY_2, MtChimney_EventScript_GauntletGrunt3
+	msgbox MtChimney_Text_GauntletGrunt2, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_MT_CHIMNEY_2, MtChimney_Text_Grunt2Defeat
+MtChimney_EventScript_GauntletGrunt3::
+	goto_if_defeated TRAINER_GRUNT_MT_CHIMNEY_3, MtChimney_EventScript_GauntletTabitha
+	msgbox MtChimney_Text_GauntletGrunt3, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_MT_CHIMNEY_3, MtChimney_Text_GauntletGrunt3Defeat
+MtChimney_EventScript_GauntletTabitha::
+	goto_if_defeated TRAINER_TABITHA_MT_CHIMNEY, MtChimney_EventScript_Maxie
+	msgbox MtChimney_Text_TabithaIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_TABITHA_MT_CHIMNEY, MtChimney_Text_TabithaDefeat
+	goto MtChimney_EventScript_Maxie
+
+MtChimney_Text_GauntletGrunt2:
+	.string "Hey! You're not getting past\n"
+	.string "TEAM MAGMA that easily!$"
+
+MtChimney_Text_GauntletGrunt3:
+	.string "No rest for you, kid!\n"
+	.string "The volcano's ours!$"
+
+MtChimney_Text_GauntletGrunt3Defeat:
+	.string "Gah! ADMIN TABITHA, it's up to you!$"

@@ -93,6 +93,41 @@ TrainerGrove_Movement_StepBack:
 	walk_up
 	step_end
 
+# 107 "data/maps/TrainerGrove/scripts.pory"
+
+# 108 "data/maps/TrainerGrove/scripts.pory"
+@ ---- BOFA: new Split 1 trainer
+# 109 "data/maps/TrainerGrove/scripts.pory"
+TrainerGrove_EventScript_GroveHexManiac::
+# 110 "data/maps/TrainerGrove/scripts.pory"
+	trainerbattle_single TRAINER_GROVE_HEX_MANIAC, TrainerGrove_Text_GroveHexManiacIntro, TrainerGrove_Text_GroveHexManiacDefeat
+# 111 "data/maps/TrainerGrove/scripts.pory"
+	msgbox TrainerGrove_Text_GroveHexManiacPost, MSGBOX_AUTOCLOSE
+# 112 "data/maps/TrainerGrove/scripts.pory"
+	end
+# 113 "data/maps/TrainerGrove/scripts.pory"
+
+# 114 "data/maps/TrainerGrove/scripts.pory"
+TrainerGrove_Text_GroveHexManiacIntro:
+# 115 "data/maps/TrainerGrove/scripts.pory"
+	.string "The grove's old trees hide\n"
+# 116 "data/maps/TrainerGrove/scripts.pory"
+	.string "restless spirits… Shall we play?$"
+# 117 "data/maps/TrainerGrove/scripts.pory"
+
+# 118 "data/maps/TrainerGrove/scripts.pory"
+TrainerGrove_Text_GroveHexManiacDefeat:
+# 119 "data/maps/TrainerGrove/scripts.pory"
+	.string "The spirits… scattered…$"
+# 120 "data/maps/TrainerGrove/scripts.pory"
+
+# 121 "data/maps/TrainerGrove/scripts.pory"
+TrainerGrove_Text_GroveHexManiacPost:
+# 122 "data/maps/TrainerGrove/scripts.pory"
+	.string "Something shiny washed up on the\n"
+# 123 "data/maps/TrainerGrove/scripts.pory"
+	.string "coast. The spirits told me.$"
+
 TrainerGrove_Text_MaisieGift::
 # 39 "data/maps/TrainerGrove/scripts.pory"
 	.string "You're good with POKéMON!\pTake this MIRACLE SEED. It powers\nup GRASS-type moves.$"

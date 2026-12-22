@@ -107,3 +107,24 @@ Route102_Text_RouteSignOldale:
 Route102_Text_RouteSignPetalburg:
 	.string "ROUTE 102\n"
 	.string "{LEFT_ARROW} PETALBURG CITY$"
+
+@ ---- BOFA: new Split 1 trainer
+Route102_EventScript_R102Twins::
+	trainerbattle_double TRAINER_R102_TWINS, Route102_Text_R102TwinsIntro, Route102_Text_R102TwinsDefeat, Route102_Text_R102TwinsNotEnough
+	msgbox Route102_Text_R102TwinsPost, MSGBOX_AUTOCLOSE
+	end
+
+Route102_Text_R102TwinsIntro:
+	.string "We're twins! We battle together,\n"
+	.string "so you'd better have two POKéMON!$"
+
+Route102_Text_R102TwinsDefeat:
+	.string "We lost together, too…$"
+
+Route102_Text_R102TwinsPost:
+	.string "Next time we'll win, twice!$"
+
+Route102_Text_R102TwinsNotEnough:
+	.string "You only have one POKéMON?\n"
+	.string "Come back with two!$"
+

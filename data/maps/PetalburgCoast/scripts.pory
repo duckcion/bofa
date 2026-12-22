@@ -1,10 +1,123 @@
 raw `
+.set LOCALID_COAST_RIVAL, 9
+
 PetalburgCoast_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PetalburgCoast_OnTransition
 	.byte 0
 
-PetalburgCoast_EventScript_EverstoneBall::
-	goto Common_EventScript_FindItem
+@ VAR_SPLIT1_STATE 2 = has the Everstone but hasn't beaten the rival (lost the fight):
+@ the rival waits by the Everstone spot for a rematch.
+PetalburgCoast_OnTransition:
+	call Common_EventScript_SetupRivalGfxId
+	call_if_eq VAR_SPLIT1_STATE, 2, PetalburgCoast_EventScript_ShowRival
 	end
+
+PetalburgCoast_EventScript_ShowRival::
+	clearflag FLAG_HIDE_PETALBURG_CITY_SPLIT1_RIVAL
+	return
+
+@ Split 1: the Everstone sits at the far south end of the coast. Picking it up brings the rival:
+@ the coast's last fight and the cap-14 boss before Norman.
+PetalburgCoast_EventScript_EverstoneBall::
+	callnative GetItemBallIdAndAmountFromTemplate
+	finditem VAR_RESULT, VAR_0x8009
+	goto_if_unset FLAG_ITEM_PETALBURG_COAST_EVERSTONE, PetalburgCoast_EventScript_End
+	lockall
+	setvar VAR_SPLIT1_STATE, 2
+	clearflag FLAG_HIDE_PETALBURG_CITY_SPLIT1_RIVAL
+	addobject LOCALID_COAST_RIVAL
+	goto PetalburgCoast_EventScript_RivalBattle
+
+PetalburgCoast_EventScript_End::
+	end
+
+PetalburgCoast_EventScript_RivalTalk::
+	lockall
+	goto PetalburgCoast_EventScript_RivalBattle
+
+PetalburgCoast_EventScript_RivalBattle::
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PetalburgCoast_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, PetalburgCoast_EventScript_PlayBrendanMusic
+	applymovement LOCALID_COAST_RIVAL, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox PetalburgCoast_Text_RivalChallenge, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, PetalburgCoast_EventScript_BattleMay
+	goto PetalburgCoast_EventScript_BattleBrendan
+
+PetalburgCoast_EventScript_PlayMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+PetalburgCoast_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+PetalburgCoast_EventScript_BattleMay::
+	switch VAR_STARTER_MON
+	case 0, PetalburgCoast_EventScript_MayTreecko
+	case 1, PetalburgCoast_EventScript_MayTorchic
+	case 2, PetalburgCoast_EventScript_MayMudkip
+	end
+
+PetalburgCoast_EventScript_BattleBrendan::
+	switch VAR_STARTER_MON
+	case 0, PetalburgCoast_EventScript_BrendanTreecko
+	case 1, PetalburgCoast_EventScript_BrendanTorchic
+	case 2, PetalburgCoast_EventScript_BrendanMudkip
+	end
+
+PetalburgCoast_EventScript_MayTreecko::
+	trainerbattle_no_intro TRAINER_MAY_PETALBURG_TREECKO, PetalburgCoast_Text_RivalDefeated
+	goto PetalburgCoast_EventScript_RivalAfter
+
+PetalburgCoast_EventScript_MayTorchic::
+	trainerbattle_no_intro TRAINER_MAY_PETALBURG_TORCHIC, PetalburgCoast_Text_RivalDefeated
+	goto PetalburgCoast_EventScript_RivalAfter
+
+PetalburgCoast_EventScript_MayMudkip::
+	trainerbattle_no_intro TRAINER_MAY_PETALBURG_MUDKIP, PetalburgCoast_Text_RivalDefeated
+	goto PetalburgCoast_EventScript_RivalAfter
+
+PetalburgCoast_EventScript_BrendanTreecko::
+	trainerbattle_no_intro TRAINER_BRENDAN_PETALBURG_TREECKO, PetalburgCoast_Text_RivalDefeated
+	goto PetalburgCoast_EventScript_RivalAfter
+
+PetalburgCoast_EventScript_BrendanTorchic::
+	trainerbattle_no_intro TRAINER_BRENDAN_PETALBURG_TORCHIC, PetalburgCoast_Text_RivalDefeated
+	goto PetalburgCoast_EventScript_RivalAfter
+
+PetalburgCoast_EventScript_BrendanMudkip::
+	trainerbattle_no_intro TRAINER_BRENDAN_PETALBURG_MUDKIP, PetalburgCoast_Text_RivalDefeated
+	goto PetalburgCoast_EventScript_RivalAfter
+
+PetalburgCoast_EventScript_RivalAfter::
+	msgbox PetalburgCoast_Text_RivalAfter, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_COAST_RIVAL
+	setflag FLAG_HIDE_PETALBURG_CITY_SPLIT1_RIVAL
+	setflag FLAG_DEFEATED_PETALBURG_RIVAL
+	setvar VAR_SPLIT1_STATE, 3
+	fadescreen FADE_FROM_BLACK
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+PetalburgCoast_Text_RivalChallenge:
+	.string "{RIVAL}: {PLAYER}{KUN}! So you found\n"
+	.string "the EVERSTONE too!\p"
+	.string "Before you hand it to your dad,\n"
+	.string "let's see how strong you've gotten!$"
+
+PetalburgCoast_Text_RivalDefeated:
+	.string "Whoa… You're really strong now!$"
+
+PetalburgCoast_Text_RivalAfter:
+	.string "{RIVAL}: Okay, you're ready.\n"
+	.string "Go show the GYM LEADER what you've got!$"
 
 @ Split 1: after the Everstone, point the player at Viridian Forest (optional prep).
 PetalburgCoast_EventScript_HintFisherman::
@@ -21,8 +134,9 @@ PetalburgCoast_EventScript_HintViridian::
 	end
 
 PetalburgCoast_Text_HintBeforeStone:
-	.string "Something shiny washed up north of\n"
-	.string "here. Could be what you're after.$"
+	.string "Something shiny washed up at the far\n"
+	.string "south end of the coast. Could be\l"
+	.string "what you're after.$"
 
 PetalburgCoast_Text_HintViridian:
 	.string "I heard you're planning to challenge\n"
@@ -32,5 +146,73 @@ PetalburgCoast_Text_HintViridian:
 	.string "of OLDALE TOWN.\p"
 	.string "There's something there that could\n"
 	.string "help you in his GYM.$"
+
+@ ---- BOFA: new Split 1 trainer
+PetalburgCoast_EventScript_CoastSailor::
+	trainerbattle_single TRAINER_COAST_SAILOR, PetalburgCoast_Text_CoastSailorIntro, PetalburgCoast_Text_CoastSailorDefeat
+	msgbox PetalburgCoast_Text_CoastSailorPost, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgCoast_Text_CoastSailorIntro:
+	.string "Ahoy! This coast is my training\n"
+	.string "ground. Show me your stuff!$"
+
+PetalburgCoast_Text_CoastSailorDefeat:
+	.string "Blown off course!$"
+
+PetalburgCoast_Text_CoastSailorPost:
+	.string "The trainers further down the coast\n"
+	.string "are tougher than me.$"
+
+@ ---- BOFA: new Split 1 trainer
+PetalburgCoast_EventScript_CoastTuber::
+	trainerbattle_single TRAINER_COAST_TUBER, PetalburgCoast_Text_CoastTuberIntro, PetalburgCoast_Text_CoastTuberDefeat
+	msgbox PetalburgCoast_Text_CoastTuberPost, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgCoast_Text_CoastTuberIntro:
+	.string "My AZURILL is tiny but it hits\n"
+	.string "really, really hard!$"
+
+PetalburgCoast_Text_CoastTuberDefeat:
+	.string "Waaah! My float popped!$"
+
+PetalburgCoast_Text_CoastTuberPost:
+	.string "Huge Power makes little POKéMON\n"
+	.string "strong!$"
+
+@ ---- BOFA: new Split 1 trainer
+PetalburgCoast_EventScript_CoastBeauty::
+	trainerbattle_single TRAINER_COAST_BEAUTY, PetalburgCoast_Text_CoastBeautyIntro, PetalburgCoast_Text_CoastBeautyDefeat
+	msgbox PetalburgCoast_Text_CoastBeautyPost, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgCoast_Text_CoastBeautyIntro:
+	.string "Made it to the end of the coast?\n"
+	.string "Then face my seaside team!$"
+
+PetalburgCoast_Text_CoastBeautyDefeat:
+	.string "How rude… and how strong.$"
+
+PetalburgCoast_Text_CoastBeautyPost:
+	.string "NORMAN's GYM is no picnic either.\n"
+	.string "Good luck.$"
+
+@ ---- BOFA: new Split 1 trainer
+PetalburgCoast_EventScript_CoastHiker::
+	trainerbattle_single TRAINER_COAST_HIKER, PetalburgCoast_Text_CoastHikerIntro, PetalburgCoast_Text_CoastHikerDefeat
+	msgbox PetalburgCoast_Text_CoastHikerPost, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgCoast_Text_CoastHikerIntro:
+	.string "These sea cliffs are full of rocks\n"
+	.string "worth climbing! And battling!$"
+
+PetalburgCoast_Text_CoastHikerDefeat:
+	.string "Knocked flat like a pebble!$"
+
+PetalburgCoast_Text_CoastHikerPost:
+	.string "Rocks, ice, even a little dragon…\n"
+	.string "I catch what I find out here.$"
 
 `

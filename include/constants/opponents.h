@@ -904,6 +904,36 @@
 #define TRAINER_WRAITHWOOD_GRUNT_4              897
 #define TRAINER_ARCHIE_WRAITHWOOD               898
 #define TRAINER_PHOEBE_DEWFORD                  899
+#define TRAINER_R110_CELESTE                         900
+#define TRAINER_R110_FIONA                           901
+#define TRAINER_R110_ALISTAIR                        902
+#define TRAINER_R110_BLAISE                          903
+#define TRAINER_R110_ROWAN                           904
+#define TRAINER_R110_KOJI                            905
+#define TRAINER_R110_DRAVEN                          906
+#define TRAINER_R110_MARCEL                          907
+#define TRAINER_MATT_MUSEUM                          908
+#define TRAINER_GRUNT_FIERY_PATH_1                   909
+#define TRAINER_GRUNT_FIERY_PATH_2                   910
+#define TRAINER_GRUNT_MT_CHIMNEY_3                   911
+#define TRAINER_R102_TWINS                           912
+#define TRAINER_R104_RICH_BOY                        913
+#define TRAINER_COAST_SAILOR                         914
+#define TRAINER_COAST_TUBER                          915
+#define TRAINER_COAST_BEAUTY                         916
+#define TRAINER_GRANITE_HIKER                        917
+#define TRAINER_GRANITE_PICNICKER                    918
+#define TRAINER_GRANITE_HEX_MANIAC                   919
+#define TRAINER_GRANITE_BLACK_BELT                   920
+#define TRAINER_GRANITE_PSYCHIC                      921
+#define TRAINER_GRANITE_COOLTRAINER                  922
+#define TRAINER_R106_KINDLER                         923
+#define TRAINER_R106_SWIMMER                         924
+#define TRAINER_GROVE_HEX_MANIAC                     925
+#define TRAINER_COAST_HIKER                          926
+#define TRAINER_WOODS_BUG_MANIAC                     927
+#define TRAINER_R104_BATTLE_GIRL                     928
+#define TRAINER_R116_COOLTRAINER                     929
 
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, trainer ID space is capped by MAX_TRAINERS_COUNT
@@ -914,7 +944,7 @@
 //       (336 new free slots: 864-1199). This DOES shift every flag number after TRAINER_FLAGS_END and grows the save block by
 //       ~42 bytes, so any existing save files / savestates from before this change are no longer compatible -- start a fresh save.
 
-#define TRAINERS_COUNT                      900
+#define TRAINERS_COUNT                      930
 #define MAX_TRAINERS_COUNT                  1200
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

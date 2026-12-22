@@ -31,3 +31,35 @@ GraniteCave_B2F_Text_AnselPostBattle:
 	.string "Fossils turn up all over this cave.\n"
 	.string "Keep your eyes on the walls.$"
 
+@ ---- BOFA: new Split 3 trainer
+GraniteCave_B2F_EventScript_GraniteHiker::
+	trainerbattle_single TRAINER_GRANITE_HIKER, GraniteCave_B2F_Text_GraniteHikerIntro, GraniteCave_B2F_Text_GraniteHikerDefeat
+	msgbox GraniteCave_B2F_Text_GraniteHikerPost, MSGBOX_AUTOCLOSE
+	end
+
+GraniteCave_B2F_Text_GraniteHikerIntro:
+	.string "These tunnels go deeper than anyone\n"
+	.string "knows. My rock POKéMON love it!$"
+
+GraniteCave_B2F_Text_GraniteHikerDefeat:
+	.string "Crumbled like old sandstone…$"
+
+GraniteCave_B2F_Text_GraniteHikerPost:
+	.string "Watch your step down here.$"
+
+@ ---- BOFA: new Split 3 trainer
+GraniteCave_B2F_EventScript_GranitePicnicker::
+	trainerbattle_single TRAINER_GRANITE_PICNICKER, GraniteCave_B2F_Text_GranitePicnickerIntro, GraniteCave_B2F_Text_GranitePicnickerDefeat
+	msgbox GraniteCave_B2F_Text_GranitePicnickerPost, MSGBOX_AUTOCLOSE
+	end
+
+GraniteCave_B2F_Text_GranitePicnickerIntro:
+	.string "A picnic in a cave? Sure! The\n"
+	.string "POKéMON down here are adorable!$"
+
+GraniteCave_B2F_Text_GranitePicnickerDefeat:
+	.string "Aww, my lunch break is over.$"
+
+GraniteCave_B2F_Text_GranitePicnickerPost:
+	.string "SABLEYE love the gems in these walls.$"
+

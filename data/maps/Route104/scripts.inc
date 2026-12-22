@@ -1339,3 +1339,38 @@ Route104_Text_ExpertChestoBerry:
 Route104_Text_ExpertChestoBerryAfter:
 	.string "TRAINERS often have their POKéMON\n"
 	.string "hold BERRIES. They can turn a battle.$"
+
+@ ---- BOFA: new Split 1 trainer
+Route104_EventScript_R104RichBoy::
+	trainerbattle_single TRAINER_R104_RICH_BOY, Route104_Text_R104RichBoyIntro, Route104_Text_R104RichBoyDefeat
+	msgbox Route104_Text_R104RichBoyPost, MSGBOX_AUTOCLOSE
+	end
+
+Route104_Text_R104RichBoyIntro:
+	.string "My POKéMON are the finest money\n"
+	.string "can buy! Behold!$"
+
+Route104_Text_R104RichBoyDefeat:
+	.string "Daddy will hear about this!$"
+
+Route104_Text_R104RichBoyPost:
+	.string "Togepi's METRONOME is priceless,\n"
+	.string "you know.$"
+
+@ ---- BOFA: new Split 2 trainer
+Route104_EventScript_R104BattleGirl::
+	trainerbattle_single TRAINER_R104_BATTLE_GIRL, Route104_Text_R104BattleGirlIntro, Route104_Text_R104BattleGirlDefeat
+	msgbox Route104_Text_R104BattleGirlPost, MSGBOX_AUTOCLOSE
+	end
+
+Route104_Text_R104BattleGirlIntro:
+	.string "Nobody crosses this bridge without\n"
+	.string "getting past my fists first!$"
+
+Route104_Text_R104BattleGirlDefeat:
+	.string "You hit harder than you look!$"
+
+Route104_Text_R104BattleGirlPost:
+	.string "RUSTBORO is just north. Keep your\n"
+	.string "guard up!$"
+
