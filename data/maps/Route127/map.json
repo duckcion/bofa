@@ -32,6 +32,11 @@
       "map": "MAP_UNDERWATER_ROUTE127",
       "offset": 0,
       "direction": "dive"
+    },
+    {
+      "map": "MAP_DRAGONTIDE_ISLE",
+      "offset": -10,
+      "direction": "right"
     }
   ],
   "object_events": [
@@ -44,7 +49,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_ZINC",
+      "trainer_sight_or_berry_tree_id": "ITEM_SABLENITE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_127_ZINC"
     },
@@ -57,7 +62,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_CARBOS",
+      "trainer_sight_or_berry_tree_id": "ITEM_WATER_GEM",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_127_CARBOS"
     },

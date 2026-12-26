@@ -291,6 +291,8 @@ SlateportCity_Harbor_EventScript_FatMan::
 SlateportCity_Harbor_EventScript_CaptStern::
 	lock
 	faceplayer
+	checkitem ITEM_SCANNER
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_Harbor_EventScript_AskToTradeScanner
 	goto_if_set FLAG_BADGE07_GET, SlateportCity_Harbor_EventScript_CaptSternFerryOrScannerComment
 	goto_if_set FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE, SlateportCity_Harbor_EventScript_NeedDive
 	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, SlateportCity_Harbor_EventScript_TeamAquaLeftNeedDive
@@ -341,16 +343,17 @@ SlateportCity_Harbor_EventScript_AskToTradeScanner::
 SlateportCity_Harbor_EventScript_ChooseScannerTrade::
 	multichoice 0, 0, MULTI_STERN_DEEPSEA, FALSE
 	switch VAR_RESULT
-	case 0, SlateportCity_Harbor_EventScript_DeepSeaTooth
-	case 1, SlateportCity_Harbor_EventScript_DeepSeaScale
-	case 2, SlateportCity_Harbor_EventScript_DeclineTrade
+	case 0, SlateportCity_Harbor_EventScript_ChoiceBand
+	case 1, SlateportCity_Harbor_EventScript_ChoiceSpecs
+	case 2, SlateportCity_Harbor_EventScript_ChoiceScarf
+	case 3, SlateportCity_Harbor_EventScript_DeclineTrade
 	case MULTI_B_PRESSED, SlateportCity_Harbor_EventScript_DeclineTrade
 	end
 
-SlateportCity_Harbor_EventScript_DeepSeaTooth::
-	msgbox SlateportCity_Harbor_Text_TradeForDeepSeaTooth, MSGBOX_YESNO
+SlateportCity_Harbor_EventScript_ChoiceBand::
+	msgbox SlateportCity_Harbor_Text_TradeForChoiceBand, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_ChooseDifferentTrade
-	giveitem ITEM_DEEP_SEA_TOOTH
+	giveitem ITEM_CHOICE_BAND
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	removeitem ITEM_SCANNER
 	msgbox SlateportCity_Harbor_Text_HandedScannerToStern, MSGBOX_DEFAULT
@@ -358,10 +361,21 @@ SlateportCity_Harbor_EventScript_DeepSeaTooth::
 	goto SlateportCity_Harbor_EventScript_TradedScanner
 	end
 
-SlateportCity_Harbor_EventScript_DeepSeaScale::
-	msgbox SlateportCity_Harbor_Text_TradeForDeepSeaScale, MSGBOX_YESNO
+SlateportCity_Harbor_EventScript_ChoiceSpecs::
+	msgbox SlateportCity_Harbor_Text_TradeForChoiceSpecs, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_ChooseDifferentTrade
-	giveitem ITEM_DEEP_SEA_SCALE
+	giveitem ITEM_CHOICE_SPECS
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	removeitem ITEM_SCANNER
+	msgbox SlateportCity_Harbor_Text_HandedScannerToStern, MSGBOX_DEFAULT
+	setflag FLAG_EXCHANGED_SCANNER
+	goto SlateportCity_Harbor_EventScript_TradedScanner
+	end
+
+SlateportCity_Harbor_EventScript_ChoiceScarf::
+	msgbox SlateportCity_Harbor_Text_TradeForChoiceScarf, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_ChooseDifferentTrade
+	giveitem ITEM_CHOICE_SCARF
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	removeitem ITEM_SCANNER
 	msgbox SlateportCity_Harbor_Text_HandedScannerToStern, MSGBOX_DEFAULT
@@ -526,13 +540,17 @@ SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow:
 	.string "Well, okay, then. If you want to trade\n"
 	.string "your SCANNER, let me know.$"
 
-SlateportCity_Harbor_Text_TradeForDeepSeaTooth:
+SlateportCity_Harbor_Text_TradeForChoiceBand:
 	.string "CAPT. STERN: So you'll trade it for\n"
-	.string "my DEEPSEATOOTH?$"
+	.string "my CHOICE BAND?$"
 
-SlateportCity_Harbor_Text_TradeForDeepSeaScale:
+SlateportCity_Harbor_Text_TradeForChoiceSpecs:
 	.string "CAPT. STERN: So you'll trade it for\n"
-	.string "my DEEPSEASCALE?$"
+	.string "my CHOICE SPECS?$"
+
+SlateportCity_Harbor_Text_TradeForChoiceScarf:
+	.string "CAPT. STERN: So you'll trade it for\n"
+	.string "my CHOICE SCARF?$"
 
 SlateportCity_Harbor_Text_WhichOneDoYouWant:
 	.string "CAPT. STERN: Which one do you want?$"

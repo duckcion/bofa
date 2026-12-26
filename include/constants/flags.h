@@ -682,64 +682,64 @@
 #define FLAG_RECEIVED_MOM_POKEDEX_GIFTS 0x27B
 #define FLAG_BRINEY_FERRY_UNLOCKED 0x27C // BOFA: talked to Mr. Briney in Dewford after beating the Route 106 trainer
 #define FLAG_RECEIVED_STARTER_SUPPLIES_2 0x27D // BOFA: Littleroot supplies man's second batch (Max Potion/Revive/Full Heal/Max Elixir)
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
-#define FLAG_UNUSED_0x280  0x280 // Unused Flag
-#define FLAG_UNUSED_0x281  0x281 // Unused Flag
-#define FLAG_UNUSED_0x282  0x282 // Unused Flag
-#define FLAG_UNUSED_0x283  0x283 // Unused Flag
-#define FLAG_UNUSED_0x284  0x284 // Unused Flag
-#define FLAG_UNUSED_0x285  0x285 // Unused Flag
-#define FLAG_UNUSED_0x286  0x286 // Unused Flag
-#define FLAG_UNUSED_0x287  0x287 // Unused Flag
-#define FLAG_UNUSED_0x288  0x288 // Unused Flag
-#define FLAG_UNUSED_0x289  0x289 // Unused Flag
-#define FLAG_UNUSED_0x28A  0x28A // Unused Flag
-#define FLAG_UNUSED_0x28B  0x28B // Unused Flag
-#define FLAG_UNUSED_0x28C  0x28C // Unused Flag
-#define FLAG_UNUSED_0x28D  0x28D // Unused Flag
-#define FLAG_UNUSED_0x28E  0x28E // Unused Flag
-#define FLAG_UNUSED_0x28F  0x28F // Unused Flag
-#define FLAG_UNUSED_0x290  0x290 // Unused Flag
-#define FLAG_UNUSED_0x291  0x291 // Unused Flag
-#define FLAG_UNUSED_0x292  0x292 // Unused Flag
-#define FLAG_UNUSED_0x293  0x293 // Unused Flag
-#define FLAG_UNUSED_0x294  0x294 // Unused Flag
-#define FLAG_UNUSED_0x295  0x295 // Unused Flag
-#define FLAG_UNUSED_0x296  0x296 // Unused Flag
-#define FLAG_UNUSED_0x297  0x297 // Unused Flag
-#define FLAG_UNUSED_0x298  0x298 // Unused Flag
-#define FLAG_UNUSED_0x299  0x299 // Unused Flag
-#define FLAG_UNUSED_0x29A  0x29A // Unused Flag
-#define FLAG_UNUSED_0x29B  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
-#define FLAG_UNUSED_0x29D  0x29D // Unused Flag
-#define FLAG_UNUSED_0x29E  0x29E // Unused Flag
-#define FLAG_UNUSED_0x29F  0x29F // Unused Flag
-#define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
-#define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
-#define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag
-#define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
-#define FLAG_UNUSED_0x2A4  0x2A4 // Unused Flag
-#define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag
-#define FLAG_UNUSED_0x2A6  0x2A6 // Unused Flag
-#define FLAG_UNUSED_0x2A7  0x2A7 // Unused Flag
-#define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
-#define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
-#define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
-#define FLAG_UNUSED_0x2AB  0x2AB // Unused Flag
-#define FLAG_UNUSED_0x2AC  0x2AC // Unused Flag
-#define FLAG_UNUSED_0x2AD  0x2AD // Unused Flag
-#define FLAG_UNUSED_0x2AE  0x2AE // Unused Flag
-#define FLAG_UNUSED_0x2AF  0x2AF // Unused Flag
-#define FLAG_UNUSED_0x2B0  0x2B0 // Unused Flag
-#define FLAG_UNUSED_0x2B1  0x2B1 // Unused Flag
-#define FLAG_UNUSED_0x2B2  0x2B2 // Unused Flag
-#define FLAG_UNUSED_0x2B3  0x2B3 // Unused Flag
-#define FLAG_UNUSED_0x2B4  0x2B4 // Unused Flag
-#define FLAG_UNUSED_0x2B5  0x2B5 // Unused Flag
-#define FLAG_UNUSED_0x2B6  0x2B6 // Unused Flag
-#define FLAG_UNUSED_0x2B7  0x2B7 // Unused Flag
+#define FLAG_HIDE_WEATHER_INSTITUTE_TABITHA  0x27E // Split 6: Tabitha's scene after Shelly (set at new game)
+#define FLAG_HIDE_AQUA_HIDEOUT_MAGMA_ALLY  0x27F // Split 7: Magma grunt who heals you in the Aqua Hideout (set at new game, cleared by the Maxie truce)
+#define FLAG_HIDE_SOOTOPOLIS_MAXIE_TEST  0x280 // Split 8: Maxie outside Sootopolis Gym (set at new game, cleared by badge 8)
+#define FLAG_HIDE_SEAFLOOR_MAGMA_BLOCKER  0x281 // Split 8: Magma grunt holding the Seafloor Cavern until Maxie's test is passed
+#define FLAG_HIDE_SEAFLOOR_ROOM3_TAG  0x282 // Split 8: Matt and Maxie in Seafloor Cavern Room 3, hidden after the tag battle
+#define FLAG_HIDE_ABANDONED_SHIP_BLOCKERS  0x283 // Split 6: Magma lookouts on the Abandoned Ship (gone after Tabitha in New Mauville)
+#define FLAG_HIDE_ROUTE_118_GUARDS  0x284 // Split 6: Route 118 closed until Courtney is beaten on the Abandoned Ship
+#define FLAG_HIDE_MAUVILLE_GYM_GUARD  0x285 // Mauville Gym guard: shown after Wally, gone after Courtney in Rusturf Tunnel
+#define FLAG_HIDE_ROUTE_125_MAGMA_GUARD  0x286 // Split 8: Shoal Cave closed until Maxie's test
+#define FLAG_HIDE_NEW_MAUVILLE_TABITHA  0x287 // Tabitha in New Mauville
+#define FLAG_HIDE_ABANDONED_SHIP_COURTNEY  0x288 // Courtney on the Abandoned Ship
+#define FLAG_HIDE_RUSTURF_TUNNEL_COURTNEY  0x289 // Courtney in Rusturf Tunnel
+#define FLAG_HIDE_OLD_BASE_COURTNEY  0x28A // Courtney in the old Magma base
+#define FLAG_ITEM_VICTORY_ROAD_1F_VENUSAURITE  0x28B // BOFA item plan
+#define FLAG_ITEM_VICTORY_ROAD_B1F_CHOICE_BAND  0x28C // BOFA item plan
+#define FLAG_ITEM_VICTORY_ROAD_B2F_GENGARITE  0x28D // BOFA item plan
+#define FLAG_RECEIVED_BEEDRILLITE  0x28E // Route117 gift
+#define FLAG_RECEIVED_PIDGEOTITE  0x28F // Route127 gift
+#define FLAG_RECEIVED_BANETTITE  0x290 // RusturfTunnel gift
+#define FLAG_RECEIVED_CAMERUPTITE  0x291 // MtChimney gift
+#define FLAG_RECEIVED_MANECTITE  0x292 // MtChimney gift
+#define FLAG_RECEIVED_LEFTOVERS  0x293 // AquaHideout_UnusedRubyMap3 gift
+#define FLAG_RECEIVED_GYARADOSITE  0x294 // AquaHideout_B2F gift
+#define FLAG_RECEIVED_BLASTOISINITE  0x295 // MossdeepCity_SpaceCenter_2F gift
+#define FLAG_RECEIVED_MEGARING  0x296 // DewfordTown_Gym gift
+#define FLAG_RECEIVED_HOUNDOOMINITE  0x297 // LavaridgeTown_Gym_1F gift
+#define FLAG_RECEIVED_ALTARIANITE  0x298 // FortreeCity_Gym gift
+#define FLAG_RECEIVED_SWAMPERTITE  0x299 // SootopolisCity_Gym_1F gift
+#define FLAG_RECEIVED_AMPHAROSITE  0x29A // MauvilleCity gift
+#define FLAG_HIDE_ROUTE_117_GATEKEEPER  0x29B // BOFA custom locations
+#define FLAG_HIDE_FROSTVEIL_GLACIA  0x29C // BOFA custom locations
+#define FLAG_HIDE_DRAGONTIDE_DRAKE  0x29D // BOFA custom locations
+#define FLAG_RECEIVED_ABOMASITE  0x29E // BOFA custom locations
+#define FLAG_RECEIVED_GALECREST_STONE  0x29F // BOFA custom locations
+#define FLAG_RECEIVED_DRAGONTIDE_GIFT  0x2A0 // BOFA custom locations
+#define FLAG_RECEIVED_CEMETERY_KEY  0x2A1 // BOFA custom locations
+#define FLAG_HIDE_CEMETERY_SPIRITOMB  0x2A2 // BOFA custom locations
+#define FLAG_ITEM_HONEYWIND_GRASS_GEM  0x2A3 // BOFA custom locations
+#define FLAG_ITEM_HONEYWIND_BRIGHT_POWDER  0x2A4 // BOFA custom locations
+#define FLAG_ITEM_HONEYWIND_FAIRY_GEM  0x2A5 // BOFA custom locations
+#define FLAG_HIDDEN_ITEM_HONEYWIND_STAR_PIECE  0x2A6 // BOFA custom locations
+#define FLAG_ITEM_FROSTVEIL_SNOWBALL  0x2A7 // BOFA custom locations
+#define FLAG_ITEM_FROSTVEIL_HP_UP  0x2A8 // BOFA custom locations
+#define FLAG_ITEM_FROSTVEIL_ZINC  0x2A9 // BOFA custom locations
+#define FLAG_HIDDEN_ITEM_FROSTVEIL_REVIVE  0x2AA // BOFA custom locations
+#define FLAG_ITEM_GALECREST_PROTEIN  0x2AB // BOFA custom locations
+#define FLAG_HIDDEN_ITEM_GALECREST_PP_UP  0x2AC // BOFA custom locations
+#define FLAG_ITEM_MOONFEN_SLOWBRONITE  0x2AD // BOFA custom locations
+#define FLAG_ITEM_MOONFEN_KASIB_BERRY  0x2AE // BOFA custom locations
+#define FLAG_ITEM_MOONFEN_CARBOS  0x2AF // BOFA custom locations
+#define FLAG_ITEM_MOONFEN_CALCIUM  0x2B0 // BOFA custom locations
+#define FLAG_HIDDEN_ITEM_MOONFEN_MAX_REVIVE  0x2B1 // BOFA custom locations
+#define FLAG_ITEM_CEMETERY_DUSK_STONE  0x2B2 // BOFA custom locations
+#define FLAG_ITEM_CEMETERY_SPELL_TAG  0x2B3 // BOFA custom locations
+#define FLAG_HIDDEN_ITEM_CEMETERY_REAPER_CLOTH  0x2B4 // BOFA custom locations
+#define FLAG_HIDDEN_ITEM_CEMETERY_MAX_ELIXIR  0x2B5 // BOFA custom locations
+#define FLAG_ITEM_DRAGONTIDE_DRAGON_FANG  0x2B6 // BOFA custom locations
+#define FLAG_ITEM_DRAGONTIDE_HABAN_BERRY  0x2B7 // BOFA custom locations
 #define FLAG_UNUSED_0x2B8  0x2B8 // Unused Flag
 #define FLAG_UNUSED_0x2B9  0x2B9 // Unused Flag
 #define FLAG_UNUSED_0x2BA  0x2BA // Unused Flag

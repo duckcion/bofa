@@ -187,7 +187,8 @@ SPLIT_MAPS = {
         "MtPyre_3F", "MtPyre_4F", "MtPyre_5F", "MtPyre_6F", "LilycoveCity",
         "Route123", "Route124", "MossdeepCity", "MossdeepCity_Gym"],
     8: ["Route125", "Route126", "Route127", "Route128", "SootopolisCity",
-        "SootopolisCity_Gym_1F", "SootopolisCity_Gym_B1F", "SeafloorCavern_Room9"],
+        "SootopolisCity_Gym_1F", "SootopolisCity_Gym_B1F", "SeafloorCavern_Room9",
+        "MossdeepCity_SpaceCenter_1F", "MossdeepCity_SpaceCenter_2F"],
 }
 E4_MAPS = ["EverGrandeCity_Hall1", "EverGrandeCity_Hall2", "EverGrandeCity_Hall3",
            "EverGrandeCity_Hall4", "EverGrandeCity_Hall5",
@@ -198,6 +199,13 @@ E4_MAPS = ["EverGrandeCity_Hall1", "EverGrandeCity_Hall2", "EverGrandeCity_Hall3
 POSTGAME_MAPS = ["BattleFrontier", "TrainerHill", "SkyPillar", "AlteringCave",
                  "ArtisanCave", "DesertUnderpass", "MarineCave", "TerraCave",
                  "SouthernIsland", "FarawayIsland", "BirthIsland", "NavelRock"]
+
+
+# Trainers whose split isn't their map's: the Route 111 desert opens in Split 6.
+TRAINER_SPLIT_OVERRIDE = {"TRAINER_BEAU": "Split 6", "TRAINER_R111_RUIN_MANIAC": "Split 6", "TRAINER_R111_HIKER": "Split 6",
+                          # Magma's dig site: the tunnel's Verdanturf half, reached in Split 4.
+                          **{f"TRAINER_{t}": "Split 4" for t in ("GRUNT_RUSTURF_MAGMA_1", "GRUNT_RUSTURF_MAGMA_2", "RUSTURF_HIKER",
+                             "GRUNT_RUSTURF_MAGMA_3", "GRUNT_RUSTURF_MAGMA_4", "COURTNEY_RUSTURF")}}
 
 
 def map_to_split():
@@ -218,12 +226,17 @@ def classify_map(mapname, table):
     for prefix, label in (("BattleFrontier", "Postgame"), ("TrainerHill", "Postgame"),
                           ("EverGrandeCity", "Elite Four & Champion"),
                           ("VictoryRoad", "Elite Four & Champion"),
+                          ("HoneywindMeadow", "Split 4"), ("FrostveilCavern", "Split 5"), ("GalecrestCliffs", "Split 6"),
+                          ("MoonfenMire", "Split 7"), ("HollowbrookCemetery", "Split 7"), ("DragontideIsle", "Split 8"),
                           ("MtPyre", "Split 7"), ("SeafloorCavern", "Split 8"),
-                          ("AquaHideout", "Split 7"), ("MagmaHideout", "Split 7"),
-                          ("SafariZone", "Postgame"), ("MirageTower", "Split 5"),
-                          ("SSTidal", "Postgame"), ("AbandonedShip", "Split 4"),
-                          ("NewMauville", "Split 4"), ("ScorchedSlab", "Split 6"),
-                          ("ShoalCave", "Split 7"), ("TrickHouse", "Split 4"),
+                          ("AquaHideout_UnusedRubyMap", "Split 8"), ("AquaHideout", "Split 7"), ("MagmaHideout", "Split 7"),
+                          ("SafariZone", "Split 7"), ("MirageTower", "Split 5"),
+                          ("TrainerGrove", "Split 1"), ("MeteorFalls", "Split 5"), ("Route115", "Split 6"),
+                          ("Route132", "Split 8"), ("Route133", "Split 8"), ("Route134", "Split 8"),
+                          ("Underwater", "Split 8"), ("ArtisanCave", "Postgame"), ("NavelRock", "Postgame"),
+                          ("SSTidal", "Postgame"), ("AbandonedShip", "Split 6"),
+                          ("NewMauville", "Split 6"), ("ScorchedSlab", "Split 6"),
+                          ("ShoalCave", "Split 8"), ("TrickHouse", "Split 4"),
                           ("Route110_TrickHouse", "Split 4"),
                           ("LilycoveCity", "Split 7"), ("SlateportCity", "Split 4"),
                           ("MauvilleCity", "Split 4"), ("RustboroCity", "Split 2"),
@@ -594,6 +607,7 @@ def main():
         maps = locations.get(const, [])
         labels = {classify_map(m, split_table) for m in maps} or {"Unassigned"}
         label = sorted(labels)[0] if len(labels) == 1 else sorted(labels)[0]
+        label = TRAINER_SPLIT_OVERRIDE.get(const, label)
         by_split.setdefault(label, []).append(const)
 
     order = [f"Split {i}" for i in range(1, 9)] + ["Elite Four & Champion", "Postgame", "Unassigned"]
@@ -632,8 +646,10 @@ def main():
                     "Notes", "Status"]
     prog_rows, prog_fills = [], {}
     lvl_cap_type = E.config_value("include/config/caps.h", "B_LEVEL_CAP_TYPE")
+    # The cap in force until each badge is won, from src/caps.c.
+    badge_caps = {f: f"Lv {c}" for f, c in re.findall(r"\{\{(FLAG_BADGE0\d_GET)\}, (\d+)\}", E.read_current("src/caps.c") or "")}
     cap_status = (STATUS_NOT_IMPL if (lvl_cap_type or "").strip() == "LEVEL_CAP_NONE"
-                  else STATUS_UNVERIFIED)
+                  else STATUS_IMPLEMENTED)
     for n in range(1, 9):
         maps = gym_by_badge.get(n, [])
         flag = f"FLAG_BADGE0{n}_GET"
@@ -652,13 +668,13 @@ def main():
             status = "IMPLEMENTED (CONFLICT)"
             prog_fills[len(prog_rows)] = BAD_FILL
         prog_rows.append([n, f"Badge {n}", ", ".join(maps) or "(none)", flag,
-                          "Not enforced" if cap_status == STATUS_NOT_IMPL else "UNVERIFIED",
+                          "Not enforced" if cap_status == STATUS_NOT_IMPL else badge_caps.get(flag, "UNVERIFIED"),
                           notes, status])
     prog_rows.append(["-", "Level cap system", "src/caps.c, include/config/caps.h", "-",
                       f"B_LEVEL_CAP_TYPE = {lvl_cap_type or 'UNVERIFIED'}",
-                      "Engine supports level caps via LEVEL_CAP_FLAG_LIST / sLevelCapFlagMap, "
-                      "but the config selects LEVEL_CAP_NONE, so no cap is enforced. The "
-                      "boss-entry level restriction discussed in design notes is not implemented.",
+                      ("No cap is enforced." if cap_status == STATUS_NOT_IMPL else
+                       "Hard caps: no EXP or Rare Candy past the cap. Each split sheet lists its caps; "
+                       "the table is sLevelCaps in src/caps.c."),
                       cap_status])
     if cap_status == STATUS_NOT_IMPL:
         prog_fills[len(prog_rows) - 1] = WARN_FILL

@@ -1,4 +1,4 @@
-.set LOCALID_STEVEN, 19
+.set LOCALID_STEVEN, 16
 
 Route118_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route118_OnTransition
@@ -300,3 +300,35 @@ Route118_Text_RouteSign119:
 	.string "ROUTE 118\n"
 	.string "{UP_ARROW} ROUTE 119$"
 
+@ --- BOFA new areas ---
+Route118_EventScript_RoadGuard::
+	lock
+	faceplayer
+	goto_if_set FLAG_HIDE_ABANDONED_SHIP_BLOCKERS, Route118_EventScript_RoadGuardShip
+	msgbox Route118_Text_RoadGuard, MSGBOX_DEFAULT
+	release
+	end
+
+Route118_EventScript_RoadGuardShip::
+	msgbox Route118_Text_RoadGuardShip, MSGBOX_DEFAULT
+	release
+	end
+
+Route118_Text_RoadGuard:
+	.string "Sorry, ROUTE 118 is closed on\n"
+	.string "WATTSON's orders.\p"
+	.string "Somebody is draining the generator\n"
+	.string "in NEW MAUVILLE, and it's not safe\l"
+	.string "out here without power.\p"
+	.string "WATTSON is in the middle of\n"
+	.string "MAUVILLE CITY. Talk to him, then\l"
+	.string "SURF over from ROUTE 110.$"
+
+Route118_Text_RoadGuardShip:
+	.string "You got the generator back? Great\n"
+	.string "work!\p"
+	.string "But the stolen power cells are\n"
+	.string "still out there. We can't open the\l"
+	.string "road without them.\p"
+	.string "You heard they went to the\n"
+	.string "ABANDONED SHIP on ROUTE 108?$"

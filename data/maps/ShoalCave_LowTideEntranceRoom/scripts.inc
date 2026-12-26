@@ -4,6 +4,7 @@ ShoalCave_LowTideEntranceRoom_MapScripts::
 
 ShoalCave_LowTideEntranceRoom_OnTransition:
 	special UpdateShoalTideFlag
+	call_if_unset FLAG_HIDE_SEAFLOOR_MAGMA_BLOCKER, ShoalCave_LowTideEntranceRoom_EventScript_ForceLowTide
 	goto_if_set FLAG_SYS_SHOAL_TIDE, ShoalCave_LowTideEntranceRoom_EventScript_SetHighTide
 	goto ShoalCave_LowTideEntranceRoom_EventScript_SetLowTide
 
@@ -88,4 +89,44 @@ ShoalCave_LowTideEntranceRoom_EventScript_ResetShoalItems::
 	clearflag FLAG_RECEIVED_SHOAL_SHELL_3
 	clearflag FLAG_RECEIVED_SHOAL_SHELL_4
 	clearflag FLAG_SYS_SHOAL_ITEM
+	return
+
+@ --- BOFA new areas ---
+ShoalCave_LowTideEntranceRoom_EventScript_ShoalRanger::
+	trainerbattle_single TRAINER_SHOAL_RANGER, ShoalCave_LowTideEntranceRoom_Text_ShoalRangerIntro, ShoalCave_LowTideEntranceRoom_Text_ShoalRangerDefeat
+	msgbox ShoalCave_LowTideEntranceRoom_Text_ShoalRangerPost, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideEntranceRoom_EventScript_ShoalMagma1::
+	trainerbattle_single TRAINER_GRUNT_SHOAL_MAGMA_1, ShoalCave_LowTideEntranceRoom_Text_ShoalMagma1Intro, ShoalCave_LowTideEntranceRoom_Text_ShoalMagma1Defeat
+	msgbox ShoalCave_LowTideEntranceRoom_Text_ShoalMagma1Post, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideEntranceRoom_Text_ShoalRangerIntro:
+	.string "The tide's been stuck low ever\n"
+	.string "since those MAGMA people moved in\l"
+	.string "below.\p"
+	.string "Prove you can handle this cave!$"
+
+ShoalCave_LowTideEntranceRoom_Text_ShoalRangerDefeat:
+	.string "You can handle it!$"
+
+ShoalCave_LowTideEntranceRoom_Text_ShoalRangerPost:
+	.string "The cold gets worse the deeper you\n"
+	.string "go. Pack something warm.$"
+
+ShoalCave_LowTideEntranceRoom_Text_ShoalMagma1Intro:
+	.string "MAXIE made peace with a kid? Not\n"
+	.string "us! We follow COURTNEY now!$"
+
+ShoalCave_LowTideEntranceRoom_Text_ShoalMagma1Defeat:
+	.string "The old MAGMA would have won…$"
+
+ShoalCave_LowTideEntranceRoom_Text_ShoalMagma1Post:
+	.string "COURTNEY says MAXIE went soft.\n"
+	.string "She's never soft.$"
+
+@ The way to the old Magma base is only open at low tide, so the tide stays out until Courtney is beaten.
+ShoalCave_LowTideEntranceRoom_EventScript_ForceLowTide::
+	clearflag FLAG_SYS_SHOAL_TIDE
 	return

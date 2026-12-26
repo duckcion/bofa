@@ -430,3 +430,39 @@ PetalburgCoast_Text_CoastHikerPost:
 	.string "Rocks, ice, even a little dragon…\n"
 # 216 "data/maps/PetalburgCoast/scripts.pory"
 	.string "I catch what I find out here.$"
+# 217 "data/maps/PetalburgCoast/scripts.pory"
+
+# 218 "data/maps/PetalburgCoast/scripts.pory"
+PetalburgCoast_EventScript_Dockhand::
+# 219 "data/maps/PetalburgCoast/scripts.pory"
+	msgbox PetalburgCoast_Text_Dockhand, MSGBOX_NPC
+# 220 "data/maps/PetalburgCoast/scripts.pory"
+	end
+# 221 "data/maps/PetalburgCoast/scripts.pory"
+
+# 222 "data/maps/PetalburgCoast/scripts.pory"
+PetalburgCoast_EventScript_BeachKid::
+# 223 "data/maps/PetalburgCoast/scripts.pory"
+	msgbox PetalburgCoast_Text_BeachKid, MSGBOX_NPC
+# 224 "data/maps/PetalburgCoast/scripts.pory"
+	end
+# 225 "data/maps/PetalburgCoast/scripts.pory"
+
+# 226 "data/maps/PetalburgCoast/scripts.pory"
+PetalburgCoast_Text_Dockhand:
+# 227 "data/maps/PetalburgCoast/scripts.pory"
+	.string "Morning! Fresh fruit off the boats,\n"
+# 228 "data/maps/PetalburgCoast/scripts.pory"
+	.string "every single day.\p"
+# 229 "data/maps/PetalburgCoast/scripts.pory"
+	.string "Head south past the warehouse and\n"
+# 230 "data/maps/PetalburgCoast/scripts.pory"
+	.string "you'll reach the old lighthouse.$"
+# 231 "data/maps/PetalburgCoast/scripts.pory"
+
+# 232 "data/maps/PetalburgCoast/scripts.pory"
+PetalburgCoast_Text_BeachKid:
+# 233 "data/maps/PetalburgCoast/scripts.pory"
+	.string "I'm going to swim out to that little\n"
+# 234 "data/maps/PetalburgCoast/scripts.pory"
+	.string "island one day. Just watch me!$"

@@ -14,78 +14,78 @@
 cap 41
 === TRAINER_RICKY_1
 # Stat-item babies: Huge Power Marill, Deep Sea Tooth Clamperl, Thick Club Cubone.
-Marill @ Sitrus Berry | Huge Power | Adamant | 40 | Belly Drum, Aqua Jet, Play Rough, Waterfall
+Marill @ Sitrus Berry | Huge Power | Adamant | 40 | Belly Drum, Aqua Jet, Play Rough, Mega Kick
 Clamperl @ Deep Sea Tooth | Shell Armor | Modest | 40 | Shell Smash, Surf, Ice Beam, Shadow Ball
-Cubone @ Thick Club | Rock Head | Adamant | 40 | Bonemerang, Rock Slide, Double-Edge, Fire Punch
+Cubone @ Thick Club | Rock Head | Adamant | 40 | Bonemerang, Bone Rush, Double-Edge, Fire Punch
 Krabby @ Eviolite | Sheer Force | Adamant | 39 | Crabhammer, Knock Off, X-Scissor, Swords Dance
 
 === TRAINER_LOLA_1
 # Sun.
-Pansear @ Heat Rock | Gluttony | Timid | 40 | Sunny Day, Flamethrower, Grass Knot, Nasty Plot
+Pansear @ Eviolite | Gluttony | Timid | 40 | Will-O-Wisp, Flamethrower, Grass Knot, Nasty Plot
 Skiploom @ Eviolite | Chlorophyll | Jolly | 39 | Sleep Powder, Leech Seed, Seed Bomb, U-turn
 Exeggcute @ Eviolite | Chlorophyll | Modest | 40 | Solar Beam, Psychic, Sleep Powder, Leech Seed
 Ponyta @ Eviolite | Flame Body | Jolly | 39 | Flare Blitz, Wild Charge, Morning Sun, Will-O-Wisp
 
 === TRAINER_AUSTINA
 # Sun: Torkoal sets it, Chlorophyll sweepers follow.
-Torkoal @ Heat Rock | Shell Armor | Quiet | 38 | Sunny Day, Lava Plume, Stealth Rock, Solar Beam
+Torkoal @ Leftovers | Shell Armor | Quiet | 38 | Yawn, Eruption, Stealth Rock, Solar Beam
 Jumpluff @ Flying Gem | Chlorophyll | Jolly | 37 | Acrobatics, Seed Bomb, Sleep Powder, U-turn
 Gloom @ Eviolite | Chlorophyll | Modest | 38 | Sleep Powder, Giga Drain, Sludge Bomb, Moonblast
 Victreebel @ Life Orb | Chlorophyll | Naive | 38 | Solar Beam, Sludge Bomb, Weather Ball, Sucker Punch
-Magby @ Eviolite | Vital Spirit | Naive | 37 | Fire Punch, Thunder Punch, Cross Chop, Mach Punch
+Magby @ Eviolite | Vital Spirit | Naive | 37 | Fire Punch, Thunder Punch, Iron Tail, Mach Punch
 
 === TRAINER_GWEN
 # Sun: Castform sets it and changes type, Solar Power hits hard.
-SPECIES_CASTFORM_NORMAL @ Heat Rock | Forecast | Modest | 38 | Sunny Day, Weather Ball, Solar Beam, Thunderbolt
+SPECIES_CASTFORM_NORMAL @ Life Orb | Forecast | Modest | 38 | Flamethrower, Weather Ball, Solar Beam, Thunderbolt
 Sunflora @ Choice Specs | Solar Power | Modest | 38 | Solar Beam, Earth Power, Sludge Bomb, Giga Drain
 Charmeleon @ Eviolite | Solar Power | Timid | 38 | Flamethrower, Dragon Pulse, Solar Beam, Air Slash
 Lopunny @ Life Orb | Scrappy | Jolly | 38 | Fake Out, Return, High Jump Kick, Ice Punch
-Cacnea @ Eviolite | Water Absorb | Adamant | 37 | Spikes, Seed Bomb, Sucker Punch, Drain Punch
+Cacnea @ Eviolite | Water Absorb | Adamant | 37 | Spikes, Needle Arm, Sucker Punch, Drain Punch
 
 === TRAINER_HAILEY
 # Sun-boosted fire ghosts, and a Mean Look + Perish Song trap.
-Drifloon @ Heat Rock | Unburden | Timid | 39 | Sunny Day, Shadow Ball, Will-O-Wisp, Baton Pass
-Gastly @ Eviolite | Levitate | Timid | 37 | Mean Look, Perish Song, Protect, Will-O-Wisp
+Drifloon @ Eviolite | Unburden | Timid | 39 | Destiny Bond, Shadow Ball, Focus Blast, Baton Pass
+Gastly @ Eviolite | Levitate | Timid | 37 | Mean Look, Perish Song, Protect, Dazzling Gleam
 Banette @ Focus Sash | Cursed Body | Adamant | 37 | Destiny Bond, Shadow Claw, Knock Off, Sucker Punch
 Yamask @ Eviolite | Mummy | Bold | 39 | Will-O-Wisp, Hex, Pain Split, Haze
-Zorua @ Life Orb | Illusion | Timid | 38 | Nasty Plot, Dark Pulse, Flamethrower, Sludge Bomb
+Zorua @ Life Orb | Illusion | Timid | 38 | Grass Knot, Dark Pulse, Flamethrower, Sludge Bomb
 
 === TRAINER_HUEY
-Dewott @ Eviolite | Shell Armor | Adamant | 38 | Swords Dance, Razor Shell, Aqua Jet, Megahorn
+Dewott @ Eviolite | Shell Armor | Adamant | 38 | Iron Tail, Sacred Sword, Aqua Jet, Megahorn
 Poliwhirl @ Eviolite | Swift Swim | Adamant | 38 | Belly Drum, Waterfall, Brick Break, Ice Punch
-Kingler @ Life Orb | Sheer Force | Adamant | 39 | Crabhammer, X-Scissor, Rock Slide, Agility
+Kingler @ Life Orb | Sheer Force | Adamant | 39 | Crabhammer, X-Scissor, Stomp, Hammer Arm
 Bouffalant @ Choice Band | Sap Sipper | Adamant | 37 | Head Charge, Earthquake, Megahorn, Close Combat
 Barbaracle @ White Herb | Tough Claws | Adamant | 40 | Shell Smash, Razor Shell, Stone Edge, Cross Chop
 
 === TRAINER_EDMOND
 # Stealth Rock lead, Glare, then Hex on the paralysed / burned target.
 Pupitar @ Eviolite | Shed Skin | Adamant | 38 | Stealth Rock, Stone Edge, Earthquake, Dragon Dance
-Seviper @ Black Sludge | Shed Skin | Naive | 37 | Glare, Poison Jab, Flamethrower, Sucker Punch
+Seviper @ Black Sludge | Shed Skin | Naive | 37 | Glare, Poison Tail, Earthquake, Sucker Punch
 Jellicent @ Rocky Helmet | Water Absorb | Bold | 38 | Scald, Will-O-Wisp, Recover, Hex
-Stunky @ Eviolite | Aftermath | Jolly | 38 | Sucker Punch, Poison Jab, Assurance, Taunt
-Machoke @ Eviolite | Huge Power | Adamant | 37 | Close Combat, Knock Off, Bullet Punch, Rock Slide
+Stunky @ Eviolite | Aftermath | Jolly | 38 | Sucker Punch, Poison Jab, Play Rough, Iron Tail
+Machoke @ Eviolite | Huge Power | Adamant | 37 | Superpower, Knock Off, Bullet Punch, Stone Edge
 
 === TRAINER_CARTER
-Crawdaunt @ Life Orb | Adaptability | Adamant | 37 | Swords Dance, Crabhammer, Knock Off, Aqua Jet
-SPECIES_BASCULIN_RED_STRIPED @ Choice Band | Adaptability | Jolly | 37 | Waterfall, Crunch, Aqua Jet, Zen Headbutt
+Crawdaunt @ Life Orb | Adaptability | Adamant | 37 | Ice Punch, Crabhammer, Knock Off, Aqua Jet
+SPECIES_BASCULIN_RED_STRIPED @ Choice Band | Adaptability | Jolly | 37 | Rage, Crunch, Aqua Jet, Zen Headbutt
 Arbok @ Black Sludge | Intimidate | Jolly | 36 | Glare, Gunk Shot, Sucker Punch, Earthquake
-Chinchou @ Eviolite | Volt Absorb | Bold | 36 | Scald, Discharge, Confuse Ray, Thunder Wave
-Foongus @ Eviolite | Regenerator | Bold | 36 | Spore, Giga Drain, Clear Smog, Sludge Bomb
+Chinchou @ Eviolite | Volt Absorb | Bold | 36 | Scald, Thunder, Confuse Ray, Thunder Wave
+Foongus @ Eviolite | Regenerator | Bold | 36 | Spore, Giga Drain, Absorb, Sludge Bomb
 
 === TRAINER_MEL_AND_PAUL
 Double: Yes
 # Plus / Minus pair behind Prankster Tailwind and screens.
-Plusle @ Life Orb | Plus | Modest | 38 | Thunderbolt, Nasty Plot, Protect, Encore
-Minun @ Life Orb | Minus | Modest | 38 | Thunderbolt, Nasty Plot, Protect, Encore
-Volbeat @ Light Clay | Prankster | Bold | 37 | Tailwind, Light Screen, Encore, U-turn
+Plusle @ Life Orb | Plus | Modest | 38 | Thunderbolt, Nasty Plot, Protect, Hyper Voice
+Minun @ Life Orb | Minus | Modest | 38 | Thunderbolt, Hyper Voice, Protect, Encore
+Volbeat @ Light Clay | Prankster | Bold | 37 | Tailwind, Light Screen, Signal Beam, U-turn
 Illumise @ Mental Herb | Prankster | Bold | 37 | Tailwind, Thunder Wave, Encore, Bug Buzz
 
 # ---------------------------------------------------------------- Slateport Oceanic Museum (Team Aqua)
 === TRAINER_MATT_MUSEUM mega
 # Aqua Admin Matt: the game's first mega (Audino, 545) and Phione. Rain + Rest/Hydration, Shell Smash under rain.
 Phione @ Leftovers | Hydration | Calm | 40 | Rain Dance, Rest, Scald, Ice Beam
-Huntail @ White Herb | Swift Swim | Adamant | 39 | Shell Smash, Waterfall, Crunch, Ice Fang
-Crobat @ Sharp Beak | Infiltrator | Jolly | 39 | Brave Bird, Cross Poison, U-turn, Taunt
+Huntail @ White Herb | Swift Swim | Adamant | 39 | Shell Smash, Aqua Tail, Poison Tail, Ice Fang
+Crobat @ Sharp Beak | Infiltrator | Jolly | 39 | Brave Bird, Cross Poison, U-turn, Steel Wing
 Weezing @ Rocky Helmet | Levitate | Bold | 39 | Will-O-Wisp, Sludge Bomb, Fire Blast, Pain Split
 Druddigon @ Life Orb | Rough Skin | Adamant | 39 | Dragon Tail, Sucker Punch, Fire Punch, Stealth Rock
 Audino @ Audinite | Regenerator | Bold | 40 | Calm Mind, Dazzling Gleam, Flamethrower, Wish
@@ -95,13 +95,13 @@ Audino @ Audinite | Regenerator | Bold | 40 | Calm Mind, Dazzling Gleam, Flameth
 # Cute gimmicks: Light Ball Pikachu, Contrary Superpower Spinda, Simple Curse Bibarel.
 Pikachu @ Light Ball | Lightning Rod | Timid | 39 | Thunderbolt, Grass Knot, Surf, Volt Switch
 Spinda @ Life Orb | Contrary | Adamant | 39 | Superpower, Sucker Punch, Return, Trick Room
-Bibarel @ Leftovers | Simple | Adamant | 39 | Curse, Waterfall, Quick Attack, Rest
+Bibarel @ Leftovers | Simple | Adamant | 39 | Curse, Aqua Tail, Quick Attack, Double-Edge
 Slurpuff @ Sitrus Berry | Unburden | Adamant | 40 | Belly Drum, Play Rough, Drain Punch, Return
 Togetic @ Eviolite | Serene Grace | Calm | 39 | Air Slash, Nasty Plot, Roost, Dazzling Gleam
 
 === TRAINER_R110_ALISTAIR
 # Critical hits: Leek, Scope Lens, Super Luck, Sniper.
-Farfetchd @ Leek | Super Luck | Jolly | 39 | Leaf Blade, Brave Bird, Night Slash, Swords Dance
+Farfetchd @ Leek | Super Luck | Jolly | 39 | Leaf Blade, Brave Bird, Night Slash, Iron Tail
 Tranquill @ Eviolite | Super Luck | Jolly | 39 | Air Slash, Night Slash, U-turn, Roost
 Honchkrow @ Scope Lens | Super Luck | Adamant | 40 | Brave Bird, Night Slash, Sucker Punch, Superpower
 Fearow @ Scope Lens | Sniper | Jolly | 39 | Drill Peck, Drill Run, U-turn, Double-Edge
@@ -109,7 +109,7 @@ Porygon2 @ Eviolite | Trace | Calm | 40 | Tri Attack, Thunderbolt, Ice Beam, Rec
 
 === TRAINER_R110_BLAISE
 Braixen @ Eviolite | Magician | Timid | 40 | Fire Blast, Psyshock, Grass Knot, Calm Mind
-Numel @ Eviolite | Simple | Calm | 39 | Amnesia, Earth Power, Flamethrower, Rest
+Numel @ Eviolite | Simple | Calm | 39 | Amnesia, Earth Power, Flamethrower, Ancient Power
 Heatmor @ Sitrus Berry | Gluttony | Naive | 40 | Fire Blast, Sucker Punch, Giga Drain, Focus Blast
 Solrock @ Light Clay | Levitate | Bold | 39 | Reflect, Light Screen, Stealth Rock, Psychic
 Crustle @ White Herb | Sturdy | Jolly | 39 | Shell Smash, Rock Blast, X-Scissor, Earthquake
@@ -119,9 +119,9 @@ Crustle @ White Herb | Sturdy | Jolly | 39 | Shell Smash, Rock Blast, X-Scissor,
 === TRAINER_BRENDAN_ROUTE_110_TREECKO,TRAINER_BRENDAN_ROUTE_110_TORCHIC,TRAINER_BRENDAN_ROUTE_110_MUDKIP,TRAINER_MAY_ROUTE_110_TREECKO,TRAINER_MAY_ROUTE_110_TORCHIC,TRAINER_MAY_ROUTE_110_MUDKIP
 SPECIES_MEOWSTIC_M @ Light Clay | Prankster | Timid | 39 | Reflect, Light Screen, Thunder Wave, Psychic
 Heliolisk @ Choice Specs | Dry Skin | Timid | 39 | Thunderbolt, Hyper Voice, Surf, Volt Switch
-Talonflame @ Sharp Beak | Gale Wings | Adamant | 39 | Brave Bird, Flare Blitz, Swords Dance, Roost
+Talonflame @ Sharp Beak | Gale Wings | Adamant | 39 | Brave Bird, Flare Blitz, Steel Wing, Roost
 Chesnaught @ Leftovers | Bulletproof | Impish | 40 | Spiky Shield, Leech Seed, Drain Punch, Seed Bomb
-Delphox @ Life Orb | Magician | Timid | 40 | Fire Blast, Psyshock, Grass Knot, Calm Mind
+Delphox @ Life Orb | Magician | Timid | 40 | Fire Blast, Psyshock, Grass Knot, Dazzling Gleam
 Greninja @ Expert Belt | Protean | Naive | 41 | Hydro Pump, Dark Pulse, Ice Beam, Gunk Shot
 
 # ---------------------------------------------------------------- Route 110, after the rival (cap 44)
@@ -130,30 +130,30 @@ cap 44
 # Wonder Guard Shedinja behind Spikes / Stealth Rock leads.
 Shelmet @ Eviolite | Overcoat | Relaxed | 41 | Spikes, Bug Buzz, Giga Drain, Protect
 Whirlipede @ Eviolite | Speed Boost | Jolly | 41 | Toxic Spikes, Spikes, Poison Jab, Protect
-Larvesta @ Eviolite | Flame Body | Adamant | 42 | Flare Blitz, U-turn, Wild Charge, Morning Sun
-Yanmega @ Wide Lens | Speed Boost | Modest | 42 | Protect, Bug Buzz, Air Slash, Ancient Power
-Shedinja @ Lum Berry | Wonder Guard | Adamant | 41 | Shadow Sneak, X-Scissor, Will-O-Wisp, Protect
+Hippopotas @ Eviolite | Sand Force | Impish | 42 | Stealth Rock, Whirlwind, Earthquake, Slack Off
+Noctowl @ Leftovers | Tinted Lens | Calm | 42 | Whirlwind, Hurricane, Hyper Voice, Night Shade
+Shedinja @ Lum Berry | Wonder Guard | Adamant | 41 | Shadow Sneak, X-Scissor, Take Down, Protect
 
 === TRAINER_EDWIN_1
 # Paralysis and flinches: Serene Grace Headbutt behind Glare, Prankster burns.
-Dunsparce @ Leftovers | Serene Grace | Careful | 41 | Glare, Headbutt, Roost, Coil
-Sableye @ Leftovers | Prankster | Careful | 41 | Will-O-Wisp, Recover, Knock Off, Taunt
-Lickitung @ Eviolite | Cloud Nine | Careful | 41 | Swords Dance, Body Slam, Earthquake, Protect
+Dunsparce @ Leftovers | Serene Grace | Careful | 41 | Glare, Headbutt, Drill Run, Coil
+Sableye @ Leftovers | Prankster | Careful | 41 | Will-O-Wisp, Recover, Knock Off, Brick Break
+Lickitung @ Eviolite | Cloud Nine | Careful | 41 | Swords Dance, Body Slam, Earthquake, Power Whip
 Shuckle @ Mental Herb | Solid Rock | Bold | 41 | Sticky Web, Stealth Rock, Toxic, Encore
 Porygon @ Eviolite | Download | Modest | 42 | Tri Attack, Thunderbolt, Ice Beam, Recover
 
 === TRAINER_JOSEPH
 # Sound moves through Substitute; Scrappy hits Ghosts.
-Exploud @ Choice Specs | Scrappy | Modest | 42 | Boomburst, Fire Blast, Surf, Focus Blast
-Kricketune @ Choice Band | Technician | Adamant | 41 | Bug Bite, Aerial Ace, Knock Off, Fell Stinger
+Exploud @ Choice Specs | Scrappy | Modest | 42 | Boomburst, Fire Blast, Shadow Ball, Focus Blast
+Kricketune @ Choice Band | Technician | Adamant | 41 | Bug Bite, Aerial Ace, Knock Off, Brick Break
 Chatot @ Choice Scarf | Scrappy | Timid | 41 | Boomburst, Heat Wave, Hurricane, U-turn
-SPECIES_ROTOM_FAN @ Leftovers | Levitate | Timid | 41 | Air Slash, Thunderbolt, Volt Switch, Will-O-Wisp
+SPECIES_ROTOM_FAN @ Leftovers | Levitate | Timid | 41 | Hurricane, Thunderbolt, Volt Switch, Will-O-Wisp
 
 === TRAINER_R110_KOJI
 Blaziken @ Life Orb | Speed Boost | Adamant | 43 | Protect, Flare Blitz, High Jump Kick, Thunder Punch
-Sawk @ Focus Sash | Sturdy | Jolly | 42 | Close Combat, Knock Off, Stone Edge, Bulk Up
+Sawk @ Focus Sash | Sturdy | Jolly | 42 | Close Combat, Knock Off, Stone Edge, Earthquake
 Breloom @ Life Orb | Technician | Jolly | 42 | Spore, Mach Punch, Bullet Seed, Rock Tomb
-Poliwrath @ Sitrus Berry | Swift Swim | Adamant | 42 | Bulk Up, Waterfall, Drain Punch, Ice Punch
+Poliwrath @ Sitrus Berry | Swift Swim | Adamant | 42 | Earthquake, Waterfall, Drain Punch, Ice Punch
 Zangoose @ Toxic Orb | Toxic Boost | Jolly | 42 | Swords Dance, Facade, Close Combat, Quick Attack
 
 === TRAINER_EDWARD
@@ -162,27 +162,27 @@ Bronzong @ Mental Herb | Levitate | Relaxed | 42 | Trick Room, Gyro Ball, Earthq
 Dusclops @ Eviolite | Frisk | Sassy | 41 | Trick Room, Night Shade, Will-O-Wisp, Pain Split
 Slowbro @ Leftovers | Regenerator | Quiet | 42 | Trick Room, Scald, Psychic, Fire Blast
 Rhydon @ Eviolite | Lightning Rod | Brave | 42 | Earthquake, Stone Edge, Megahorn, Ice Punch
-Camerupt @ Sitrus Berry | Solid Rock | Quiet | 42 | Eruption, Earth Power, Fire Blast, Yawn
+Camerupt @ Sitrus Berry | Solid Rock | Quiet | 42 | Eruption, Earth Power, Ancient Power, Yawn
 
 === TRAINER_ALYSSA
 # Hazards + phazing.
 Klefki @ Light Clay | Prankster | Calm | 42 | Spikes, Reflect, Light Screen, Thunder Wave
 Forretress @ Rocky Helmet | Overcoat | Relaxed | 42 | Stealth Rock, Spikes, Volt Switch, Gyro Ball
 Garbodor @ Black Sludge | Aftermath | Impish | 41 | Toxic Spikes, Gunk Shot, Drain Punch, Haze
-Donphan @ Leftovers | Battle Armor | Adamant | 42 | Earthquake, Ice Shard, Knock Off, Roar
+Donphan @ Leftovers | Battle Armor | Adamant | 42 | Earthquake, Ice Shard, Knock Off, Fire Fang
 Mandibuzz @ Leftovers | Overcoat | Impish | 42 | Foul Play, Roost, Whirlwind, Toxic
 
 === TRAINER_R110_DRAVEN
 Vibrava @ Eviolite | Levitate | Jolly | 43 | Earthquake, Dragon Claw, U-turn, Rock Slide
 Fraxure @ Eviolite | Mold Breaker | Jolly | 43 | Dragon Dance, Outrage, Earthquake, Poison Jab
-Seadra @ Scope Lens | Sniper | Timid | 42 | Focus Energy, Hydro Pump, Dragon Pulse, Ice Beam
-Dragonair @ Leftovers | Shed Skin | Adamant | 43 | Dragon Dance, Rest, Outrage, Extreme Speed
+Seadra @ Scope Lens | Sniper | Timid | 42 | Signal Beam, Hydro Pump, Dragon Pulse, Ice Beam
+Dragonair @ Leftovers | Shed Skin | Adamant | 43 | Dragon Dance, Thunder, Outrage, Extreme Speed
 Zweilous @ Eviolite | Hustle | Adamant | 43 | Outrage, Crunch, Dragon Tail, Iron Head
 
 === TRAINER_DALE
 # Rain: swimmers, and a Dry Skin Toxicroak that heals in it.
 Ludicolo @ Damp Rock | Swift Swim | Modest | 42 | Rain Dance, Giga Drain, Surf, Ice Beam
-Kabutops @ Life Orb | Swift Swim | Adamant | 42 | Swords Dance, Waterfall, Stone Edge, Aqua Jet
+Kabutops @ Life Orb | Swift Swim | Adamant | 42 | Brick Break, Waterfall, Stone Edge, Aqua Jet
 Omastar @ Focus Sash | Swift Swim | Modest | 42 | Spikes, Hydro Pump, Ice Beam, Earth Power
 Emolga @ Damp Rock | Static | Timid | 41 | Rain Dance, Thunder, Hurricane, U-turn
 Toxicroak @ Black Sludge | Dry Skin | Jolly | 42 | Swords Dance, Drain Punch, Gunk Shot, Sucker Punch
@@ -192,32 +192,32 @@ Toxicroak @ Black Sludge | Dry Skin | Jolly | 42 | Swords Dance, Drain Punch, Gu
 Kadabra @ Eviolite | Magic Guard | Timid | 42 | Psychic, Shadow Ball, Focus Blast, Energy Ball
 Gothorita @ Eviolite | Shadow Tag | Calm | 42 | Calm Mind, Psyshock, Rest, Thunderbolt
 Houndoom @ Life Orb | Unnerve | Timid | 42 | Nasty Plot, Dark Pulse, Fire Blast, Sludge Bomb
-Xatu @ Sitrus Berry | Magic Bounce | Timid | 42 | Psychic, Air Slash, Thunder Wave, U-turn
-Gallade @ Choice Band | Justified | Jolly | 43 | Close Combat, Psycho Cut, Ice Punch, Leaf Blade
+Xatu @ Sitrus Berry | Magic Bounce | Timid | 42 | Psychic, Air Slash, Shadow Ball, U-turn
+Gallade @ Choice Band | Justified | Jolly | 43 | Close Combat, Psycho Cut, Ice Punch, Stone Edge
 
 === TRAINER_R110_MARCEL
 # Sand.
 Boldore @ Smooth Rock | Sturdy | Adamant | 42 | Sandstorm, Stone Edge, Earthquake, Explosion
 Herdier @ Eviolite | Sand Rush | Jolly | 42 | Return, Crunch, Wild Charge, Play Rough
-Golem @ Weakness Policy | Shell Armor | Adamant | 43 | Stealth Rock, Earthquake, Stone Edge, Explosion
+Golem @ Weakness Policy | Shell Armor | Adamant | 43 | Stealth Rock, Earthquake, Head Smash, Explosion
 Diggersby @ Choice Band | Huge Power | Adamant | 42 | Earthquake, Return, U-turn, Quick Attack
-Torterra @ Leftovers | Thick Fat | Adamant | 43 | Wood Hammer, Earthquake, Stone Edge, Synthesis
+Torterra @ Leftovers | Thick Fat | Adamant | 43 | Wood Hammer, Earthquake, Stone Edge, Swallow
 
 # ---------------------------------------------------------------- Wally, Mauville (cap boss, 44)
 === TRAINER_WALLY_MAUVILLE mega
-Altaria @ Sitrus Berry | Cloud Nine | Adamant | 42 | Dragon Dance, Dragon Claw, Earthquake, Roost
+Altaria @ Sitrus Berry | Cloud Nine | Adamant | 42 | Dragon Dance, Dragon Rush, Earthquake, Iron Tail
 Electivire @ Life Orb | Adaptability | Adamant | 43 | Wild Charge, Ice Punch, Cross Chop, Earthquake
 Roserade @ Life Orb | Technician | Timid | 43 | Sleep Powder, Giga Drain, Sludge Bomb, Shadow Ball
 Delcatty @ Silk Scarf | Wonder Skin | Jolly | 42 | Fake Out, Double-Edge, Sucker Punch, Wild Charge
-Gardevoir @ Gardevoirite | Trace | Timid | 44 | Calm Mind, Moonblast, Psyshock, Focus Blast
+Gardevoir @ Gardevoirite | Trace | Timid | 44 | Ice Beam, Moonblast, Psyshock, Focus Blast
 
 # ---------------------------------------------------------------- Route 117 + Cycling Road (cap 47)
 cap 47
 === TRAINER_AISHA
-Medicham @ Sitrus Berry | Pure Power | Adamant | 44 | Fake Out, High Jump Kick, Zen Headbutt, Thunder Punch
-Lucario @ Life Orb | Adaptability | Jolly | 45 | Swords Dance, Close Combat, Extreme Speed, Ice Punch
-Primeape @ Choice Scarf | Defiant | Jolly | 44 | Close Combat, U-turn, Gunk Shot, Stone Edge
-Weavile @ Focus Sash | Technician | Jolly | 44 | Swords Dance, Knock Off, Ice Shard, Low Kick
+Medicham @ Sitrus Berry | Pure Power | Adamant | 44 | Fake Out, High Jump Kick, Psycho Cut, Ice Punch
+Lucario @ Life Orb | Adaptability | Jolly | 45 | Bonemerang, Close Combat, Extreme Speed, Ice Punch
+Primeape @ Choice Scarf | Defiant | Jolly | 44 | Close Combat, U-turn, Gunk Shot, Head Smash
+Weavile @ Focus Sash | Technician | Jolly | 44 | Aerial Ace, Knock Off, Ice Shard, Low Kick
 Miltank @ Leftovers | Scrappy | Impish | 44 | Milk Drink, Body Slam, Earthquake, Stealth Rock
 
 === TRAINER_ANNA_AND_MEG_1
@@ -230,17 +230,17 @@ Dugtrio @ Focus Sash | Arena Trap | Jolly | 44 | Rock Slide, Sucker Punch, Earth
 
 === TRAINER_BRANDI
 # Simple Calm Mind into Stored Power.
-Swoobat @ White Herb | Simple | Timid | 44 | Calm Mind, Stored Power, Air Slash, Roost
+Swoobat @ White Herb | Simple | Timid | 44 | Calm Mind, Stored Power, Air Slash, Shadow Ball
 Gothitelle @ Leftovers | Competitive | Calm | 45 | Calm Mind, Psyshock, Thunderbolt, Rest
 Vaporeon @ Leftovers | Hydration | Bold | 45 | Scald, Wish, Protect, Ice Beam
-SPECIES_PORYGON_Z @ Choice Scarf | Download | Timid | 44 | Tri Attack, Thunderbolt, Ice Beam, Dark Pulse
+SPECIES_PORYGON_Z @ Choice Scarf | Download | Timid | 44 | Tri Attack, Aura Sphere, Ice Beam, Dark Pulse
 Beheeyem @ Choice Specs | Analytic | Quiet | 44 | Psychic, Shadow Ball, Thunderbolt, Signal Beam
 
 === TRAINER_DEREK
-Pinsir @ Life Orb | Moxie | Jolly | 45 | Swords Dance, X-Scissor, Earthquake, Close Combat
+Pinsir @ Life Orb | Moxie | Jolly | 45 | Rock Slide, X-Scissor, Earthquake, Close Combat
 Scizor @ Choice Band | Technician | Adamant | 45 | Bullet Punch, U-turn, Superpower, Knock Off
 Armaldo @ Leftovers | Battle Armor | Adamant | 44 | Stealth Rock, Rapid Spin, X-Scissor, Stone Edge
-Gliscor @ Toxic Orb | Poison Heal | Jolly | 45 | Swords Dance, Earthquake, Knock Off, Roost
+Gliscor @ Toxic Orb | Poison Heal | Jolly | 45 | Swords Dance, Earthquake, Knock Off, Aerial Ace
 Cradily @ Leftovers | Storm Drain | Careful | 44 | Giga Drain, Recover, Rock Slide, Toxic
 
 === TRAINER_DYLAN_1
@@ -271,14 +271,14 @@ Bisharp @ Life Orb | Defiant | Adamant | 44 | Sucker Punch, Iron Head, Knock Off
 Pawniard @ Eviolite | Defiant | Adamant | 44 | Sucker Punch, Iron Head, Knock Off, Swords Dance
 Krookodile @ Choice Scarf | Intimidate | Jolly | 45 | Earthquake, Knock Off, Stone Edge, U-turn
 Inkay @ Eviolite | Contrary | Adamant | 44 | Superpower, Knock Off, Psycho Cut, Sucker Punch
-Onix @ Eviolite | Rock Head | Impish | 44 | Stealth Rock, Earthquake, Iron Head, Roar
-Mantine @ Leftovers | Swift Swim | Bold | 44 | Scald, Air Slash, Haze, Toxic
+Onix @ Eviolite | Rock Head | Impish | 44 | Stealth Rock, Earthquake, Head Smash, Roar
+Mantine @ Leftovers | Swift Swim | Bold | 44 | Scald, Air Slash, Haze, Ice Beam
 
 # ---------------------------------------------------------------- Mauville Gym (1-3 Electric each, rest covers their weaknesses)
 === TRAINER_BEN
-Raichu @ Life Orb | Lightning Rod | Timid | 45 | Nasty Plot, Thunderbolt, Focus Blast, Grass Knot
+Raichu @ Life Orb | Lightning Rod | Timid | 45 | Surf, Thunderbolt, Focus Blast, Grass Knot
 Pachirisu @ Sitrus Berry | Volt Absorb | Impish | 44 | Super Fang, Nuzzle, U-turn, Follow Me
-SPECIES_ROTOM_HEAT @ Choice Scarf | Levitate | Timid | 45 | Overheat, Thunderbolt, Volt Switch, Will-O-Wisp
+SPECIES_ROTOM_HEAT @ Choice Scarf | Levitate | Timid | 45 | Overheat, Thunderbolt, Volt Switch, Shadow Ball
 Nidoqueen @ Life Orb | Sheer Force | Modest | 45 | Earth Power, Sludge Wave, Ice Beam, Fire Blast
 SPECIES_GOURGEIST_AVERAGE @ Leftovers | Frisk | Impish | 44 | Will-O-Wisp, Leech Seed, Shadow Sneak, Seed Bomb
 
@@ -288,14 +288,14 @@ Galvantula @ Focus Sash | Compound Eyes | Timid | 45 | Sticky Web, Thunder, Bug 
 Masquerain @ Focus Sash | Intimidate | Timid | 44 | Quiver Dance, Bug Buzz, Air Slash, Hydro Pump
 Dedenne @ Sitrus Berry | Cheek Pouch | Timid | 45 | Thunderbolt, Dazzling Gleam, Super Fang, U-turn
 Accelgor @ Life Orb | Unburden | Timid | 44 | Bug Buzz, Focus Blast, Energy Ball, Spikes
-Quilava @ Eviolite | Flash Fire | Timid | 44 | Fire Blast, Focus Blast, Extrasensory, Eruption
+Quilava @ Eviolite | Flash Fire | Timid | 44 | Swift, Focus Blast, Extrasensory, Eruption
 
 === TRAINER_KIRK
 # Rain: Thunder never misses.
-Politoed @ Damp Rock | Regenerator | Bold | 45 | Rain Dance, Scald, Encore, Hypnosis
+Politoed @ Damp Rock | Regenerator | Bold | 45 | Rain Dance, Scald, Ice Beam, Hypnosis
 Electabuzz @ Eviolite | Vital Spirit | Naive | 45 | Thunder, Cross Chop, Ice Punch, Volt Switch
 SPECIES_ROTOM @ Damp Rock | Levitate | Timid | 45 | Rain Dance, Thunder, Shadow Ball, Volt Switch
-Floatzel @ Life Orb | Swift Swim | Jolly | 45 | Waterfall, Ice Punch, Aqua Jet, Bulk Up
+Floatzel @ Life Orb | Swift Swim | Jolly | 45 | Waterfall, Ice Punch, Aqua Jet, Crunch
 Muk @ Black Sludge | Poison Touch | Adamant | 44 | Gunk Shot, Knock Off, Drain Punch, Shadow Sneak
 
 === TRAINER_SHAWN
@@ -307,16 +307,16 @@ Ivysaur @ Eviolite | Chlorophyll | Bold | 44 | Leech Seed, Sludge Bomb, Giga Dra
 
 === TRAINER_VIVIAN
 Pangoro @ Choice Band | Iron Fist | Adamant | 46 | Hammer Arm, Knock Off, Gunk Shot, Bullet Punch
-SPECIES_ROTOM_MOW @ Leftovers | Levitate | Timid | 45 | Leaf Storm, Thunderbolt, Volt Switch, Will-O-Wisp
-Rampardos @ Choice Scarf | Sheer Force | Adamant | 45 | Rock Slide, Zen Headbutt, Fire Punch, Earthquake
-Hitmonlee @ White Herb | Unburden | Adamant | 45 | Close Combat, Knock Off, Stone Edge, Fake Out
+SPECIES_ROTOM_MOW @ Leftovers | Levitate | Timid | 45 | Leaf Storm, Thunderbolt, Volt Switch, Shadow Ball
+Rampardos @ Choice Scarf | Sheer Force | Adamant | 45 | Head Smash, Zen Headbutt, Superpower, Earthquake
+Hitmonlee @ White Herb | Unburden | Adamant | 45 | High Jump Kick, Knock Off, Stone Edge, Fake Out
 Eelektrik @ Eviolite | Levitate | Relaxed | 44 | Discharge, Crunch, U-turn, Thunder Wave
 
 # ---------------------------------------------------------------- Wattson (cap boss, 47)
 === TRAINER_WATTSON_1 mega
 SPECIES_ROTOM_WASH @ Leftovers | Levitate | Bold | 46 | Will-O-Wisp, Hydro Pump, Volt Switch, Pain Split
 Magnezone @ Air Balloon | Analytic | Modest | 46 | Thunderbolt, Flash Cannon, Signal Beam, Volt Switch
-Electrode @ Light Clay | Aftermath | Timid | 45 | Reflect, Light Screen, Taunt, Explosion
-Lanturn @ Sitrus Berry | Volt Absorb | Calm | 45 | Scald, Thunderbolt, Ice Beam, Thunder Wave
-Manectric @ Life Orb | Lightning Rod | Timid | 46 | Thunderbolt, Flamethrower, Volt Switch, Overheat
+Ferrothorn @ Rocky Helmet | Iron Barbs | Relaxed | 45 | Stealth Rock, Leech Seed, Power Whip, Gyro Ball
+SPECIES_THUNDURUS_INCARNATE @ Life Orb | Defiant | Timid | 46 | Nasty Plot, Thunderbolt, Focus Blast, Grass Knot
+Drifblim @ Sitrus Berry | Unburden | Timid | 46 | Calm Mind, Shadow Ball, Hurricane, Will-O-Wisp
 Ampharos @ Ampharosite | No Guard | Modest | 47 | Zap Cannon, Dragon Pulse, Focus Blast, Agility

@@ -1,0 +1,31 @@
+# Older Split 1-3 trainers re-teamed for type variety (2026-12-24).
+cap 14
+=== TRAINER_ALLEN
+Zigzagoon @ Silk Scarf | Gluttony | Adamant | 8 | Quick Attack, Sand Attack, Headbutt, Rock Smash
+Shinx @ Oran Berry | Guts | Adamant | 8 | Spark, Bite, Leer, Charge
+Pidgey @ Sharp Beak | Tangled Feet | Modest | 9 | Gust, Quick Attack, Sand Attack, Mud-Slap
+
+cap 17
+=== TRAINER_RANDALL
+Minccino @ Oran Berry | Skill Link | Adamant | 14 | Tail Slap, Bullet Seed, Rock Blast, Encore
+Gothita @ Sitrus Berry | Frisk | Modest | 15 | Psybeam, Fake Tears, Tickle, Double Slap
+Aipom @ Silk Scarf | Technician | Adamant | 15 | Fake Out, Quick Attack, U-turn, Pursuit
+
+cap 24
+=== TRAINER_ROUTE116_DIANA
+Snover @ Icy Rock | Soundproof | Calm | 23 | Hail, Icy Wind, Leech Seed, Protect
+Vanillite @ Focus Sash | Snow Cloak | Modest | 23 | Blizzard, Icy Wind, Acid Armor, Water Pulse
+Mareep @ Eviolite | Static | Modest | 23 | Dazzling Gleam, Charge Beam, Thunder Wave, Protect
+
+=== TRAINER_ROUTE116_PRESTON
+Duosion @ Eviolite | Magic Guard | Quiet | 23 | Trick Room, Psybeam, Helping Hand, Shadow Ball
+Honedge @ Eviolite | No Guard | Brave | 23 | Shadow Sneak, Iron Head, Aerial Ace, Brick Break
+
+cap 32
+# The one themed regular trainer: a fossil collector.
+=== TRAINER_ANSEL
+Lileep @ Eviolite | Storm Drain | Calm | 30 | Giga Drain, Ancient Power, Recover, Stealth Rock
+Cranidos @ Muscle Band | Mold Breaker | Jolly | 30 | Head Smash, Zen Headbutt, Fire Punch, Rock Polish
+Relicanth @ Rindo Berry | Rock Head | Adamant | 30 | Rock Slide, Waterfall, Earthquake, Yawn
+Archen @ Flying Gem | Defeatist | Jolly | 30 | Acrobatics, Rock Slide, U-turn, Quick Attack
+Aurorus @ Never-Melt Ice | Refrigerate | Modest | 30 | Ice Beam, Ancient Power, Earth Power, Thunder Wave

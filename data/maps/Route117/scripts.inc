@@ -1,6 +1,6 @@
 .set LOCALID_DAYCARE_MAN, 3
-.set LOCALID_DAYCARE_MON_0, 25
-.set LOCALID_DAYCARE_MON_1, 26
+.set LOCALID_DAYCARE_MON_0, 20
+.set LOCALID_DAYCARE_MON_1, 21
 
 Route117_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route117_OnTransition
@@ -159,8 +159,15 @@ Route117_EventScript_RematchMaria::
 	end
 
 Route117_EventScript_Derek::
-	trainerbattle_single TRAINER_DEREK, Route117_Text_DerekIntro, Route117_Text_DerekDefeat
-	msgbox Route117_Text_DerekPostBattle, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_DEREK, Route117_Text_DerekIntro, Route117_Text_DerekDefeat, Route117_EventScript_BeedrilliteReward
+	goto Route117_EventScript_BeedrilliteReward
+
+Route117_EventScript_BeedrilliteReward::
+	lock
+	faceplayer
+	call_if_unset FLAG_RECEIVED_BEEDRILLITE, Route117_EventScript_GiveBeedrillite
+	msgbox Route117_Text_DerekPostBattle, MSGBOX_DEFAULT
+	release
 	end
 
 Route117_EventScript_Anna::
@@ -241,3 +248,32 @@ Route117_Text_RouteSignMauville:
 Route117_Text_DayCareSign:
 	.string "POKéMON DAY CARE\n"
 	.string "“Let us raise your POKéMON.”$"
+
+Route117_EventScript_GiveBeedrillite::
+	msgbox Route117_Text_GiveBeedrillite, MSGBOX_DEFAULT
+	giveitem ITEM_BEEDRILLITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_BEEDRILLITE
+	return
+
+Route117_Text_GiveBeedrillite:
+	.string "My BUGS deserve a trainer like you.\n"
+	.string "Take this BEEDRILLITE!$"
+
+@ --- BOFA custom locations ---
+Route117_EventScript_Gatekeeper::
+	lock
+	faceplayer
+	msgbox Route117_Text_Gatekeeper, MSGBOX_DEFAULT
+	release
+	end
+
+Route117_Text_Gatekeeper:
+	.string "The road to VERDANTURF is locked.\n"
+	.string "MELISSA's orders.\p"
+	.string "Red hooded people have been\n"
+	.string "sneaking around, so she took the\l"
+	.string "key.\p"
+	.string "She's in the GREENHOUSE at the far\n"
+	.string "end of HONEYWIND MEADOW, south of\l"
+	.string "here.$"

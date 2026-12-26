@@ -22,6 +22,11 @@
       "map": "MAP_ROUTE114",
       "offset": -40,
       "direction": "right"
+    },
+    {
+      "map": "MAP_GALECREST_CLIFFS",
+      "offset": 0,
+      "direction": "up"
     }
   ],
   "object_events": [
@@ -125,7 +130,7 @@
       "movement_range_x": 2,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_TM_SHOCK_WAVE",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM_STEEL_WING",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_115_TM_SHOCK_WAVE"
     },
@@ -138,7 +143,7 @@
       "movement_range_x": 1,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_SOFT_SAND",
+      "trainer_sight_or_berry_tree_id": "ITEM_FIGHTING_GEM",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_115_SOFT_SAND"
     },
@@ -268,7 +273,7 @@
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_HEAL_POWDER",
+      "trainer_sight_or_berry_tree_id": "ITEM_METRONOME",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_115_HEAL_POWDER"
     }
@@ -296,9 +301,7 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [
-
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "secret_base",

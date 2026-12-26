@@ -1,6 +1,6 @@
-.set LOCALID_RIVAL, 16
-.set LOCALID_RIVAL_ON_BIKE, 25
-.set LOCALID_SCOTT, 43
+.set LOCALID_RIVAL, 7
+.set LOCALID_RIVAL_ON_BIKE, 16
+.set LOCALID_SCOTT, 33
 
 Route119_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route119_OnResume
@@ -612,3 +612,75 @@ Route119_Text_TrainerTipsDecoration:
 	.string "Pick your favorite items and create\n"
 	.string "your very own SECRET BASE exactly the\l"
 	.string "way you want.$"
+
+Route119_EventScript_MagmaGrunt1::
+	trainerbattle_single TRAINER_GRUNT_MAGMA_R119_1, Route119_Text_MagmaGrunt1Intro, Route119_Text_MagmaGrunt1Defeat
+	msgbox Route119_Text_MagmaGrunt1PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route119_Text_MagmaGrunt1Intro:
+	.string "Team AQUA's holed up in that\n"
+	.string "WEATHER INSTITUTE.\p"
+	.string "Whatever they're stealing,\n"
+	.string "we're taking it first!$"
+
+Route119_Text_MagmaGrunt1Defeat:
+	.string "Tch! Fine, fine!$"
+
+Route119_Text_MagmaGrunt1PostBattle:
+	.string "MAXIE wants that weather data before\n"
+	.string "AQUA can use it for anything nasty.$"
+
+Route119_EventScript_MagmaGrunt2::
+	trainerbattle_single TRAINER_GRUNT_MAGMA_R119_2, Route119_Text_MagmaGrunt2Intro, Route119_Text_MagmaGrunt2Defeat
+	msgbox Route119_Text_MagmaGrunt2PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route119_Text_MagmaGrunt2Intro:
+	.string "Hey! Kids don't get to stroll in there.\n"
+	.string "This is between MAGMA and AQUA!$"
+
+Route119_Text_MagmaGrunt2Defeat:
+	.string "Why are you even helping\n"
+	.string "those people in there?$"
+
+Route119_Text_MagmaGrunt2PostBattle:
+	.string "AQUA keeps talking about making it\n"
+	.string "rain forever… That's not even funny.$"
+
+Route119_EventScript_YoungCouple::
+	trainerbattle_double TRAINER_R119_YOUNG_COUPLE, Route119_Text_YoungCoupleIntro, Route119_Text_YoungCoupleDefeat, Route119_Text_YoungCoupleNotEnough
+	msgbox Route119_Text_YoungCouplePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route119_Text_YoungCoupleIntro:
+	.string "LEX: We battle as one!\n"
+	.string "MAE: And we're slower than you, so…\p"
+	.string "LEX: …we'll just flip the turn order!$"
+
+Route119_Text_YoungCoupleDefeat:
+	.string "LEX: Our ROOM came crashing down…$"
+
+Route119_Text_YoungCouplePostBattle:
+	.string "MAE: TRICK ROOM only lasts five turns.\n"
+	.string "We keep forgetting that part.$"
+
+Route119_EventScript_Selene::
+	trainerbattle_single TRAINER_R119_COOLTRAINER_F, Route119_Text_SeleneIntro, Route119_Text_SeleneDefeat
+	msgbox Route119_Text_SelenePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route119_Text_SeleneIntro:
+	.string "This route's rain wears most trainers\n"
+	.string "down. Let's see if it wore you down too.$"
+
+Route119_Text_SeleneDefeat:
+	.string "Not even a little worn down, huh?$"
+
+Route119_Text_SelenePostBattle:
+	.string "Screens first, then hit hard.\n"
+	.string "That's how I was taught.$"
+
+Route119_Text_YoungCoupleNotEnough:
+	.string "LEX: You only have one POKéMON?\n"
+	.string "We battle two at a time, sorry!$"

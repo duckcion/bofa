@@ -15,6 +15,7 @@
 .set LOCALID_MAXIE, 16
 .set LOCALID_ARCHIE, 17
 .set LOCALID_WALLACE, 18
+.set LOCALID_MAXIE_TEST, 20
 
 SootopolisCity_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, SootopolisCity_OnLoad
@@ -25,8 +26,9 @@ SootopolisCity_MapScripts::
 	.byte 0
 
 SootopolisCity_OnLoad:
-	call_if_unset FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_LockGymDoor
+	@ BOFA: Juan's gym is open before the crisis; it only locks while the legendaries are in the city
 	goto_if_unset FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, SootopolisCity_EventScript_LegendariesNotArrived
+	call_if_unset FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_LockGymDoor
 	call_if_unset FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_LockHouseDoors
 	end
 
@@ -1311,6 +1313,7 @@ SootopolisCity_EventScript_GiveWaterfall::
 	msgbox SootopolisCity_Text_ThankYouForHelpAcceptThis, MSGBOX_DEFAULT
 	giveitem ITEM_HM_WATERFALL
 	setflag FLAG_RECEIVED_HM_WATERFALL
+	goto_if_set FLAG_BADGE08_GET, SootopolisCity_EventScript_WallaceAfterJuan
 	msgbox SootopolisCity_Text_ExplainWaterfallGoToGym, MSGBOX_DEFAULT
 	closemessage
 	call_if_eq VAR_FACING, DIR_NORTH, SootopolisCity_EventScript_WallaceMoveFromGym
@@ -1725,3 +1728,93 @@ SootopolisCity_Text_DazzledByMentor:
 	.string "WALLACE: I'm sure that you will be\n"
 	.string "dazzled by my mentor's breathtakingly\l"
 	.string "elegant battle style.$"
+
+@ ---------------------------------------------------------------- BOFA Split 8
+@ Juan can be beaten before the crisis, so his badge script's clean-up (hide Steven, Wallace and the
+@ crowd, state 6) is redone here once the crisis is over.
+SootopolisCity_EventScript_WallaceAfterJuan::
+	msgbox SootopolisCity_Text_WallaceYouHaveRainBadge, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_SOOTOPOLIS_CITY_RESIDENTS
+	setflag FLAG_HIDE_SOOTOPOLIS_CITY_STEVEN
+	setflag FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE
+	setvar VAR_SOOTOPOLIS_CITY_STATE, 6
+	clearflag FLAG_HIDE_SOOTOPOLIS_CITY_MAN_1
+	special StorePlayerCoordsInVars
+	warpsilent MAP_SOOTOPOLIS_CITY, VAR_0x8004, VAR_0x8005
+	waitstate
+	release
+	end
+
+SootopolisCity_EventScript_MaxieTest::
+	lock
+	faceplayer
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	msgbox SootopolisCity_Text_MaxieTestIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_MAXIE_SOOTOPOLIS, SootopolisCity_Text_MaxieTestDefeat
+	msgbox SootopolisCity_Text_MaxieTestPassed, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MAXIE_TEST
+	setflag FLAG_HIDE_SOOTOPOLIS_MAXIE_TEST
+	setflag FLAG_HIDE_ROUTE_125_MAGMA_GUARD
+	fadedefaultbgm
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+SootopolisCity_Text_WallaceYouHaveRainBadge:
+	.string "Oh, but you already hold JUAN's\n"
+	.string "RAIN BADGE.\p"
+	.string "Then you need nothing more from me.\n"
+	.string "Go on, {PLAYER}{KUN}. HOENN is safe\l"
+	.string "thanks to you.$"
+
+SootopolisCity_Text_MaxieTestIntro:
+	.string "MAXIE: So. The RAIN BADGE.\p"
+	.string "ARCHIE has taken his submarine\n"
+	.string "down to the SEAFLOOR CAVERN, off\l"
+	.string "ROUTE 128.\p"
+	.string "KYOGRE sleeps there. Once the RED\n"
+	.string "ORB wakes it, nothing on land will\l"
+	.string "be safe.\p"
+	.string "I will not send a child into that\n"
+	.string "cavern unless I know they can win.\p"
+	.string "Show me everything you have,\n"
+	.string "{PLAYER}. Hold nothing back!$"
+
+SootopolisCity_Text_MaxieTestDefeat:
+	.string "…Yes. That is the strength I\n"
+	.string "was hoping for.$"
+
+SootopolisCity_Text_MaxieTestPassed:
+	.string "MAXIE: You are ready. But my own\n"
+	.string "house is not.\p"
+	.string "COURTNEY refuses the truce. She\n"
+	.string "and the last holdouts are hiding\l"
+	.string "in our first base, under SHOAL\l"
+	.string "CAVE off ROUTE 125.\p"
+	.string "I can't fight ARCHIE with my own\n"
+	.string "ADMIN at my back. She will only\l"
+	.string "listen to someone who beats her.\p"
+	.string "Find the ladder in the ice at the\n"
+	.string "bottom of the cave. When she\l"
+	.string "yields, my people will let you\l"
+	.string "into the SEAFLOOR CAVERN.$"
+
+@ --- BOFA custom locations ---
+SootopolisCity_EventScript_GymDrakeGuard::
+	lock
+	faceplayer
+	msgbox SootopolisCity_Text_GymDrakeGuard, MSGBOX_DEFAULT
+	release
+	end
+
+SootopolisCity_Text_GymDrakeGuard:
+	.string "JUAN isn't taking challengers\n"
+	.string "right now. DRAKE of the ELITE FOUR\l"
+	.string "asked him to wait.\p"
+	.string "DRAKE is on DRAGONTIDE ISLE, just\n"
+	.string "east of ROUTE 127. He says he'll\l"
+	.string "test anyone who wants in.$"

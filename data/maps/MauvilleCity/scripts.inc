@@ -1,3 +1,4 @@
+.set LOCALID_MAUVILLE_GYM_GUARD, 14
 .set LOCALID_WALLY, 6
 .set LOCALID_WALLYS_UNCLE, 7
 .set LOCALID_SCOTT, 11
@@ -42,8 +43,29 @@ MauvilleCity_OnTransition:
 	setflag FLAG_SYS_TV_START
 	clearflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
 	setvar VAR_MAUVILLE_GYM_STATE, 0
+	call_if_unset FLAG_BADGE05_GET, MauvilleCity_EventScript_WattsonInGym
+	call_if_set FLAG_BADGE05_GET, MauvilleCity_EventScript_WattsonInCity
 	call_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_MoveWattsonBackToGym
+	setflag FLAG_HIDE_MAUVILLE_GYM_GUARD
+	goto_if_unset FLAG_DEFEATED_WALLY_MAUVILLE, MauvilleCity_EventScript_GymGuardDone
+	goto_if_set FLAG_HIDE_RUSTURF_TUNNEL_COURTNEY, MauvilleCity_EventScript_GymGuardDone
+	goto_if_set FLAG_BADGE04_GET, MauvilleCity_EventScript_GymGuardDone
+	clearflag FLAG_HIDE_MAUVILLE_GYM_GUARD
 	end
+
+MauvilleCity_EventScript_GymGuardDone::
+	end
+
+@ Wattson runs his gym until badge 5, then waits in the city with the New Mauville job.
+MauvilleCity_EventScript_WattsonInGym::
+	clearflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
+	setflag FLAG_HIDE_MAUVILLE_CITY_WATTSON
+	return
+
+MauvilleCity_EventScript_WattsonInCity::
+	setflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
+	clearflag FLAG_HIDE_MAUVILLE_CITY_WATTSON
+	return
 
 MauvilleCity_EventScript_MoveWattsonBackToGym::
 	clearflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
@@ -201,6 +223,7 @@ MauvilleCity_EventScript_DefeatedWally::
 	call_if_eq VAR_FACING, DIR_NORTH, MauvilleCity_EventScript_ScottExitNorth
 	call_if_eq VAR_FACING, DIR_EAST, MauvilleCity_EventScript_ScottExitEast
 	removeobject LOCALID_SCOTT
+	call_if_unset FLAG_HIDE_RUSTURF_TUNNEL_COURTNEY, MauvilleCity_EventScript_ShowGymGuard
 	releaseall
 	end
 
@@ -468,6 +491,7 @@ MauvilleCity_EventScript_CompletedNewMauville::
 	giveitem ITEM_TM_THUNDERBOLT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
+	call_if_unset FLAG_RECEIVED_AMPHAROSITE, MauvilleCity_EventScript_GiveAmpharosite
 	msgbox MauvilleCity_Text_WattsonYoungTakeCharge, MSGBOX_DEFAULT
 	release
 	end
@@ -607,27 +631,26 @@ MauvilleCity_Text_ScottYouDidntHoldBack:
 	.string "I'll be cheering for you!$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
-	.string "WATTSON: Oh, {PLAYER}{KUN}!\n"
-	.string "You look like you have a lot of zip!\l"
-	.string "That's a good thing, wahahahaha!\p"
-	.string "Fine! I've decided!\n"
-	.string "I need a favor, {PLAYER}{KUN}!\p"
-	.string "MAUVILLE CITY has an underground\n"
-	.string "sector called NEW MAUVILLE.\p"
-	.string "{PLAYER}{KUN}, I'd like you to go there and\n"
-	.string "switch off the GENERATOR.\p"
-	.string "The GENERATOR has been running a bit\n"
-	.string "haywire. It's getting unsafe.\p"
-	.string "Here, this is the KEY to get into\n"
-	.string "NEW MAUVILLE.$"
+	.string "WATTSON: Oh, {PLAYER}{KUN}! Just\n"
+	.string "the TRAINER I need!\p"
+	.string "There's an old underground sector\n"
+	.string "called NEW MAUVILLE, and TEAM\l"
+	.string "MAGMA has broken into it.\p"
+	.string "They're draining the GENERATOR\n"
+	.string "dry! I had to close ROUTE 118\l"
+	.string "until it's fixed.\p"
+	.string "Throw those rascals out and switch\n"
+	.string "the GENERATOR off for me. Here,\l"
+	.string "take the KEY!$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-	.string "WATTSON: Don't you worry about it.\n"
-	.string "It won't be a challenge to you.\p"
-	.string "The entrance to NEW MAUVILLE is just\n"
-	.string "a short SURF away from ROUTE 110.\p"
-	.string "That's it, then, you have my trust!\n"
-	.string "Wahahahaha!$"
+	.string "WATTSON: The entrance to NEW\n"
+	.string "MAUVILLE is a short SURF away from\l"
+	.string "ROUTE 110.\p"
+	.string "Those MAGMA folks are no\n"
+	.string "pushovers. Get your team ready\l"
+	.string "first!\p"
+	.string "I'm counting on you! Wahahahaha!$"
 
 MauvilleCity_Text_WattsonThanksTakeTM:
 	.string "WATTSON: Wahahahaha!\p"
@@ -695,3 +718,37 @@ MauvilleCity_Text_ExplainTV:
 
 MauvilleCity_Text_BeenCheckingOutTV:
 	.string "Hi, have you been checking out TVs?$"
+
+@ --- BOFA new areas ---
+MauvilleCity_EventScript_GymGuard::
+	lock
+	faceplayer
+	msgbox MauvilleCity_Text_GymGuard, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_Text_GymGuard:
+	.string "The GYM has no power! WATTSON\n"
+	.string "can't battle anyone like this.\p"
+	.string "TEAM MAGMA is running a huge drill\n"
+	.string "in RUSTURF TUNNEL, just past\l"
+	.string "VERDANTURF TOWN. It's eating all\l"
+	.string "of our electricity.\p"
+	.string "If someone stopped them, the GYM\n"
+	.string "could open right away.$"
+
+MauvilleCity_EventScript_ShowGymGuard::
+	clearflag FLAG_HIDE_MAUVILLE_GYM_GUARD
+	addobject LOCALID_MAUVILLE_GYM_GUARD
+	return
+
+MauvilleCity_EventScript_GiveAmpharosite::
+	msgbox MauvilleCity_Text_GiveAmpharosite, MSGBOX_DEFAULT
+	giveitem ITEM_AMPHAROSITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_AMPHAROSITE
+	return
+
+MauvilleCity_Text_GiveAmpharosite:
+	.string "And this AMPHAROSITE, too!\n"
+	.string "Wahahahah!$"

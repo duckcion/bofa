@@ -99,7 +99,18 @@
     "WraithwoodForest",
     "Hollowbrook",
     "HollowbrookShack",
-    "HollowbrookShack_MiningTunnel"
+    "HollowbrookShack_MiningTunnel",
+    "HoneywindMeadow",
+    "HoneywindMeadow_Greenhouse",
+    "FrostveilCavern_1F",
+    "FrostveilCavern_2F",
+    "FrostveilCavern_Lake",
+    "GalecrestCliffs",
+    "GalecrestCliffs_Dojo",
+    "MoonfenMire",
+    "HollowbrookCemetery",
+    "HollowbrookCemetery_Crypt",
+    "DragontideIsle"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",

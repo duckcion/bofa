@@ -81,3 +81,19 @@ Route125_EventScript_Auron::
 	msgbox Route125_Text_AuronPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ --- BOFA new areas ---
+Route125_EventScript_ShoalGuard::
+	lock
+	faceplayer
+	msgbox Route125_Text_ShoalGuard, MSGBOX_DEFAULT
+	release
+	end
+
+Route125_Text_ShoalGuard:
+	.string "MAXIE's orders. SHOAL CAVE is\n"
+	.string "closed.\p"
+	.string "Some of our own people are hiding\n"
+	.string "in there, and they want nothing to\l"
+	.string "do with AQUA, us or you.\p"
+	.string "Beat JUAN in SOOTOPOLIS and pass\n"
+	.string "MAXIE's test. Then we'll talk.$"

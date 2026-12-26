@@ -117,6 +117,8 @@ GIFT_POKEMON = [
      "Random", "Forecast", "Random", "-", "Level-up moves", "Vanilla gift, not redesigned yet"),
     ("Split 7", "Mossdeep City (Steven's house)", "Gift (Poke Ball on the table)", "Nothing", "Beldum", 5,
      "Random", "Clear Body", "Random", "-", "Level-up moves", "Vanilla gift, not redesigned yet"),
+    ("Split 8", "Dragontide Isle", "Gift from Drake after beating him (pick one)", "Nothing", "Axew / Deino / Gible", 70,
+     "Random", "Random", "Random", "-", "Level-up moves", "Choose one"),
     ("Postgame", "Littleroot Town (Birch's lab)", "Choice after the National Dex", "Nothing", "Chikorita / Cyndaquil / Totodile", 5,
      "Random", "Chikorita: Overgrow / Cyndaquil: Blaze / Totodile: Torrent", "Random", "-", "Level-up moves", "Vanilla postgame gift"),
 ]
@@ -159,7 +161,7 @@ FLAGS = [
      "wild and player Pokemon keep their normal abilities."),
     ("Weather setters", "The Magma grunt's Vulpix (Drought + Heat Rock) and Aqua grunt's Wingull (Drizzle + Damp Rock) "
      "set weather. Earlier weather removal only covered species, learnsets and TMs, so these are allowed."),
-    ("Level cap 16", "No level cap exists in the ROM (B_LEVEL_CAP_TYPE = LEVEL_CAP_NONE). Not implemented."),
+    ("Level caps", "Hard caps are on: 14 until the rival, 17 until Norman (src/caps.c). Each split sheet lists its caps at the top."),
     ("Viridian Forest", "Now exactly two trainers. Bug Catcher Doug was removed from the map (his trainer data is "
      "unused)."),
     ("Everstone location", "Your plan says Shoal Cave; you confirmed Petalburg Coast."),
@@ -366,3 +368,11 @@ REMOVED_FROM_MAP += ["TRAINER_" + t for t in """ELIJAH CHANDLER R110_CELESTE R11
 REMOVED_FROM_MAP += ["TRAINER_" + t for t in """ANGELINA BECKY BIANCA BRICE BRYAN CLAUDE DAISUKE DIANA_1 DILLON DREW DUSTY_1
     ETHAN_1 GRUNT_JAGGED_PASS HEIDI IRENE JAYLEN LARRY LAWRENCE LENNY MELISSA NANCY NOLAN SHANE SHEILA SHELBY_1
     SHIRLEY SOPHIE TRAVIS TYRON WILTON_1 GRUNT_MUSEUM_1 GRUNT_MUSEUM_2""".split()]
+# Split 6: vanilla Route 118/119 trainers with no custom team, left off their maps.
+REMOVED_FROM_MAP += ["TRAINER_" + t for t in "KENT TAYLOR DONALD TAKASHI CHESTER".split()]
+# Splits 7-8: vanilla trainers with no custom team, off their maps (removed earlier, or trimmed to PK's fight count).
+REMOVED_FROM_MAP += ["TRAINER_" + t for t in """ATSUSHI BRAXTON CALE CHAD CHIP CLARISSA COLIN CRISTIN_1 DAVIS FREDRICK
+    GABRIELLE_1 GRACE GRUNT_AQUA_HIDEOUT_1 GRUNT_AQUA_HIDEOUT_4 GRUNT_AQUA_HIDEOUT_5 GRUNT_MAGMA_HIDEOUT_10 GRUNT_MAGMA_HIDEOUT_4
+    GRUNT_MAGMA_HIDEOUT_5 HANNAH ISABELLA JEFFREY_1 JENNIFER JENNY_1 JESSICA_1 JONAS KAYLA KAYLEY KEIGO MACEY MARCEL PRESTON
+    RILEY ROLAND SPENCER TASHA VIOLET VIRGIL WENDY WILLIAM CAMDEN CARLEE DEAN DONNY ERNEST_1 HARRISON ISAIAH_1 ISOBEL
+    KATELYN_1 KOJI_1 LEONARDO NIKKI NOLEN PABLO_1 PRESLEY SHARON SIENNA TANYA""".split()]

@@ -1,3 +1,4 @@
+.set LOCALID_RUSTURFTUNNEL_COURTNEY, 16
 .equ LOCALID_WANDAS_BF, 1
 .set LOCALID_BRINEY, 5
 .set LOCALID_GRUNT, 6
@@ -584,3 +585,160 @@ RusturfTunnel_Text_GruntDontChaseMe:
 RusturfTunnel_Text_GruntDroppedSomething:
 	.string "The GRUNT dropped something in\n"
 	.string "his hurry to escape!$"
+
+@ --- BOFA new areas ---
+RusturfTunnel_EventScript_RusturfMagma1::
+	trainerbattle_single TRAINER_GRUNT_RUSTURF_MAGMA_1, RusturfTunnel_Text_RusturfMagma1Intro, RusturfTunnel_Text_RusturfMagma1Defeat
+	msgbox RusturfTunnel_Text_RusturfMagma1Post, MSGBOX_AUTOCLOSE
+	end
+
+RusturfTunnel_EventScript_RusturfMagma2::
+	trainerbattle_single TRAINER_GRUNT_RUSTURF_MAGMA_2, RusturfTunnel_Text_RusturfMagma2Intro, RusturfTunnel_Text_RusturfMagma2Defeat
+	msgbox RusturfTunnel_Text_RusturfMagma2Post, MSGBOX_AUTOCLOSE
+	end
+
+RusturfTunnel_EventScript_RusturfHiker::
+	trainerbattle_single TRAINER_RUSTURF_HIKER, RusturfTunnel_Text_RusturfHikerIntro, RusturfTunnel_Text_RusturfHikerDefeat
+	msgbox RusturfTunnel_Text_RusturfHikerPost, MSGBOX_AUTOCLOSE
+	end
+
+RusturfTunnel_EventScript_RusturfMagma3::
+	trainerbattle_double TRAINER_GRUNT_RUSTURF_MAGMA_3, RusturfTunnel_Text_RusturfMagma3Intro, RusturfTunnel_Text_RusturfMagma3Defeat, RusturfTunnel_Text_RusturfMagma3NotEnough
+	msgbox RusturfTunnel_Text_RusturfMagma3Post, MSGBOX_AUTOCLOSE
+	end
+
+RusturfTunnel_EventScript_RusturfMagma4::
+	trainerbattle_single TRAINER_GRUNT_RUSTURF_MAGMA_4, RusturfTunnel_Text_RusturfMagma4Intro, RusturfTunnel_Text_RusturfMagma4Defeat
+	msgbox RusturfTunnel_Text_RusturfMagma4Post, MSGBOX_AUTOCLOSE
+	end
+
+RusturfTunnel_EventScript_Courtney::
+	lock
+	faceplayer
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	msgbox RusturfTunnel_Text_CourtneyIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_COURTNEY_RUSTURF, RusturfTunnel_Text_CourtneyDefeat
+	msgbox RusturfTunnel_Text_CourtneyPost, MSGBOX_DEFAULT
+	call_if_unset FLAG_RECEIVED_BANETTITE, RusturfTunnel_EventScript_GiveBanettite
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTURFTUNNEL_COURTNEY
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_COURTNEY
+	setflag FLAG_HIDE_MAUVILLE_GYM_GUARD
+	fadedefaultbgm
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+RusturfTunnel_Text_RusturfMagma1Intro:
+	.string "Hey! This half of the tunnel is\n"
+	.string "TEAM MAGMA's dig site now!\p"
+	.string "Turn around, or I'll turn you\n"
+	.string "around!$"
+
+RusturfTunnel_Text_RusturfMagma1Defeat:
+	.string "So much for keeping watch…$"
+
+RusturfTunnel_Text_RusturfMagma1Post:
+	.string "We broke in from the VERDANTURF\n"
+	.string "side.\p"
+	.string "ADMIN COURTNEY is in the back with\n"
+	.string "the drill. She's not nice.$"
+
+RusturfTunnel_Text_RusturfMagma2Intro:
+	.string "AQUA messed up this tunnel once.\n"
+	.string "We're doing it properly.\p"
+	.string "Lots more land, and no water!$"
+
+RusturfTunnel_Text_RusturfMagma2Defeat:
+	.string "My plan caved in!$"
+
+RusturfTunnel_Text_RusturfMagma2Post:
+	.string "The drill eats so much power that\n"
+	.string "all of MAUVILLE feels it.$"
+
+RusturfTunnel_Text_RusturfHikerIntro:
+	.string "I dug this tunnel for years, and\n"
+	.string "now these red hoods won't let me\l"
+	.string "through!\p"
+	.string "I need to hit something. You'll\n"
+	.string "do!$"
+
+RusturfTunnel_Text_RusturfHikerDefeat:
+	.string "Phew! That helped!$"
+
+RusturfTunnel_Text_RusturfHikerPost:
+	.string "Go give those MAGMA diggers what\n"
+	.string "you just gave me!$"
+
+RusturfTunnel_Text_RusturfMagma3Intro:
+	.string "One hood, two POKéMON at a time.\n"
+	.string "Think you can keep up?$"
+
+RusturfTunnel_Text_RusturfMagma3Defeat:
+	.string "I couldn't keep up!$"
+
+RusturfTunnel_Text_RusturfMagma3Post:
+	.string "Fine. COURTNEY will finish you.$"
+
+RusturfTunnel_Text_RusturfMagma3NotEnough:
+	.string "Come back with two POKéMON that\n"
+	.string "can fight. I don't do warm-ups.$"
+
+RusturfTunnel_Text_RusturfMagma4Intro:
+	.string "Not one more step! ADMIN COURTNEY\n"
+	.string "is analyzing the rock!$"
+
+RusturfTunnel_Text_RusturfMagma4Defeat:
+	.string "You broke my perimeter…$"
+
+RusturfTunnel_Text_RusturfMagma4Post:
+	.string "She heard every bit of that. Good\n"
+	.string "luck, kid.$"
+
+RusturfTunnel_Text_CourtneyIntro:
+	.string "COURTNEY: …Target located.\p"
+	.string "You are the child from the MUSEUM\n"
+	.string "reports. {PLAYER}.\p"
+	.string "This tunnel joins two cities. If\n"
+	.string "we widen it, the land grows. I\l"
+	.string "like that.\p"
+	.string "You are standing in my drill path.\n"
+	.string "I will… analyze you.$"
+
+RusturfTunnel_Text_CourtneyDefeat:
+	.string "…Analysis incomplete.$"
+
+RusturfTunnel_Text_CourtneyPost:
+	.string "COURTNEY: The drill is out of\n"
+	.string "power. So am I.\p"
+	.string "It drew current straight from\n"
+	.string "MAUVILLE. WATTSON's GYM will have\l"
+	.string "its lights back now.\p"
+	.string "I will remember you, {PLAYER}. In\n"
+	.string "detail.$"
+
+@ Closes the Rustboro side until Courtney is beaten, so Rock Smash can't skip her crew.
+RusturfTunnel_EventScript_DigGuard::
+	lock
+	faceplayer
+	msgbox RusturfTunnel_Text_DigGuard, MSGBOX_DEFAULT
+	release
+	end
+
+RusturfTunnel_Text_DigGuard:
+	.string "Dig site! Nobody gets through from\n"
+	.string "the RUSTBORO side.\p"
+	.string "TEAM MAGMA is working its way in\n"
+	.string "from VERDANTURF TOWN.$"
+
+RusturfTunnel_EventScript_GiveBanettite::
+	msgbox RusturfTunnel_Text_GiveBanettite, MSGBOX_DEFAULT
+	giveitem ITEM_BANETTITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_BANETTITE
+	return
+
+RusturfTunnel_Text_GiveBanettite:
+	.string "The drill turned this up. It's no\n"
+	.string "use to us, so have it.$"

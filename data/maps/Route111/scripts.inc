@@ -2,7 +2,7 @@
 .set LOCALID_VICTORIA, 2
 .set LOCALID_VIVI, 3
 .set LOCALID_VICKY, 4
-.set LOCALID_ROCK_SMASH_MAN, 46
+.set LOCALID_ROCK_SMASH_MAN, 35
 
 @ Note: LOCALID_ROUTE111_PLAYER_FALLING is a local id for this map used elsewhere. It's defined in event_objects.h
 
@@ -727,3 +727,34 @@ Route111_Text_TrainerHillSign:
 	.string "“Scale the heights, you hot-blooded\n"
 	.string "TRAINERS!”$"
 
+Route111_EventScript_Dustin::
+	trainerbattle_single TRAINER_R111_RUIN_MANIAC, Route111_Text_DustinIntro, Route111_Text_DustinDefeat
+	msgbox Route111_Text_DustinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route111_Text_DustinIntro:
+	.string "The sand hides ruins older than any\n"
+	.string "town in HOENN. And old POKéMON, too!$"
+
+Route111_Text_DustinDefeat:
+	.string "Buried again…$"
+
+Route111_Text_DustinPostBattle:
+	.string "When the sandstorm blows, ROCK and\n"
+	.string "GROUND POKéMON get tougher.$"
+
+Route111_EventScript_Torres::
+	trainerbattle_single TRAINER_R111_HIKER, Route111_Text_TorresIntro, Route111_Text_TorresDefeat
+	msgbox Route111_Text_TorresPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route111_Text_TorresIntro:
+	.string "Hiking through a sandstorm builds\n"
+	.string "character. And sturdy POKéMON!$"
+
+Route111_Text_TorresDefeat:
+	.string "Rockslide! On me!$"
+
+Route111_Text_TorresPostBattle:
+	.string "Carry plenty of water out here.\n"
+	.string "And a POKéMON that can take a hit.$"

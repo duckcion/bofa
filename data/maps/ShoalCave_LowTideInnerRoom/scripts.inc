@@ -134,3 +134,57 @@ ShoalCave_LowTideInnerRoom_EventScript_ShoalSalt2::
 	setflag FLAG_RECEIVED_SHOAL_SALT_2
 	releaseall
 	end
+
+@ --- BOFA new areas ---
+ShoalCave_LowTideInnerRoom_EventScript_ShoalBlackBelt::
+	trainerbattle_single TRAINER_SHOAL_BLACK_BELT, ShoalCave_LowTideInnerRoom_Text_ShoalBlackBeltIntro, ShoalCave_LowTideInnerRoom_Text_ShoalBlackBeltDefeat
+	msgbox ShoalCave_LowTideInnerRoom_Text_ShoalBlackBeltPost, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideInnerRoom_EventScript_ShoalPsychic::
+	trainerbattle_single TRAINER_SHOAL_PSYCHIC, ShoalCave_LowTideInnerRoom_Text_ShoalPsychicIntro, ShoalCave_LowTideInnerRoom_Text_ShoalPsychicDefeat
+	msgbox ShoalCave_LowTideInnerRoom_Text_ShoalPsychicPost, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideInnerRoom_EventScript_ShoalCooltrainerF::
+	trainerbattle_single TRAINER_SHOAL_COOLTRAINER_F, ShoalCave_LowTideInnerRoom_Text_ShoalCooltrainerFIntro, ShoalCave_LowTideInnerRoom_Text_ShoalCooltrainerFDefeat
+	msgbox ShoalCave_LowTideInnerRoom_Text_ShoalCooltrainerFPost, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideInnerRoom_Text_ShoalBlackBeltIntro:
+	.string "Ice water training! One thousand\n"
+	.string "punches a day!\p"
+	.string "You'll be punch one thousand and\n"
+	.string "one!$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalBlackBeltDefeat:
+	.string "My arms are numb…$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalBlackBeltPost:
+	.string "Red hooded people keep walking\n"
+	.string "past me into the ice. No coats,\l"
+	.string "either!$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalPsychicIntro:
+	.string "There is a machine beneath this\n"
+	.string "cave. It twists the very order of\l"
+	.string "things…\p"
+	.string "I sense it. Do you?$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalPsychicDefeat:
+	.string "My vision was clouded!$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalPsychicPost:
+	.string "Below, the slow move first.\n"
+	.string "Remember that.$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalCooltrainerFIntro:
+	.string "I tracked a legend into this ice,\n"
+	.string "and it chose me.\p"
+	.string "Show me a battle worthy of it!$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalCooltrainerFDefeat:
+	.string "Worthy, and then some!$"
+
+ShoalCave_LowTideInnerRoom_Text_ShoalCooltrainerFPost:
+	.string "ARTICUNO likes you. That's rare.$"

@@ -54,6 +54,7 @@ FortreeCity_Gym_EventScript_GiveAerialAce2::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox FortreeCity_Gym_Text_ExplainAerialAce, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_AERIAL_ACE
+	call_if_unset FLAG_RECEIVED_ALTARIANITE, FortreeCity_Gym_EventScript_GiveAltarianite
 	release
 	end
 
@@ -62,6 +63,7 @@ FortreeCity_Gym_EventScript_GiveAerialAce::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
 	msgbox FortreeCity_Gym_Text_ExplainAerialAce, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_AERIAL_ACE
+	call_if_unset FLAG_RECEIVED_ALTARIANITE, FortreeCity_Gym_EventScript_GiveAltarianite
 	return
 
 FortreeCity_Gym_EventScript_WinonaRematch::
@@ -317,3 +319,14 @@ FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
 	.string "POKéMON with you?\p"
 	.string "Please return with two POKéMON\n"
 	.string "at the very least.$"
+
+FortreeCity_Gym_EventScript_GiveAltarianite::
+	msgbox FortreeCity_Gym_Text_GiveAltarianite, MSGBOX_DEFAULT
+	giveitem ITEM_ALTARIANITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_ALTARIANITE
+	return
+
+FortreeCity_Gym_Text_GiveAltarianite:
+	.string "Please accept this ALTARIANITE\n"
+	.string "as well.$"

@@ -36,7 +36,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_BURN_HEAL",
+      "trainer_sight_or_berry_tree_id": "ITEM_STEEL_GEM",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_JAGGED_PASS_BURN_HEAL"
     },
@@ -114,6 +114,13 @@
       "y": 18,
       "elevation": 0,
       "dest_map": "MAP_MAGMA_HIDEOUT_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 33,
+      "elevation": 0,
+      "dest_map": "MAP_FROSTVEIL_CAVERN_1F",
       "dest_warp_id": "0"
     }
   ],

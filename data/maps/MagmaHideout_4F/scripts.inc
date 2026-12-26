@@ -17,7 +17,7 @@ MagmaHideout_4F_EventScript_Maxie::
 	delay 20
 	setvar VAR_RESULT, 1
 	playse SE_M_DETECT
-	dofieldeffectsparkle 18, 42, 0
+	dofieldeffectsparkle 20, 18, 0
 	waitfieldeffect FLDEFF_SPARKLE
 	setvar VAR_RESULT, 1
 	playfanfare MUS_AWAKEN_LEGEND
@@ -69,6 +69,7 @@ MagmaHideout_4F_EventScript_Maxie::
 	clearflag FLAG_HIDE_SLATEPORT_CITY_GABBY_AND_TY
 	setvar VAR_SLATEPORT_CITY_STATE, 1
 	setflag FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT
+	clearflag FLAG_HIDE_AQUA_HIDEOUT_MAGMA_ALLY
 	setvar VAR_SLATEPORT_HARBOR_STATE, 1
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_MAXIE
@@ -218,15 +219,30 @@ MagmaHideout_4F_Text_MaxieDefeat:
 	.string "POKéMON?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: There has to be some reason\n"
-	.string "why GROUDON fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
-	.string "… … … … … …\n"
+	.string "MAXIE: … … … … … …\p"
+	.string "GROUDON would not answer the\n"
+	.string "BLUE ORB… And now you have\l"
+	.string "beaten me as well.\p"
+	.string "TABITHA: Boss! BOSS!\n"
+	.string "Word from our scouts in LILYCOVE!\p"
+	.string "TEAM AQUA is loading a submarine.\n"
+	.string "ARCHIE has the RED ORB, and he's\l"
+	.string "heading for the bottom of the sea!\p"
+	.string "MAXIE: So ARCHIE means to wake\n"
+	.string "KYOGRE…\p"
+	.string "If he succeeds, the seas will rise\n"
+	.string "and swallow every inch of land.\p"
+	.string "There would be nothing left for\n"
+	.string "TEAM MAGMA. Or for anyone.\p"
 	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With GROUDON gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after GROUDON, so this\n"
-	.string "is where we part!$"
+	.string "{PLAYER}. I was a fool to think these\n"
+	.string "powers could be controlled.\p"
+	.string "ARCHIE is about to make the same\n"
+	.string "mistake, and it will drown us all.\p"
+	.string "From this moment, TEAM MAGMA is not\n"
+	.string "your enemy.\p"
+	.string "AQUA's hideout is in LILYCOVE, by\n"
+	.string "the east shore. My people are\l"
+	.string "already inside to help you.\p"
+	.string "Go. We have a far bigger problem\n"
+	.string "than each other now.$"

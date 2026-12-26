@@ -12,12 +12,18 @@
   "allow_running": true,
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "connections": null,
+  "connections": [
+    {
+      "map": "MAP_HOLLOWBROOK_CEMETERY",
+      "offset": -4,
+      "direction": "up"
+    }
+  ],
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 2,
-      "y": 6,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -29,8 +35,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 20,
-      "y": 10,
+      "x": 19,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 3,
@@ -42,8 +48,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN",
-      "x": 6,
-      "y": 12,
+      "x": 8,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -56,8 +62,8 @@
   ],
   "warp_events": [
     {
-      "x": 9,
-      "y": 1,
+      "x": 4,
+      "y": 6,
       "elevation": 0,
       "dest_map": "MAP_GRANITE_CAVE_B2F",
       "dest_warp_id": "5"
@@ -70,8 +76,8 @@
       "dest_warp_id": "2"
     },
     {
-      "x": 21,
-      "y": 18,
+      "x": 18,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_HOLLOWBROOK_SHACK",
       "dest_warp_id": "0"

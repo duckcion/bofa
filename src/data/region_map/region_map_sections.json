@@ -1798,6 +1798,46 @@
       "y": 0,
       "width": 1,
       "height": 1
+    },
+    {
+      "map_section": "MAPSEC_HONEYWIND_MEADOW",
+      "name": "HONEYWIND MEADOW",
+      "x": 6,
+      "y": 7,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_FROSTVEIL_CAVERN",
+      "name": "FROSTVEIL CAVERN",
+      "x": 6,
+      "y": 3,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_GALECREST_CLIFFS",
+      "name": "GALECREST CLIFFS",
+      "x": 0,
+      "y": 1,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_MOONFEN_MIRE",
+      "name": "MOONFEN MIRE",
+      "x": 13,
+      "y": 3,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_DRAGONTIDE_ISLE",
+      "name": "DRAGONTIDE ISLE",
+      "x": 26,
+      "y": 7,
+      "width": 1,
+      "height": 1
     }
   ]
 }

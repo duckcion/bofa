@@ -1,3 +1,4 @@
+.set LOCALID_NEWMAUVILLE_INSIDE_TABITHA, 19
 NewMauville_Inside_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, NewMauville_Inside_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, NewMauville_Inside_OnTransition
@@ -261,3 +262,193 @@ NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
 	.string "… … … … … … … …\p"
 	.string "The generator appears to have\n"
 	.string "stopped…$"
+
+@ --- BOFA new areas ---
+NewMauville_Inside_EventScript_NewMauville1::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_1, NewMauville_Inside_Text_NewMauville1Intro, NewMauville_Inside_Text_NewMauville1Defeat
+	msgbox NewMauville_Inside_Text_NewMauville1Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauville2::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_2, NewMauville_Inside_Text_NewMauville2Intro, NewMauville_Inside_Text_NewMauville2Defeat
+	msgbox NewMauville_Inside_Text_NewMauville2Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauvilleGuitarist::
+	trainerbattle_single TRAINER_NEW_MAUVILLE_GUITARIST, NewMauville_Inside_Text_NewMauvilleGuitaristIntro, NewMauville_Inside_Text_NewMauvilleGuitaristDefeat
+	msgbox NewMauville_Inside_Text_NewMauvilleGuitaristPost, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauville3::
+	trainerbattle_double TRAINER_GRUNT_NEW_MAUVILLE_3, NewMauville_Inside_Text_NewMauville3Intro, NewMauville_Inside_Text_NewMauville3Defeat, NewMauville_Inside_Text_NewMauville3NotEnough
+	msgbox NewMauville_Inside_Text_NewMauville3Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauville4::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_4, NewMauville_Inside_Text_NewMauville4Intro, NewMauville_Inside_Text_NewMauville4Defeat
+	msgbox NewMauville_Inside_Text_NewMauville4Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauvilleManiac::
+	trainerbattle_single TRAINER_NEW_MAUVILLE_MANIAC, NewMauville_Inside_Text_NewMauvilleManiacIntro, NewMauville_Inside_Text_NewMauvilleManiacDefeat
+	msgbox NewMauville_Inside_Text_NewMauvilleManiacPost, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauville5::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_5, NewMauville_Inside_Text_NewMauville5Intro, NewMauville_Inside_Text_NewMauville5Defeat
+	msgbox NewMauville_Inside_Text_NewMauville5Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauville6::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_6, NewMauville_Inside_Text_NewMauville6Intro, NewMauville_Inside_Text_NewMauville6Defeat
+	msgbox NewMauville_Inside_Text_NewMauville6Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_NewMauville7::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_7, NewMauville_Inside_Text_NewMauville7Intro, NewMauville_Inside_Text_NewMauville7Defeat
+	msgbox NewMauville_Inside_Text_NewMauville7Post, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_Tabitha::
+	lock
+	faceplayer
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	msgbox NewMauville_Inside_Text_TabithaIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_TABITHA_NEW_MAUVILLE, NewMauville_Inside_Text_TabithaDefeat
+	msgbox NewMauville_Inside_Text_TabithaPost, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_NEWMAUVILLE_INSIDE_TABITHA
+	setflag FLAG_HIDE_NEW_MAUVILLE_TABITHA
+	setflag FLAG_HIDE_ABANDONED_SHIP_BLOCKERS
+	fadedefaultbgm
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+NewMauville_Inside_Text_NewMauville1Intro:
+	.string "Who let you in? WATTSON was\n"
+	.string "supposed to be asleep on the job!$"
+
+NewMauville_Inside_Text_NewMauville1Defeat:
+	.string "Power failure!$"
+
+NewMauville_Inside_Text_NewMauville1Post:
+	.string "We're filling power cells for\n"
+	.string "something big. That's all you get.$"
+
+NewMauville_Inside_Text_NewMauville2Intro:
+	.string "See these barriers? They're meant\n"
+	.string "to keep brats like you out!$"
+
+NewMauville_Inside_Text_NewMauville2Defeat:
+	.string "You just walked around them?!$"
+
+NewMauville_Inside_Text_NewMauville2Post:
+	.string "The buttons, huh… I told them we\n"
+	.string "should have guarded the buttons.$"
+
+NewMauville_Inside_Text_NewMauvilleGuitaristIntro:
+	.string "I snuck in here to plug in my amp.\n"
+	.string "The sound in this place is unreal!$"
+
+NewMauville_Inside_Text_NewMauvilleGuitaristDefeat:
+	.string "Unplugged!$"
+
+NewMauville_Inside_Text_NewMauvilleGuitaristPost:
+	.string "Those MAGMA guys keep cutting my\n"
+	.string "power. Kick them out for me!$"
+
+NewMauville_Inside_Text_NewMauville3Intro:
+	.string "Hold it! I guard this hall with\n"
+	.string "two POKéMON at once!$"
+
+NewMauville_Inside_Text_NewMauville3Defeat:
+	.string "Both of them?!$"
+
+NewMauville_Inside_Text_NewMauville3Post:
+	.string "TABITHA is going to dock my pay\n"
+	.string "for this.$"
+
+NewMauville_Inside_Text_NewMauville3NotEnough:
+	.string "Come back with two POKéMON that\n"
+	.string "can fight. I don't do warm-ups.$"
+
+NewMauville_Inside_Text_NewMauville4Intro:
+	.string "The deeper you go, the hotter it\n"
+	.string "gets. TEAM MAGMA loves it!$"
+
+NewMauville_Inside_Text_NewMauville4Defeat:
+	.string "I'm burned out!$"
+
+NewMauville_Inside_Text_NewMauville4Post:
+	.string "Halfway there, kid. Your team\n"
+	.string "looks tired, though.$"
+
+NewMauville_Inside_Text_NewMauvilleManiacIntro:
+	.string "The power plant POKéMON! It's\n"
+	.string "here! I saw its wings!\p"
+	.string "You can't have it!$"
+
+NewMauville_Inside_Text_NewMauvilleManiacDefeat:
+	.string "My once in a lifetime sighting!$"
+
+NewMauville_Inside_Text_NewMauvilleManiacPost:
+	.string "It landed right on the generator.\n"
+	.string "Then that MAGMA ADMIN threw a BALL\l"
+	.string "at it…$"
+
+NewMauville_Inside_Text_NewMauville5Intro:
+	.string "Shh! I'm carrying power cells! Do\n"
+	.string "you know what happens if I drop\l"
+	.string "one?$"
+
+NewMauville_Inside_Text_NewMauville5Defeat:
+	.string "I dropped one!$"
+
+NewMauville_Inside_Text_NewMauville5Post:
+	.string "It's fine. We're all fine.\n"
+	.string "Probably.$"
+
+NewMauville_Inside_Text_NewMauville6Intro:
+	.string "The ABANDONED SHIP crew is waiting\n"
+	.string "for these cells. You won't slow us\l"
+	.string "down!$"
+
+NewMauville_Inside_Text_NewMauville6Defeat:
+	.string "Slowed down…$"
+
+NewMauville_Inside_Text_NewMauville6Post:
+	.string "Oops. Forget I said anything about\n"
+	.string "a ship.$"
+
+NewMauville_Inside_Text_NewMauville7Intro:
+	.string "Last guard before the generator!\n"
+	.string "I've been waiting all day for\l"
+	.string "this!$"
+
+NewMauville_Inside_Text_NewMauville7Defeat:
+	.string "All day, for that?$"
+
+NewMauville_Inside_Text_NewMauville7Post:
+	.string "ADMIN TABITHA! They're coming!$"
+
+NewMauville_Inside_Text_TabithaIntro:
+	.string "TABITHA: Hehehe! You again! You're\n"
+	.string "too late, brat.\p"
+	.string "The power cells are charged and\n"
+	.string "already on their way to the\l"
+	.string "ABANDONED SHIP!\p"
+	.string "And look what came to feed on the\n"
+	.string "generator. ZAPDOS! It's mine now!$"
+
+NewMauville_Inside_Text_TabithaDefeat:
+	.string "Not even with ZAPDOS?!$"
+
+NewMauville_Inside_Text_TabithaPost:
+	.string "TABITHA: Grr! Fine! Keep your\n"
+	.string "generator!\p"
+	.string "COURTNEY has the cells aboard the\n"
+	.string "ABANDONED SHIP on ROUTE 108.\l"
+	.string "You'll never find her in that\l"
+	.string "wreck!$"

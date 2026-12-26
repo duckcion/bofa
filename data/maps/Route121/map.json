@@ -19,14 +19,14 @@
       "direction": "down"
     },
     {
-      "map": "MAP_ROUTE120",
-      "offset": -80,
-      "direction": "left"
-    },
-    {
       "map": "MAP_LILYCOVE_CITY",
       "offset": -10,
       "direction": "right"
+    },
+    {
+      "map": "MAP_MOONFEN_MIRE",
+      "offset": -22,
+      "direction": "left"
     }
   ],
   "object_events": [
@@ -286,7 +286,7 @@
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_CARBOS",
+      "trainer_sight_or_berry_tree_id": "ITEM_HEAT_ROCK",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_121_CARBOS"
     },
@@ -351,7 +351,7 @@
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_ZINC",
+      "trainer_sight_or_berry_tree_id": "ITEM_LIGHT_CLAY",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_121_ZINC"
     }

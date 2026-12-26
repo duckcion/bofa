@@ -1,10 +1,47 @@
 SeafloorCavern_Room3_MapScripts::
 	.byte 0
 
+.set LOCALID_MATT, 10
+.set LOCALID_MAXIE, 11
+
+@ BOFA Split 8: crossing row 4 (or talking to Shelly or Matt) starts a double battle against both admins.
 SeafloorCavern_Room3_EventScript_Shelly::
-	trainerbattle_single TRAINER_SHELLY_SEAFLOOR_CAVERN, SeafloorCavern_Room3_Text_ShellyIntro, SeafloorCavern_Room3_Text_ShellyDefeat
-	msgbox SeafloorCavern_Room3_Text_ShellyPostBattle, MSGBOX_AUTOCLOSE
+	goto_if_not_defeated TRAINER_SHELLY_SEAFLOOR_CAVERN, SeafloorCavern_Room3_EventScript_TagBattle
+	msgbox SeafloorCavern_Room3_Text_ShellyPostBattle, MSGBOX_NPC
 	end
+
+SeafloorCavern_Room3_EventScript_Matt::
+	goto SeafloorCavern_Room3_EventScript_TagBattle
+	end
+
+SeafloorCavern_Room3_EventScript_Maxie::
+	msgbox SeafloorCavern_Room3_Text_MaxieHoldsTheLine, MSGBOX_NPC
+	end
+
+SeafloorCavern_Room3_EventScript_TagBattle::
+	setvar VAR_TEMP_1, 1
+	goto_if_defeated TRAINER_SHELLY_SEAFLOOR_CAVERN, SeafloorCavern_Room3_EventScript_TagDone
+	lockall
+	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	msgbox SeafloorCavern_Room3_Text_ShellyIntro, MSGBOX_DEFAULT
+	msgbox SeafloorCavern_Room3_Text_MattIntro, MSGBOX_DEFAULT
+	msgbox SeafloorCavern_Room3_Text_MaxieHoldsTheLine, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_two_trainers TRAINER_SHELLY_SEAFLOOR_CAVERN, SeafloorCavern_Room3_Text_ShellyDefeat, TRAINER_MATT_SEAFLOOR, SeafloorCavern_Room3_Text_MattDefeat
+	msgbox SeafloorCavern_Room3_Text_MattPostBattle, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MATT
+	removeobject LOCALID_MAXIE
+	setflag FLAG_HIDE_SEAFLOOR_ROOM3_TAG
+	fadedefaultbgm
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+SeafloorCavern_Room3_EventScript_TagDone::
+	end
+
 
 SeafloorCavern_Room3_EventScript_Grunt5::
 	trainerbattle_single TRAINER_GRUNT_SEAFLOOR_CAVERN_5, SeafloorCavern_Room3_Text_Grunt5Intro, SeafloorCavern_Room3_Text_Grunt5Defeat
@@ -56,3 +93,25 @@ SeafloorCavern_Room3_Text_Grunt5PostBattle:
 	.string "Maybe…\n"
 	.string "You must be something…$"
 
+SeafloorCavern_Room3_Text_MattIntro:
+	.string "MATT: Hah! SHELLY doesn't get the\n"
+	.string "kid all to herself!\p"
+	.string "The BOSS said nobody gets past.\n"
+	.string "So nobody gets past!$"
+
+SeafloorCavern_Room3_Text_MaxieHoldsTheLine:
+	.string "MAXIE: Two ADMINS at once…\p"
+	.string "{PLAYER}, the rest of AQUA is\n"
+	.string "coming up the tunnel behind us.\l"
+	.string "I will hold them here.\p"
+	.string "Deal with these two. Then go to\n"
+	.string "ARCHIE. Do not wait for me!$"
+
+SeafloorCavern_Room3_Text_MattDefeat:
+	.string "MATT: Aw, man!\n"
+	.string "Both of us?!$"
+
+SeafloorCavern_Room3_Text_MattPostBattle:
+	.string "MATT: Hah… Fine, go on!\p"
+	.string "The BOSS is right through there.\n"
+	.string "See how far that gets you!$"

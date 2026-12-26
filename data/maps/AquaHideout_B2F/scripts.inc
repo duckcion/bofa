@@ -1,5 +1,5 @@
 .set LOCALID_MATT, 1
-.set LOCALID_SUBMARINE, 4
+.set LOCALID_SUBMARINE, 3
 
 AquaHideout_B2F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, AquaHideout_B2F_OnTransition
@@ -40,6 +40,7 @@ AquaHideout_B2F_EventScript_SubmarineEscape::
 	applymovement VAR_0x8008, Common_Movement_FacePlayer
 	waitmovement 0
 	msgbox AquaHideout_B2F_Text_OurBossGotThroughHisPreparations, MSGBOX_DEFAULT
+	call_if_unset FLAG_RECEIVED_GYARADOSITE, AquaHideout_B2F_EventScript_GiveGyaradosite
 	closemessage
 	applymovement VAR_0x8008, Common_Movement_WalkInPlaceFasterLeft
 	applymovement VAR_0x8009, AquaHideout_B2F_Movement_SumbarineDepartLeft
@@ -160,3 +161,14 @@ AquaHideout_B2F_Text_Grunt8Defeat:
 AquaHideout_B2F_Text_Grunt8PostBattle:
 	.string "I'll have to learn about how I can\n"
 	.string "battle more effectively…$"
+
+AquaHideout_B2F_EventScript_GiveGyaradosite::
+	msgbox AquaHideout_B2F_Text_GiveGyaradosite, MSGBOX_DEFAULT
+	giveitem ITEM_GYARADOSITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_GYARADOSITE
+	return
+
+AquaHideout_B2F_Text_GiveGyaradosite:
+	.string "Take my GYARADOSITE. You'll need it\n"
+	.string "where you're going!$"

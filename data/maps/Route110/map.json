@@ -208,7 +208,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_SCOPE_LENS",
+      "trainer_sight_or_berry_tree_id": "ITEM_WIDE_LENS",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_110_DIRE_HIT"
     },
@@ -766,7 +766,7 @@
       "x": 36,
       "y": 67,
       "elevation": 0,
-      "item": "ITEM_SWAMPERTITE",
+      "item": "ITEM_SUPER_POTION",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_110_SWAMPERTITE"
     }
   ]

@@ -56,3 +56,21 @@ ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus:
 ShoalCave_LowTideLowerRoom_Text_EverythingStartsWithFocus:
 	.string "Everything starts with focus!$"
 
+@ --- BOFA new areas ---
+ShoalCave_LowTideLowerRoom_EventScript_ShoalMagma2::
+	trainerbattle_single TRAINER_GRUNT_SHOAL_MAGMA_2, ShoalCave_LowTideLowerRoom_Text_ShoalMagma2Intro, ShoalCave_LowTideLowerRoom_Text_ShoalMagma2Defeat
+	msgbox ShoalCave_LowTideLowerRoom_Text_ShoalMagma2Post, MSGBOX_AUTOCLOSE
+	end
+
+ShoalCave_LowTideLowerRoom_Text_ShoalMagma2Intro:
+	.string "The ICE ROOM is just ahead, and\n"
+	.string "I'm the last guard!\p"
+	.string "…Okay, almost the last guard!$"
+
+ShoalCave_LowTideLowerRoom_Text_ShoalMagma2Defeat:
+	.string "Brrr… Cold and defeated!$"
+
+ShoalCave_LowTideLowerRoom_Text_ShoalMagma2Post:
+	.string "There's a ladder at the bottom of\n"
+	.string "the ice. It goes to our very first\l"
+	.string "base.$"

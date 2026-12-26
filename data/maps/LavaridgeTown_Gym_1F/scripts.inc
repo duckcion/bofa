@@ -53,6 +53,7 @@ LavaridgeTown_Gym_1F_EventScript_Flannery::
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, LavaridgeTown_Gym_1F_EventScript_FlanneryRematch
 	goto_if_unset FLAG_RECEIVED_TM_OVERHEAT, LavaridgeTown_Gym_1F_EventScript_GiveOverheat2
+	call_if_unset FLAG_RECEIVED_HM_SURF, LavaridgeTown_Gym_1F_EventScript_GiveSurf
 	msgbox LavaridgeTown_Gym_1F_Text_FlanneryPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -72,6 +73,7 @@ LavaridgeTown_Gym_1F_EventScript_FlanneryDefeated::
 	setflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WALLY
 	setvar VAR_LAVARIDGE_TOWN_STATE, 1
 	call LavaridgeTown_Gym_1F_EventScript_GiveOverheat
+	call_if_unset FLAG_RECEIVED_HM_SURF, LavaridgeTown_Gym_1F_EventScript_GiveSurf
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -88,6 +90,7 @@ LavaridgeTown_Gym_1F_EventScript_GiveOverheat2::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox LavaridgeTown_Gym_1F_Text_ExplainOverheat, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_OVERHEAT
+	call_if_unset FLAG_RECEIVED_HOUNDOOMINITE, LavaridgeTown_Gym_1F_EventScript_GiveHoundoominite
 	release
 	end
 
@@ -96,6 +99,7 @@ LavaridgeTown_Gym_1F_EventScript_GiveOverheat::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
 	msgbox LavaridgeTown_Gym_1F_Text_ExplainOverheat, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_OVERHEAT
+	call_if_unset FLAG_RECEIVED_HOUNDOOMINITE, LavaridgeTown_Gym_1F_EventScript_GiveHoundoominite
 	return
 
 LavaridgeTown_Gym_1F_EventScript_FlanneryRematch::
@@ -402,3 +406,28 @@ LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
 	.string "that can battle?\p"
 	.string "I hate to say this, but when you come\n"
 	.string "see me, bring at least two POKéMON.$"
+
+LavaridgeTown_Gym_1F_EventScript_GiveSurf::
+	msgbox LavaridgeTown_Gym_1F_Text_TakeSurf, MSGBOX_DEFAULT
+	giveitem ITEM_HM_SURF
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_HM_SURF
+	return
+
+LavaridgeTown_Gym_1F_Text_TakeSurf:
+	.string "FLANNERY: Oh, and this is for you,\n"
+	.string "too. My grandfather left it to me.\p"
+	.string "What would a fire TRAINER do with\n"
+	.string "SURF? With the HEAT BADGE, you can\l"
+	.string "use it to cross water!$"
+
+LavaridgeTown_Gym_1F_EventScript_GiveHoundoominite::
+	msgbox LavaridgeTown_Gym_1F_Text_GiveHoundoominite, MSGBOX_DEFAULT
+	giveitem ITEM_HOUNDOOMINITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_HOUNDOOMINITE
+	return
+
+LavaridgeTown_Gym_1F_Text_GiveHoundoominite:
+	.string "And this HOUNDOOMINITE, too!\n"
+	.string "It burns as hot as I do!$"

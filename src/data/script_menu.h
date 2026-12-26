@@ -240,8 +240,9 @@ static const struct MenuAction MultichoiceList_Satisfaction[] =
 
 static const struct MenuAction MultichoiceList_SternDeepSea[] =
 {
-    {gText_DeepSeaTooth},
-    {gText_DeepSeaScale},
+    {COMPOUND_STRING("CHOICE BAND")},
+    {COMPOUND_STRING("CHOICE SPECS")},
+    {COMPOUND_STRING("CHOICE SCARF")},
     {gText_Exit},
 };
 

@@ -1,0 +1,154 @@
+# BOFA Split 6 extra - New Mauville, then the Abandoned Ship (required: Route 118 stays shut until Courtney is beaten on the ship).
+# Team Magma is draining New Mauville's generator; the crew then loads the power cells on the wreck. Under the rival cap (66).
+# Every species here is unused elsewhere in Split 6.
+
+# ---------------------------------------------------------------- New Mauville, cap 66
+cap 66
+=== TRAINER_GRUNT_NEW_MAUVILLE_1
+Durant @ Choice Scarf | Hustle | Jolly | 59 | Iron Head, X-Scissor, Superpower, Rock Slide
+Electabuzz @ Eviolite | Vital Spirit | Naive | 59 | Thunderbolt, Cross Chop, Ice Punch, Volt Switch
+Magcargo @ White Herb | Weak Armor | Modest | 59 | Shell Smash, Fire Blast, Earth Power, Ancient Power
+Swalot @ Black Sludge | Gluttony | Bold | 58 | Yawn, Sludge Bomb, Ice Beam, Encore
+Zangoose @ Toxic Orb | Toxic Boost | Jolly | 60 | Swords Dance, Facade, Close Combat, Quick Attack
+
+=== TRAINER_GRUNT_NEW_MAUVILLE_2
+AI: Risky
+Electrode @ Light Clay | Aftermath | Timid | 59 | Reflect, Light Screen, Thunderbolt, Explosion
+Rhydon @ Eviolite | Lightning Rod | Adamant | 59 | Swords Dance, Earthquake, Stone Edge, Megahorn
+Vespiquen @ Leftovers | Tinted Lens | Impish | 59 | Attack Order, Defend Order, Heal Order, Toxic
+Granbull @ Choice Band | Intimidate | Adamant | 59 | Play Rough, Close Combat, Earthquake, Crunch
+Flareon @ Toxic Orb | Guts | Adamant | 60 | Facade, Flare Blitz, Superpower, Quick Attack
+
+=== TRAINER_NEW_MAUVILLE_GUITARIST
+Dedenne @ Sitrus Berry | Cheek Pouch | Timid | 59 | Super Fang, Thunderbolt, Dazzling Gleam, U-turn
+Magneton @ Eviolite | Analytic | Modest | 60 | Thunderbolt, Flash Cannon, Volt Switch, Tri Attack
+Barbaracle @ White Herb | Tough Claws | Adamant | 60 | Shell Smash, Razor Shell, Stone Edge, Cross Chop
+Throh @ Flame Orb | Guts | Adamant | 59 | Storm Throw, Facade, Knock Off, Earthquake
+Noivern @ Choice Specs | Infiltrator | Timid | 61 | Boomburst, Draco Meteor, Hurricane, Flamethrower
+
+=== TRAINER_GRUNT_NEW_MAUVILLE_3
+# Follow Me double.
+Double: Yes
+Togekiss @ Sitrus Berry | Serene Grace | Calm | 60 | Follow Me, Air Slash, Dazzling Gleam, Thunder Wave
+Ursaring @ Flame Orb | Guts | Adamant | 60 | Facade, Close Combat, Crunch, Protect
+Solrock @ Life Orb | Levitate | Adamant | 59 | Rock Slide, Zen Headbutt, Will-O-Wisp, Protect
+Malamar @ Leftovers | Contrary | Adamant | 60 | Superpower, Knock Off, Psycho Cut, Protect
+
+=== TRAINER_GRUNT_NEW_MAUVILLE_4
+Scolipede @ Focus Sash | Speed Boost | Jolly | 60 | Toxic Spikes, Megahorn, Earthquake, Protect
+Dusclops @ Eviolite | Frisk | Impish | 59 | Will-O-Wisp, Night Shade, Pain Split, Shadow Sneak
+Simipour @ Life Orb | Torrent | Timid | 60 | Nasty Plot, Hydro Pump, Ice Beam, Grass Knot
+Mawile @ Sitrus Berry | Intimidate | Adamant | 60 | Swords Dance, Play Rough, Iron Head, Sucker Punch
+Pinsir @ Choice Scarf | Moxie | Adamant | 60 | X-Scissor, Close Combat, Stone Edge, Earthquake
+
+=== TRAINER_NEW_MAUVILLE_MANIAC
+SPECIES_PORYGON2 @ Eviolite | Analytic | Quiet | 60 | Tri Attack, Ice Beam, Thunderbolt, Recover
+Shelgon @ Eviolite | Overcoat | Adamant | 59 | Dragon Dance, Outrage, Earthquake, Fire Fang
+Carbink @ Light Clay | Magic Bounce | Bold | 60 | Reflect, Light Screen, Moonblast, Stealth Rock
+Hypno @ Leftovers | Inner Focus | Calm | 60 | Hypnosis, Nasty Plot, Psychic, Focus Blast
+Lickilicky @ Toxic Orb | Guts | Adamant | 60 | Facade, Power Whip, Knock Off, Earthquake
+
+=== TRAINER_GRUNT_NEW_MAUVILLE_5
+Leafeon @ Life Orb | Natural Cure | Jolly | 60 | Swords Dance, Leaf Blade, Knock Off, X-Scissor
+Quagsire @ Leftovers | Unaware | Relaxed | 60 | Scald, Earthquake, Recover, Toxic
+Magmar @ Eviolite | Vital Spirit | Naive | 60 | Fire Blast, Thunder Punch, Cross Chop, Mach Punch
+Kangaskhan @ Silk Scarf | Scrappy | Jolly | 60 | Fake Out, Return, Sucker Punch, Earthquake
+Haunter @ Life Orb | Levitate | Timid | 61 | Shadow Ball, Sludge Bomb, Focus Blast, Destiny Bond
+
+=== TRAINER_GRUNT_NEW_MAUVILLE_6
+Mightyena @ Choice Band | Intimidate | Adamant | 60 | Crunch, Play Rough, Sucker Punch, Fire Fang
+Grumpig @ Leftovers | Thick Fat | Calm | 60 | Calm Mind, Psyshock, Power Gem, Rest
+Vileplume @ Black Sludge | Effect Spore | Bold | 60 | Sleep Powder, Giga Drain, Sludge Bomb, Moonlight
+Sandslash @ Life Orb | Rough Skin | Adamant | 60 | Swords Dance, Earthquake, Stone Edge, Rapid Spin
+Bisharp @ Focus Sash | Defiant | Adamant | 61 | Swords Dance, Sucker Punch, Iron Head, Low Kick
+
+=== TRAINER_GRUNT_NEW_MAUVILLE_7
+Umbreon @ Leftovers | Synchronize | Calm | 60 | Wish, Protect, Foul Play, Toxic
+Primeape @ Choice Scarf | Defiant | Jolly | 60 | Close Combat, U-turn, Gunk Shot, Stone Edge
+SPECIES_GASTRODON_EAST @ Leftovers | Dry Skin | Bold | 60 | Scald, Earth Power, Recover, Ice Beam
+Lunatone @ Power Herb | Levitate | Timid | 60 | Calm Mind, Psychic, Ancient Power, Moonblast
+Banette @ Life Orb | Cursed Body | Adamant | 61 | Shadow Claw, Sucker Punch, Gunk Shot, Destiny Bond
+
+=== TRAINER_TABITHA_NEW_MAUVILLE
+# Zapdos came to the generator, and Tabitha caught it.
+Camerupt @ Sitrus Berry | Solid Rock | Quiet | 61 | Stealth Rock, Eruption, Earth Power, Explosion
+Volcarona @ Leftovers | Flame Body | Timid | 61 | Quiver Dance, Fiery Dance, Bug Buzz, Giga Drain
+Feraligatr @ Life Orb | Sheer Force | Adamant | 61 | Dragon Dance, Waterfall, Ice Punch, Crunch
+Metagross @ Assault Vest | Clear Body | Adamant | 61 | Meteor Mash, Zen Headbutt, Earthquake, Bullet Punch
+Hydreigon @ Choice Scarf | Levitate | Timid | 61 | Draco Meteor, Dark Pulse, Flamethrower, U-turn
+Zapdos @ Life Orb | Static | Timid | 62 | Thunderbolt, Hurricane, Heat Wave, Roost
+
+# ---------------------------------------------------------------- Abandoned Ship, cap 66
+=== TRAINER_GRUNT_SHIP_MAGMA_1
+Spiritomb @ Leftovers | Infiltrator | Calm | 61 | Will-O-Wisp, Foul Play, Pain Split, Shadow Sneak
+Sawk @ Choice Band | Mold Breaker | Jolly | 61 | Close Combat, Stone Edge, Knock Off, Ice Punch
+Abomasnow @ Life Orb | Adaptability | Quiet | 60 | Blizzard, Hail, Giga Drain, Ice Shard
+Purugly @ Silk Scarf | Defiant | Jolly | 60 | Fake Out, Return, Knock Off, U-turn
+Beheeyem @ Choice Specs | Analytic | Quiet | 61 | Psychic, Shadow Ball, Thunderbolt, Signal Beam
+
+=== TRAINER_GRUNT_SHIP_MAGMA_2
+Venomoth @ Black Sludge | Tinted Lens | Timid | 61 | Sleep Powder, Quiver Dance, Bug Buzz, Sludge Bomb
+Marowak @ Thick Club | Rock Head | Adamant | 61 | Bonemerang, Double-Edge, Stone Edge, Fire Punch
+Avalugg @ Rocky Helmet | Sturdy | Impish | 61 | Avalanche, Recover, Rapid Spin, Earthquake
+Girafarig @ Life Orb | Sap Sipper | Timid | 60 | Nasty Plot, Psychic, Hyper Voice, Thunderbolt
+Trevenant @ Sitrus Berry | Harvest | Impish | 61 | Will-O-Wisp, Leech Seed, Horn Leech, Shadow Claw
+
+=== TRAINER_GRUNT_SHIP_AQUA_1
+Gligar @ Eviolite | Immunity | Impish | 61 | Stealth Rock, Earthquake, Roost, U-turn
+Roserade @ Life Orb | Technician | Timid | 61 | Sleep Powder, Giga Drain, Sludge Bomb, Shadow Ball
+SPECIES_MR_MIME @ Light Clay | Filter | Timid | 61 | Reflect, Light Screen, Psychic, Dazzling Gleam
+Glalie @ Focus Sash | Ice Body | Jolly | 61 | Spikes, Ice Beam, Earthquake, Explosion
+Vaporeon @ Leftovers | Hydration | Bold | 62 | Scald, Wish, Protect, Ice Beam
+
+=== TRAINER_GRUNT_SHIP_AQUA_2
+AI: Risky
+Hitmonlee @ Normal Gem | Unburden | Adamant | 61 | Fake Out, High Jump Kick, Knock Off, Stone Edge
+Cryogonal @ Leftovers | Levitate | Timid | 61 | Freeze-Dry, Recover, Haze, Rapid Spin
+Stantler @ Choice Band | Intimidate | Jolly | 61 | Double-Edge, Megahorn, Zen Headbutt, Wild Charge
+Wailord @ Choice Specs | Pressure | Modest | 61 | Water Spout, Hydro Pump, Ice Beam, Hyper Voice
+Blastoise @ White Herb | Torrent | Modest | 62 | Shell Smash, Hydro Pump, Ice Beam, Aura Sphere
+
+=== TRAINER_SHIP_SAILOR
+Kingler @ Life Orb | Sheer Force | Adamant | 61 | Crabhammer, Rock Slide, X-Scissor, Superpower
+Hitmontop @ Leftovers | Technician | Impish | 61 | Fake Out, Mach Punch, Rapid Spin, Triple Kick
+Huntail @ White Herb | Swift Swim | Adamant | 61 | Shell Smash, Waterfall, Ice Fang, Sucker Punch
+Cinccino @ Life Orb | Skill Link | Jolly | 61 | Tail Slap, Rock Blast, Bullet Seed, U-turn
+Espeon @ Life Orb | Magic Bounce | Timid | 62 | Psychic, Shadow Ball, Dazzling Gleam, Calm Mind
+
+=== TRAINER_GRUNT_SHIP_MAGMA_3
+Volbeat @ Focus Sash | Prankster | Bold | 61 | Tail Glow, Baton Pass, Thunder Wave, Encore
+Slurpuff @ Sitrus Berry | Unburden | Adamant | 61 | Belly Drum, Play Rough, Drain Punch, Return
+Carnivine @ Life Orb | Levitate | Adamant | 61 | Swords Dance, Power Whip, Knock Off, Acrobatics
+Lairon @ Eviolite | Rock Head | Adamant | 61 | Head Smash, Iron Head, Earthquake, Stealth Rock
+Vigoroth @ Eviolite | Vital Spirit | Jolly | 61 | Bulk Up, Return, Slack Off, Taunt
+
+=== TRAINER_SHIP_HEX_MANIAC mega
+# Ghost ship: status, then Hex.
+Sableye @ Sablenite | Prankster | Careful | 61 | Will-O-Wisp, Recover, Knock Off, Taunt
+SPECIES_MEOWSTIC_F @ Choice Specs | Competitive | Timid | 61 | Psychic, Shadow Ball, Energy Ball, Signal Beam
+Jynx @ Focus Sash | Dry Skin | Timid | 61 | Lovely Kiss, Ice Beam, Psyshock, Nasty Plot
+Misdreavus @ Eviolite | Levitate | Timid | 61 | Thunder Wave, Hex, Dazzling Gleam, Nasty Plot
+Doublade @ Eviolite | No Guard | Adamant | 62 | Swords Dance, Iron Head, Shadow Sneak, Sacred Sword
+
+=== TRAINER_GRUNT_SHIP_MAGMA_4
+Shuckle @ Mental Herb | Contrary | Bold | 61 | Sticky Web, Stealth Rock, Shell Smash, Rest
+Dunsparce @ Leftovers | Serene Grace | Careful | 61 | Glare, Headbutt, Coil, Roost
+Hitmonchan @ Life Orb | Scrappy | Adamant | 61 | Drain Punch, Ice Punch, Thunder Punch, Mach Punch
+Simisage @ Liechi Berry | Gluttony | Jolly | 61 | Rock Slide, Seed Bomb, Superpower, Knock Off
+Goodra @ Assault Vest | Sap Sipper | Modest | 62 | Draco Meteor, Fire Blast, Sludge Bomb, Thunderbolt
+
+=== TRAINER_GRUNT_SHIP_MAGMA_5
+# Double: Intimidate + Trick Room is optional, the threat is Salamence.
+Double: Yes
+Slowbro @ Sitrus Berry | Regenerator | Relaxed | 61 | Scald, Psychic, Trick Room, Protect
+Lilligant @ Focus Sash | Own Tempo | Timid | 61 | Sleep Powder, Petal Dance, Quiver Dance, Protect
+Scyther @ Eviolite | Technician | Jolly | 62 | Aerial Ace, Bug Bite, Brick Break, Protect
+Salamence @ Life Orb | Intimidate | Naive | 62 | Draco Meteor, Rock Slide, Fire Blast, Protect
+
+=== TRAINER_COURTNEY_SHIP mega
+Leavanny @ Focus Sash | Sharpness | Jolly | 62 | Sticky Web, Leaf Blade, X-Scissor, Knock Off
+Alomomola @ Leftovers | Regenerator | Bold | 62 | Wish, Protect, Scald, Toxic
+Garchomp @ Yache Berry | Rough Skin | Jolly | 62 | Swords Dance, Earthquake, Outrage, Stone Edge
+Vanilluxe @ Choice Specs | Ice Body | Modest | 62 | Ice Beam, Freeze-Dry, Flash Cannon, Signal Beam
+Gardevoir @ Gardevoirite | Trace | Timid | 62 | Calm Mind, Hyper Voice, Psyshock, Focus Blast
+Victini @ Expert Belt | Victory Star | Jolly | 63 | V-create, Bolt Strike, Zen Headbutt, U-turn

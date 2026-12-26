@@ -1,0 +1,130 @@
+# BOFA Split 8 extra - Shoal Cave and the old Magma base under it (required, after Juan and Maxie's test: the Seafloor
+# Cavern stays shut until Courtney is beaten). Courtney's holdouts reject Maxie's truce. Cap 96, under Archie.
+# The base's old security machine keeps Trick Room up for good (Starting Status), so every team there is slow.
+
+# ---------------------------------------------------------------- Shoal Cave, cap 96
+cap 96
+=== TRAINER_SHOAL_RANGER
+Crustle @ White Herb | Sturdy | Adamant | 91 | Shell Smash, Stone Edge, X-Scissor, Earthquake
+Stoutland @ Choice Band | Intimidate | Adamant | 91 | Return, Wild Charge, Crunch, Superpower
+Dodrio @ Life Orb | Tangled Feet | Jolly | 91 | Brave Bird, Return, Jump Kick, Knock Off
+Electrode @ Focus Sash | Aftermath | Timid | 91 | Taunt, Thunderbolt, Volt Switch, Explosion
+Chesnaught @ Leftovers | Bulletproof | Impish | 92 | Spiky Shield, Leech Seed, Drain Punch, Wood Hammer
+
+=== TRAINER_GRUNT_SHOAL_MAGMA_1
+Seviper @ Black Sludge | Infiltrator | Naive | 91 | Glare, Gunk Shot, Earthquake, Sucker Punch
+Ambipom @ Silk Scarf | Technician | Jolly | 91 | Fake Out, Double Hit, U-turn, Low Kick
+Bronzong @ Leftovers | Levitate | Relaxed | 91 | Stealth Rock, Gyro Ball, Earthquake, Toxic
+Rhyperior @ Weakness Policy | Solid Rock | Adamant | 92 | Rock Polish, Stone Edge, Earthquake, Megahorn
+Houndoom @ Life Orb | Unnerve | Timid | 92 | Nasty Plot, Fire Blast, Dark Pulse, Sludge Bomb
+
+=== TRAINER_SHOAL_BLACK_BELT mega
+AI: Risky
+Heracross @ Heracronite | Moxie | Adamant | 92 | Pin Missile, Rock Blast, Close Combat, Bullet Seed
+Golurk @ Leftovers | No Guard | Adamant | 91 | Dynamic Punch, Earthquake, Shadow Punch, Stealth Rock
+Magcargo @ White Herb | Weak Armor | Modest | 91 | Shell Smash, Fire Blast, Earth Power, Ancient Power
+Rampardos @ Choice Scarf | Sheer Force | Adamant | 91 | Rock Slide, Zen Headbutt, Fire Punch, Crunch
+Machamp @ Lum Berry | No Guard | Adamant | 92 | Dynamic Punch, Stone Edge, Knock Off, Bullet Punch
+
+=== TRAINER_SHOAL_PSYCHIC
+SPECIES_GOURGEIST_SUPER @ Leftovers | Frisk | Impish | 92 | Will-O-Wisp, Leech Seed, Shadow Sneak, Seed Bomb
+Miltank @ Leftovers | Sap Sipper | Impish | 92 | Milk Drink, Body Slam, Earthquake, Heal Bell
+Nidoqueen @ Life Orb | Sheer Force | Modest | 92 | Earth Power, Sludge Wave, Ice Beam, Fire Blast
+Altaria @ Lum Berry | Cloud Nine | Adamant | 92 | Dragon Dance, Outrage, Earthquake, Roost
+Alakazam @ Life Orb | Magic Guard | Timid | 93 | Psychic, Shadow Ball, Focus Blast, Dazzling Gleam
+
+=== TRAINER_SHOAL_COOLTRAINER_F
+# The cave's strongest regular trainer: she tracked Articuno into the ice.
+SPECIES_AEGISLASH_SHIELD @ Leftovers | Stance Change | Adamant | 92 | Swords Dance, Shadow Sneak, Sacred Sword, Iron Head
+Sceptile @ Sitrus Berry | Unburden | Jolly | 92 | Swords Dance, Leaf Blade, Acrobatics, Earthquake
+Tyrantrum @ Choice Band | Rock Head | Jolly | 92 | Head Smash, Outrage, Earthquake, Crunch
+Blaziken @ Life Orb | Speed Boost | Adamant | 92 | Protect, Flare Blitz, High Jump Kick, Stone Edge
+Articuno @ Leftovers | Snow Cloak | Timid | 93 | Hail, Blizzard, Hurricane, Roost
+
+=== TRAINER_GRUNT_SHOAL_MAGMA_2
+Forretress @ Leftovers | Overcoat | Relaxed | 92 | Spikes, Stealth Rock, Volt Switch, Rapid Spin
+Exploud @ Choice Specs | Scrappy | Modest | 92 | Boomburst, Fire Blast, Ice Beam, Focus Blast
+Cacturne @ Focus Sash | Water Absorb | Adamant | 92 | Swords Dance, Sucker Punch, Seed Bomb, Drain Punch
+Breloom @ Life Orb | Technician | Jolly | 92 | Spore, Bullet Seed, Mach Punch, Rock Tomb
+Talonflame @ Sharp Beak | Gale Wings | Adamant | 93 | Swords Dance, Brave Bird, Flare Blitz, Roost
+
+=== TRAINER_SHOAL_COOLTRAINER_M
+Ninetales @ Life Orb | Magic Guard | Timid | 92 | Nasty Plot, Fire Blast, Solar Beam, Dark Pulse
+Cradily @ Leftovers | Storm Drain | Careful | 92 | Curse, Rock Slide, Recover, Seed Bomb
+SPECIES_SAWSBUCK_WINTER @ Life Orb | Sap Sipper | Jolly | 92 | Swords Dance, Horn Leech, Return, Jump Kick
+Avalugg @ Rocky Helmet | Sturdy | Impish | 92 | Avalanche, Recover, Rapid Spin, Earthquake
+Metagross @ Choice Band | Clear Body | Adamant | 93 | Meteor Mash, Zen Headbutt, Earthquake, Bullet Punch
+
+# ---------------------------------------------------------------- Old Magma base (permanent Trick Room), cap 96
+=== TRAINER_GRUNT_OLD_BASE_1
+Torkoal @ Charcoal | Shell Armor | Quiet | 93 | Eruption, Solar Beam, Earth Power, Sunny Day
+Exeggutor @ Sitrus Berry | Harvest | Quiet | 93 | Giga Drain, Psychic, Sludge Bomb, Sleep Powder
+Granbull @ Choice Band | Intimidate | Brave | 93 | Play Rough, Close Combat, Earthquake, Crunch
+Bouffalant @ Life Orb | Reckless | Brave | 93 | Head Charge, Megahorn, Earthquake, Close Combat
+Gigalith @ Leftovers | Sturdy | Brave | 93 | Stone Edge, Earthquake, Superpower, Explosion
+
+=== TRAINER_GRUNT_OLD_BASE_2
+Golem @ Choice Band | Shell Armor | Brave | 93 | Stone Edge, Earthquake, Explosion, Fire Punch
+Vileplume @ Black Sludge | Effect Spore | Quiet | 93 | Sleep Powder, Giga Drain, Sludge Bomb, Moonblast
+Dusknoir @ Leftovers | Frisk | Brave | 93 | Shadow Punch, Earthquake, Ice Punch, Will-O-Wisp
+Druddigon @ Life Orb | Sheer Force | Brave | 93 | Outrage, Fire Punch, Sucker Punch, Rock Slide
+Emboar @ Life Orb | Reckless | Brave | 94 | Flare Blitz, Superpower, Wild Charge, Head Smash
+
+=== TRAINER_GRUNT_OLD_BASE_3
+Ariados @ Focus Sash | Insomnia | Brave | 93 | Sticky Web, Megahorn, Poison Jab, Sucker Punch
+Hippowdon @ Leftovers | Thick Fat | Relaxed | 93 | Stealth Rock, Earthquake, Slack Off, Whirlwind
+Carbink @ Leftovers | Sturdy | Quiet | 93 | Calm Mind, Moonblast, Power Gem, Rest
+Throh @ Flame Orb | Guts | Brave | 93 | Storm Throw, Facade, Knock Off, Earthquake
+Beheeyem @ Life Orb | Analytic | Quiet | 94 | Psychic, Shadow Ball, Thunderbolt, Signal Beam
+
+=== TRAINER_GRUNT_OLD_BASE_4
+Bastiodon @ Leftovers | Soundproof | Sassy | 93 | Metal Burst, Stealth Rock, Roar, Heavy Slam
+Tropius @ Sitrus Berry | Harvest | Brave | 93 | Dragon Dance, Leaf Blade, Acrobatics, Earthquake
+Lickilicky @ Toxic Orb | Guts | Brave | 93 | Facade, Power Whip, Knock Off, Earthquake
+Banette @ Life Orb | Cursed Body | Brave | 93 | Shadow Claw, Knock Off, Gunk Shot, Shadow Sneak
+Flareon @ Toxic Orb | Guts | Brave | 94 | Facade, Flare Blitz, Superpower, Quick Attack
+
+=== TRAINER_OLD_BASE_RUIN_MANIAC
+Shuckle @ Leftovers | Solid Rock | Relaxed | 93 | Sticky Web, Stealth Rock, Toxic, Encore
+Diggersby @ Choice Band | Huge Power | Brave | 93 | Return, Earthquake, Fire Punch, Quick Attack
+Noctowl @ Life Orb | Tinted Lens | Quiet | 93 | Hurricane, Hyper Voice, Night Shade, Roost
+Heatmor @ Life Orb | Flash Fire | Quiet | 93 | Fire Blast, Giga Drain, Focus Blast, Sucker Punch
+Musharna @ Leftovers | Synchronize | Sassy | 94 | Calm Mind, Psychic, Moonlight, Signal Beam
+
+=== TRAINER_GRUNT_OLD_BASE_5
+# Double: Earthquake beside two Levitate partners.
+Double: Yes
+Claydol @ Life Orb | Levitate | Brave | 93 | Earthquake, Zen Headbutt, Stone Edge, Protect
+Lunatone @ Leftovers | Levitate | Quiet | 93 | Psychic, Moonblast, Earth Power, Protect
+Carnivine @ Life Orb | Levitate | Brave | 93 | Power Whip, Knock Off, Rock Slide, Protect
+Pangoro @ Black Glasses | Iron Fist | Brave | 94 | Hammer Arm, Knock Off, Bullet Punch, Protect
+
+=== TRAINER_GRUNT_OLD_BASE_6
+Cofagrigus @ Leftovers | Mummy | Quiet | 94 | Nasty Plot, Shadow Ball, Will-O-Wisp, Pain Split
+Bellossom @ Life Orb | Healer | Quiet | 94 | Giga Drain, Moonblast, Sludge Bomb, Sleep Powder
+Audino @ Leftovers | Regenerator | Relaxed | 94 | Wish, Protect, Body Slam, Knock Off
+Eelektross @ Assault Vest | Levitate | Quiet | 94 | Thunderbolt, Flamethrower, Giga Drain, Knock Off
+Rhyperior @ Choice Band | Solid Rock | Brave | 94 | Stone Edge, Earthquake, Megahorn, Ice Punch
+
+=== TRAINER_GRUNT_OLD_BASE_7
+Ferrothorn @ Leftovers | Iron Barbs | Relaxed | 94 | Spikes, Leech Seed, Power Whip, Gyro Ball
+Clawitzer @ Choice Specs | Mega Launcher | Quiet | 94 | Water Pulse, Aura Sphere, Dark Pulse, Ice Beam
+Aromatisse @ Leftovers | Regenerator | Relaxed | 94 | Moonblast, Wish, Protect, Calm Mind
+Conkeldurr @ Flame Orb | Guts | Brave | 94 | Mach Punch, Drain Punch, Knock Off, Facade
+Reuniclus @ Life Orb | Magic Guard | Quiet | 94 | Psychic, Shadow Ball, Focus Blast, Recover
+
+=== TRAINER_GRUNT_OLD_BASE_8
+Slowking @ Assault Vest | Regenerator | Sassy | 94 | Scald, Psychic, Fire Blast, Ice Beam
+Abomasnow @ Life Orb | Adaptability | Quiet | 94 | Ice Beam, Giga Drain, Focus Blast, Ice Shard
+Escavalier @ Choice Band | Overcoat | Brave | 94 | Megahorn, Iron Head, Knock Off, Close Combat
+Snorlax @ Leftovers | Thick Fat | Brave | 94 | Curse, Body Slam, Earthquake, Rest
+Camerupt @ Life Orb | Solid Rock | Quiet | 95 | Eruption, Earth Power, Ancient Power, Explosion
+
+=== TRAINER_COURTNEY_OLD_BASE mega
+# She shuts the machine off for this fight: Trick Room is not up.
+Leavanny @ Focus Sash | Sharpness | Jolly | 94 | Sticky Web, Leaf Blade, X-Scissor, Knock Off
+Alomomola @ Leftovers | Regenerator | Bold | 94 | Wish, Protect, Scald, Toxic
+Flygon @ Choice Scarf | Levitate | Jolly | 94 | Earthquake, Outrage, U-turn, Stone Edge
+Bisharp @ Life Orb | Defiant | Adamant | 94 | Swords Dance, Sucker Punch, Iron Head, Low Kick
+Diancie @ Diancite | Clear Body | Naive | 95 | Protect, Moonblast, Diamond Storm, Earth Power
+Victini @ Expert Belt | Victory Star | Jolly | 95 | V-create, Bolt Strike, Zen Headbutt, U-turn

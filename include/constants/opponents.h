@@ -934,6 +934,103 @@
 #define TRAINER_WOODS_BUG_MANIAC                     927
 #define TRAINER_R104_BATTLE_GIRL                     928
 #define TRAINER_R116_COOLTRAINER                     929
+#define TRAINER_R111_RUIN_MANIAC                         930
+#define TRAINER_R111_HIKER                               931
+#define TRAINER_GRUNT_MAGMA_R119_1                       932
+#define TRAINER_GRUNT_MAGMA_R119_2                       933
+#define TRAINER_R119_YOUNG_COUPLE                        934
+#define TRAINER_R119_COOLTRAINER_F                       935
+#define TRAINER_MAXIE_SOOTOPOLIS                         936
+#define TRAINER_MATT_SEAFLOOR                            937
+#define TRAINER_GRUNT_RUSTURF_MAGMA_1                    938
+#define TRAINER_GRUNT_RUSTURF_MAGMA_2                    939
+#define TRAINER_RUSTURF_HIKER                            940
+#define TRAINER_GRUNT_RUSTURF_MAGMA_3                    941
+#define TRAINER_GRUNT_RUSTURF_MAGMA_4                    942
+#define TRAINER_COURTNEY_RUSTURF                         943
+#define TRAINER_GRUNT_NEW_MAUVILLE_1                     944
+#define TRAINER_GRUNT_NEW_MAUVILLE_2                     945
+#define TRAINER_NEW_MAUVILLE_GUITARIST                   946
+#define TRAINER_GRUNT_NEW_MAUVILLE_3                     947
+#define TRAINER_GRUNT_NEW_MAUVILLE_4                     948
+#define TRAINER_NEW_MAUVILLE_MANIAC                      949
+#define TRAINER_GRUNT_NEW_MAUVILLE_5                     950
+#define TRAINER_GRUNT_NEW_MAUVILLE_6                     951
+#define TRAINER_GRUNT_NEW_MAUVILLE_7                     952
+#define TRAINER_TABITHA_NEW_MAUVILLE                     953
+#define TRAINER_GRUNT_SHIP_MAGMA_1                       954
+#define TRAINER_GRUNT_SHIP_MAGMA_2                       955
+#define TRAINER_GRUNT_SHIP_AQUA_1                        956
+#define TRAINER_GRUNT_SHIP_AQUA_2                        957
+#define TRAINER_SHIP_SAILOR                              958
+#define TRAINER_GRUNT_SHIP_MAGMA_3                       959
+#define TRAINER_SHIP_HEX_MANIAC                          960
+#define TRAINER_GRUNT_SHIP_MAGMA_4                       961
+#define TRAINER_GRUNT_SHIP_MAGMA_5                       962
+#define TRAINER_COURTNEY_SHIP                            963
+#define TRAINER_SHOAL_RANGER                             964
+#define TRAINER_GRUNT_SHOAL_MAGMA_1                      965
+#define TRAINER_SHOAL_BLACK_BELT                         966
+#define TRAINER_SHOAL_PSYCHIC                            967
+#define TRAINER_SHOAL_COOLTRAINER_F                      968
+#define TRAINER_GRUNT_SHOAL_MAGMA_2                      969
+#define TRAINER_SHOAL_COOLTRAINER_M                      970
+#define TRAINER_GRUNT_OLD_BASE_1                         971
+#define TRAINER_GRUNT_OLD_BASE_2                         972
+#define TRAINER_GRUNT_OLD_BASE_3                         973
+#define TRAINER_GRUNT_OLD_BASE_4                         974
+#define TRAINER_OLD_BASE_RUIN_MANIAC                     975
+#define TRAINER_GRUNT_OLD_BASE_5                         976
+#define TRAINER_GRUNT_OLD_BASE_6                         977
+#define TRAINER_GRUNT_OLD_BASE_7                         978
+#define TRAINER_GRUNT_OLD_BASE_8                         979
+#define TRAINER_COURTNEY_OLD_BASE                        980
+#define TRAINER_HONEY_PICNICKER                          981
+#define TRAINER_HONEY_BUG_MANIAC                         982
+#define TRAINER_HONEY_TWINS                              983
+#define TRAINER_HONEY_BREEDER                            984
+#define TRAINER_HONEY_PARASOL_LADY                       985
+#define TRAINER_GRUNT_HONEY_MAGMA_1                      986
+#define TRAINER_GRUNT_HONEY_MAGMA_2                      987
+#define TRAINER_HONEY_AROMA_LADY                         988
+#define TRAINER_FROST_HIKER                              989
+#define TRAINER_FROST_BLACK_BELT                         990
+#define TRAINER_FROST_RUIN_MANIAC                        991
+#define TRAINER_FROST_EXPERT                             992
+#define TRAINER_FROST_PSYCHIC                            993
+#define TRAINER_FROST_COOLTRAINER_M                      994
+#define TRAINER_FROST_COOLTRAINER_F                      995
+#define TRAINER_GLACIA_FROSTVEIL                         996
+#define TRAINER_GALE_BIRD_KEEPER_1                       997
+#define TRAINER_GALE_BLACK_BELT_1                        998
+#define TRAINER_GALE_BIRD_KEEPER_2                       999
+#define TRAINER_GALE_BLACK_BELT_2                        1000
+#define TRAINER_GALE_BATTLE_GIRL_1                       1001
+#define TRAINER_GALE_BLACK_BELT_3                        1002
+#define TRAINER_GALE_BATTLE_GIRL_2                       1003
+#define TRAINER_GALE_MASTER                              1004
+#define TRAINER_GRUNT_MIRE_AQUA_1                        1005
+#define TRAINER_MIRE_HEX_MANIAC                          1006
+#define TRAINER_MIRE_NINJA_BOY_1                         1007
+#define TRAINER_MIRE_BUG_MANIAC                          1008
+#define TRAINER_MIRE_FISHERMAN                           1009
+#define TRAINER_MIRE_COLLECTOR                           1010
+#define TRAINER_MIRE_KINDLER                             1011
+#define TRAINER_MIRE_NINJA_BOY_2                         1012
+#define TRAINER_GRUNT_MIRE_AQUA_2                        1013
+#define TRAINER_MIRE_RANGERS                             1014
+#define TRAINER_CEMETERY_GENTLEMAN                       1015
+#define TRAINER_CEMETERY_HEX_MANIAC_1                    1016
+#define TRAINER_CEMETERY_PSYCHIC                         1017
+#define TRAINER_CEMETERY_POKEMANIAC                      1018
+#define TRAINER_CEMETERY_HEX_MANIAC_2                    1019
+#define TRAINER_ISLE_DRAGON_TAMER_1                      1020
+#define TRAINER_ISLE_DRAGON_TAMER_2                      1021
+// 1022-1024 stay empty: the game uses those numbers for TRAINER_FRONTIER_BRAIN, TRAINER_PLAYER and TRAINER_SECRET_BASE
+// (constants/trainers.h). A win against 1024 is never recorded, so its flag, level cap and gate would never trigger.
+#define TRAINER_ISLE_COOLTRAINER_M                       1025
+#define TRAINER_ISLE_COOLTRAINER_F                       1026
+#define TRAINER_DRAKE_DRAGONTIDE                         1027
 
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, trainer ID space is capped by MAX_TRAINERS_COUNT
@@ -944,7 +1041,7 @@
 //       (336 new free slots: 864-1199). This DOES shift every flag number after TRAINER_FLAGS_END and grows the save block by
 //       ~42 bytes, so any existing save files / savestates from before this change are no longer compatible -- start a fresh save.
 
-#define TRAINERS_COUNT                      930
+#define TRAINERS_COUNT                      1028
 #define MAX_TRAINERS_COUNT                  1200
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

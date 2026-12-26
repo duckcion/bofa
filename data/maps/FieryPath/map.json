@@ -5,7 +5,7 @@
   "music": "MUS_PETALBURG_WOODS",
   "region_map_section": "MAPSEC_FIERY_PATH",
   "requires_flash": false,
-  "weather": "WEATHER_NONE",
+  "weather": "WEATHER_DROUGHT",
   "map_type": "MAP_TYPE_UNDERGROUND",
   "allow_cycling": true,
   "allow_escaping": true,
@@ -168,7 +168,7 @@
       "x": 25,
       "y": 35,
       "elevation": 0,
-      "item": "ITEM_ABSOLITE",
+      "item": "ITEM_REVIVE",
       "flag": "FLAG_HIDDEN_ITEM_FIERY_PATH_ABSOLITE"
     }
   ]

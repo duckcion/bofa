@@ -117,3 +117,24 @@ AquaHideout_1F_Text_Grunt1PostBattle:
 	.string "I took the loss for the TEAM,\n"
 	.string "but I did my job…$"
 
+AquaHideout_1F_EventScript_MagmaAlly::
+	lock
+	faceplayer
+	msgbox AquaHideout_1F_Text_MagmaAllyHeal, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	msgbox AquaHideout_1F_Text_MagmaAllyGoodLuck, MSGBOX_DEFAULT
+	release
+	end
+
+AquaHideout_1F_Text_MagmaAllyHeal:
+	.string "Psst! Over here!\n"
+	.string "MAXIE sent me ahead of you.\p"
+	.string "Never thought I'd be patching up\n"
+	.string "your team, but orders are orders.\l"
+	.string "Hold still!$"
+
+AquaHideout_1F_Text_MagmaAllyGoodLuck:
+	.string "Come back any time you need a rest.\p"
+	.string "AQUA's admin MATT is down below,\n"
+	.string "by the submarine dock. He's tough.$"

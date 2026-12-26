@@ -220,6 +220,7 @@ DewfordTown_Gym_EventScript_GiveBrickBreak::
 	goto_if_eq VAR_RESULT, 0, Common_EventScript_BagIsFull
 	msgbox DewfordTown_Gym_Text_ExplainBrickBreak, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_BULK_UP
+	call_if_unset FLAG_RECEIVED_MEGARING, DewfordTown_Gym_EventScript_GiveMegaRing
 	return
 
 DewfordTown_Gym_EventScript_GiveBrickBreak2:
@@ -227,6 +228,7 @@ DewfordTown_Gym_EventScript_GiveBrickBreak2:
 	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
 	msgbox DewfordTown_Gym_Text_ExplainBrickBreak, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_BULK_UP
+	call_if_unset FLAG_RECEIVED_MEGARING, DewfordTown_Gym_EventScript_GiveMegaRing
 	release
 	end
 
@@ -540,3 +542,17 @@ DewfordTown_Gym_Text_RivalWaiting:
 	.string "{RIVAL}: BRAWLY's teamed up with\n"
 	.string "PHOEBE? Then I'm teaming up with you.\l"
 	.string "Talk to BRAWLY when you're ready.$"
+
+DewfordTown_Gym_EventScript_GiveMegaRing::
+	msgbox DewfordTown_Gym_Text_GiveMegaRing, MSGBOX_DEFAULT
+	giveitem ITEM_MEGA_RING
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_MEGARING
+	return
+
+DewfordTown_Gym_Text_GiveMegaRing:
+	.string "One more thing. Take this MEGA RING!\p"
+	.string "Give a POKéMON its MEGA STONE, and\n"
+	.string "it can MEGA EVOLVE in battle.\p"
+	.string "Only one can do it in each battle,\n"
+	.string "so choose well!$"

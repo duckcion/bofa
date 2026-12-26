@@ -25,6 +25,8 @@ FallarborTown_Mart_Pokemart:
 	.2byte ITEM_X_DEFENSE
 	.2byte ITEM_DIRE_HIT
 	.2byte ITEM_GUARD_SPEC
+	.2byte ITEM_METAL_COAT
+	.2byte ITEM_PROTECTOR
 	.2byte ITEM_RARE_CANDY
 	pokemartlistend
 

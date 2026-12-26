@@ -2,7 +2,7 @@
 .set LOCALID_MAXIE, 2
 .set LOCALID_TABITHA, 3
 .set LOCALID_MAGMA_GRUNT_2, 22
-.set LOCALID_MAGMA_GRUNT_1, 29
+.set LOCALID_MAGMA_GRUNT_1, 25
 .set LOCALID_MAGMA_GRUNT_3, 27
 
 
@@ -53,6 +53,7 @@ MtChimney_EventScript_Maxie::
 	msgbox MtChimney_Text_MaxieIntro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_MAXIE_MT_CHIMNEY, MtChimney_Text_MaxieDefeat
 	msgbox MtChimney_Text_MaxieYouHaventSeenLastOfMagma, MSGBOX_DEFAULT
+	call_if_unset FLAG_RECEIVED_CAMERUPTITE, MtChimney_EventScript_GiveCameruptite
 	closemessage
 	delay 30
 	fadescreen FADE_TO_BLACK
@@ -63,15 +64,13 @@ MtChimney_EventScript_Maxie::
 	removeobject LOCALID_MAGMA_GRUNT_3
 	setflag FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA
 	fadescreen FADE_FROM_BLACK
-	setobjectxyperm LOCALID_ARCHIE, 10, 12
+	setobjectxyperm LOCALID_ARCHIE, 18, 13
 	addobject LOCALID_ARCHIE
-	call_if_eq VAR_FACING, DIR_EAST, MtChimney_EventScript_ArchieApproachPlayerEast
 	call_if_eq VAR_FACING, DIR_NORTH, MtChimney_EventScript_ArchieApproachPlayerNorth
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	msgbox MtChimney_Text_ArchieThankYou, MSGBOX_DEFAULT
 	closemessage
-	call_if_eq VAR_FACING, DIR_EAST, MtChimney_EventScript_ArchieExitEast
 	call_if_eq VAR_FACING, DIR_NORTH, MtChimney_EventScript_ArchieExitNorth
 	removeobject LOCALID_ARCHIE
 	setflag FLAG_HIDE_MT_CHIMNEY_TEAM_AQUA
@@ -82,18 +81,8 @@ MtChimney_EventScript_Maxie::
 	releaseall
 	end
 
-MtChimney_EventScript_ArchieApproachPlayerEast::
-	applymovement LOCALID_ARCHIE, MtChimney_Movement_ArchieApproachPlayerEast
-	waitmovement 0
-	return
-
 MtChimney_EventScript_ArchieApproachPlayerNorth::
 	applymovement LOCALID_ARCHIE, MtChimney_Movement_ArchieApproachPlayerNorth
-	waitmovement 0
-	return
-
-MtChimney_EventScript_ArchieExitEast::
-	applymovement LOCALID_ARCHIE, MtChimney_Movement_ArchieExitEast
 	waitmovement 0
 	return
 
@@ -156,41 +145,17 @@ MtChimney_EventScript_NotEnoughMoney::
 	release
 	end
 
-MtChimney_Movement_ArchieApproachPlayerEast:
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_right
-	step_end
-
-MtChimney_Movement_ArchieExitEast:
-	walk_left
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	step_end
-
 MtChimney_Movement_ArchieApproachPlayerNorth:
 	walk_up
 	walk_up
 	walk_up
+	walk_left
 	walk_up
 	walk_up
-	walk_right
 	walk_right
 	step_end
 
 MtChimney_Movement_ArchieExitNorth:
-	walk_left
-	walk_left
-	walk_down
 	walk_down
 	walk_down
 	walk_down
@@ -416,7 +381,11 @@ MtChimney_EventScript_BusyAquaGrunt3::
 
 MtChimney_EventScript_Tabitha::
 	trainerbattle_single TRAINER_TABITHA_MT_CHIMNEY, MtChimney_Text_TabithaIntro, MtChimney_Text_TabithaDefeat
-	msgbox MtChimney_Text_TabithaPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	call_if_unset FLAG_RECEIVED_MANECTITE, MtChimney_EventScript_GiveManectite
+	msgbox MtChimney_Text_TabithaPostBattle, MSGBOX_DEFAULT
+	release
 	end
 
 MtChimney_EventScript_Grunt2::
@@ -863,24 +832,136 @@ MtChimney_Text_SawyerPostRematch:
 
 @ ---- BOFA: Mt Chimney Magma gauntlet. Grunt 1 -> Grunt 2 -> Grunt 3 -> Tabitha -> Maxie, back to back with no break.
 @ Every Magma member here runs this script; after a loss it restarts at the first one not yet beaten.
-MtChimney_EventScript_Gauntlet::
-	trainerbattle_single TRAINER_GRUNT_MT_CHIMNEY_1, MtChimney_Text_Grunt1Intro, MtChimney_Text_Grunt1Defeat, MtChimney_EventScript_GauntletContinue
-	goto MtChimney_EventScript_GauntletContinue
-
-MtChimney_EventScript_GauntletContinue::
+@ The peak gauntlet: starts on the causeway (18-19, 14); the player ends up in front of Maxie at (19, 8).
+MtChimney_EventScript_GauntletTriggerLeft::
 	lockall
+	goto_if_set FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA, MtChimney_EventScript_GauntletOver
+	applymovement OBJ_EVENT_ID_PLAYER, MtChimney_Movement_PlayerStepOver
+	waitmovement 0
+	goto MtChimney_EventScript_Gauntlet
+
+MtChimney_EventScript_GauntletTriggerRight::
+	lockall
+	goto_if_set FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA, MtChimney_EventScript_GauntletOver
+	goto MtChimney_EventScript_Gauntlet
+
+MtChimney_EventScript_GauntletOver::
+	setvar VAR_TEMP_1, 1
+	releaseall
+	end
+
+MtChimney_EventScript_GruntBusy::
+	msgbox MtChimney_Text_Grunt1PostBattle, MSGBOX_NPC
+	end
+
+MtChimney_EventScript_TabithaBusy::
+	msgbox MtChimney_Text_TabithaPostBattle, MSGBOX_NPC
+	end
+
+MtChimney_EventScript_Gauntlet::
+	applymovement OBJ_EVENT_ID_PLAYER, MtChimney_Movement_PlayerWalkUp3
+	waitmovement 0
+	goto_if_defeated TRAINER_GRUNT_MT_CHIMNEY_1, MtChimney_EventScript_GauntletGrunt2
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	applymovement LOCALID_MAGMA_GRUNT_1, MtChimney_Movement_Grunt1StepIn
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox MtChimney_Text_Grunt1Intro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_MT_CHIMNEY_1, MtChimney_Text_Grunt1Defeat
+	applymovement LOCALID_MAGMA_GRUNT_1, MtChimney_Movement_Grunt1StepOut
+	waitmovement 0
+MtChimney_EventScript_GauntletGrunt2::
 	goto_if_defeated TRAINER_GRUNT_MT_CHIMNEY_2, MtChimney_EventScript_GauntletGrunt3
+	applymovement LOCALID_MAGMA_GRUNT_2, MtChimney_Movement_Grunt2StepIn
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
 	msgbox MtChimney_Text_GauntletGrunt2, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_GRUNT_MT_CHIMNEY_2, MtChimney_Text_Grunt2Defeat
+	applymovement LOCALID_MAGMA_GRUNT_2, MtChimney_Movement_Grunt2StepOut
+	waitmovement 0
 MtChimney_EventScript_GauntletGrunt3::
 	goto_if_defeated TRAINER_GRUNT_MT_CHIMNEY_3, MtChimney_EventScript_GauntletTabitha
+	applymovement LOCALID_MAGMA_GRUNT_3, MtChimney_Movement_Grunt3StepIn
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
 	msgbox MtChimney_Text_GauntletGrunt3, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_GRUNT_MT_CHIMNEY_3, MtChimney_Text_GauntletGrunt3Defeat
+	applymovement LOCALID_MAGMA_GRUNT_3, MtChimney_Movement_Grunt3StepOut
+	waitmovement 0
 MtChimney_EventScript_GauntletTabitha::
-	goto_if_defeated TRAINER_TABITHA_MT_CHIMNEY, MtChimney_EventScript_Maxie
+	applymovement LOCALID_TABITHA, MtChimney_Movement_TabithaStepIn
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	goto_if_defeated TRAINER_TABITHA_MT_CHIMNEY, MtChimney_EventScript_GauntletMaxie
 	msgbox MtChimney_Text_TabithaIntro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_TABITHA_MT_CHIMNEY, MtChimney_Text_TabithaDefeat
+	call_if_unset FLAG_RECEIVED_MANECTITE, MtChimney_EventScript_GiveManectite
+	closemessage
+MtChimney_EventScript_GauntletMaxie::
+	applymovement LOCALID_TABITHA, MtChimney_Movement_TabithaStepOut
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, MtChimney_Movement_PlayerWalkUp3
+	waitmovement 0
+	setvar VAR_FACING, DIR_NORTH
 	goto MtChimney_EventScript_Maxie
+
+MtChimney_Movement_PlayerStepOver:
+	walk_right
+	step_end
+
+MtChimney_Movement_PlayerWalkUp3:
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+MtChimney_Movement_Grunt1StepIn:
+	walk_down
+	walk_right
+	walk_right
+	step_end
+
+MtChimney_Movement_Grunt1StepOut:
+	walk_left
+	walk_left
+	face_right
+	step_end
+
+MtChimney_Movement_Grunt2StepIn:
+	walk_down
+	walk_left
+	step_end
+
+MtChimney_Movement_Grunt2StepOut:
+	walk_right
+	face_left
+	step_end
+
+MtChimney_Movement_Grunt3StepIn:
+	walk_right
+	walk_down
+	walk_down
+	walk_right
+	face_down
+	step_end
+
+MtChimney_Movement_Grunt3StepOut:
+	walk_left
+	walk_left
+	face_right
+	step_end
+
+MtChimney_Movement_TabithaStepIn:
+	walk_down
+	step_end
+
+MtChimney_Movement_TabithaStepOut:
+	walk_right
+	face_left
+	step_end
 
 MtChimney_Text_GauntletGrunt2:
 	.string "Hey! You're not getting past\n"
@@ -892,3 +973,23 @@ MtChimney_Text_GauntletGrunt3:
 
 MtChimney_Text_GauntletGrunt3Defeat:
 	.string "Gah! ADMIN TABITHA, it's up to you!$"
+
+MtChimney_EventScript_GiveCameruptite::
+	msgbox MtChimney_Text_GiveCameruptite, MSGBOX_DEFAULT
+	giveitem ITEM_CAMERUPTITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_CAMERUPTITE
+	return
+
+MtChimney_Text_GiveCameruptite:
+	.string "You've earned this much, child.$"
+
+MtChimney_EventScript_GiveManectite::
+	msgbox MtChimney_Text_GiveManectite, MSGBOX_DEFAULT
+	giveitem ITEM_MANECTITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_MANECTITE
+	return
+
+MtChimney_Text_GiveManectite:
+	.string "Tch… My MANECTITE. A deal's a deal.$"

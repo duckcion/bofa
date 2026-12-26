@@ -407,3 +407,19 @@ LavaridgeTown_Text_HerbShopSign:
 	.string "POKéMON HERB SHOP\n"
 	.string "“Bitter taste--better cure!”$"
 
+@ --- BOFA custom locations ---
+LavaridgeTown_EventScript_GymSpringsGuard::
+	lock
+	faceplayer
+	msgbox LavaridgeTown_Text_GymSpringsGuard, MSGBOX_DEFAULT
+	release
+	end
+
+LavaridgeTown_Text_GymSpringsGuard:
+	.string "Sorry, the GYM is closed. The hot\n"
+	.string "springs went ice cold, and\l"
+	.string "FLANNERY can't get the floor to\l"
+	.string "work.\p"
+	.string "The cold is coming from a cave on\n"
+	.string "JAGGED PASS, near the bottom.\l"
+	.string "Could someone take a look?$"

@@ -39,3 +39,26 @@ AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus:
 	.string "This ship is called S.S. CACTUS.\n"
 	.string "It seems to be from an earlier era.$"
 
+@ --- BOFA new areas ---
+AbandonedShip_CaptainsOffice_EventScript_ShipMagma5::
+	trainerbattle_double TRAINER_GRUNT_SHIP_MAGMA_5, AbandonedShip_CaptainsOffice_Text_ShipMagma5Intro, AbandonedShip_CaptainsOffice_Text_ShipMagma5Defeat, AbandonedShip_CaptainsOffice_Text_ShipMagma5NotEnough
+	msgbox AbandonedShip_CaptainsOffice_Text_ShipMagma5Post, MSGBOX_AUTOCLOSE
+	end
+
+AbandonedShip_CaptainsOffice_Text_ShipMagma5Intro:
+	.string "You came for the STORAGE KEY,\n"
+	.string "didn't you?\p"
+	.string "Two of mine against two of yours.\n"
+	.string "Winner keeps it!$"
+
+AbandonedShip_CaptainsOffice_Text_ShipMagma5Defeat:
+	.string "A deal's a deal…$"
+
+AbandonedShip_CaptainsOffice_Text_ShipMagma5Post:
+	.string "The key is in the corner over\n"
+	.string "there. COURTNEY is going to be so\l"
+	.string "mad.$"
+
+AbandonedShip_CaptainsOffice_Text_ShipMagma5NotEnough:
+	.string "Come back with two POKéMON that\n"
+	.string "can fight. I don't do warm-ups.$"

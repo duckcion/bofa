@@ -225,7 +225,12 @@
 #define MAPSEC_STARTER_ROOM                 0xDD // Prof. Birch's Lab starter room -- used only as a met-location tag, not shown on the region map
 #define MAPSEC_GALAXY_FAR_FAR_AWAY          0xDE // Route 101 Hoenn starter's met-location tag -- used only as a met-location tag, not shown on the region map
 #define MAPSEC_GRANITE_CAVE_STEVENS_ROOM    0xDF // its own encounter area (Nuzlocke)
-#define MAPSEC_NONE                         0xE0
+#define MAPSEC_HONEYWIND_MEADOW             0xE0
+#define MAPSEC_FROSTVEIL_CAVERN             0xE1
+#define MAPSEC_GALECREST_CLIFFS             0xE2
+#define MAPSEC_MOONFEN_MIRE                 0xE3
+#define MAPSEC_DRAGONTIDE_ISLE              0xE4
+#define MAPSEC_NONE                         0xE5
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

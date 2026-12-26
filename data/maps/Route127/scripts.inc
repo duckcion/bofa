@@ -46,8 +46,15 @@ Route127_EventScript_Roger::
 	end
 
 Route127_EventScript_Aidan::
-	trainerbattle_single TRAINER_AIDAN, Route127_Text_AidanIntro, Route127_Text_AidanDefeat
-	msgbox Route127_Text_AidanPostBattle, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_AIDAN, Route127_Text_AidanIntro, Route127_Text_AidanDefeat, Route127_EventScript_PidgeotiteReward
+	goto Route127_EventScript_PidgeotiteReward
+
+Route127_EventScript_PidgeotiteReward::
+	lock
+	faceplayer
+	call_if_unset FLAG_RECEIVED_PIDGEOTITE, Route127_EventScript_GivePidgeotite
+	msgbox Route127_Text_AidanPostBattle, MSGBOX_DEFAULT
+	release
 	end
 
 Route127_EventScript_Athena::
@@ -76,3 +83,13 @@ Route127_EventScript_RematchKoji::
 	msgbox Route127_Text_KojiPostRematch, MSGBOX_AUTOCLOSE
 	end
 
+Route127_EventScript_GivePidgeotite::
+	msgbox Route127_Text_GivePidgeotite, MSGBOX_DEFAULT
+	giveitem ITEM_PIDGEOTITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_PIDGEOTITE
+	return
+
+Route127_Text_GivePidgeotite:
+	.string "You outflew us fair and square.\n"
+	.string "This PIDGEOTITE is yours!$"

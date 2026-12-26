@@ -2,7 +2,7 @@
   "id": "MAP_LOST_CAVE",
   "name": "LostCave",
   "layout": "LAYOUT_LOST_CAVE",
-  "music": "MUS_DUMMY",
+  "music": "MUS_CAVE_OF_ORIGIN",
   "region_map_section": "MAPSEC_LOST_CAVE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
@@ -16,8 +16,8 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_HEX_MANIAC",
-      "x": 7,
-      "y": 11,
+      "x": 13,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -30,11 +30,18 @@
   ],
   "warp_events": [
     {
-      "x": 8,
-      "y": 2,
+      "x": 13,
+      "y": 27,
       "elevation": 0,
       "dest_map": "MAP_PETALBURG_WOODS",
       "dest_warp_id": "6"
+    },
+    {
+      "x": 14,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS",
+      "dest_warp_id": "7"
     }
   ],
   "coord_events": [],

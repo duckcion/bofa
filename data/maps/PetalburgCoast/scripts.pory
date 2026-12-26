@@ -215,4 +215,22 @@ PetalburgCoast_Text_CoastHikerPost:
 	.string "Rocks, ice, even a little dragon…\n"
 	.string "I catch what I find out here.$"
 
+PetalburgCoast_EventScript_Dockhand::
+	msgbox PetalburgCoast_Text_Dockhand, MSGBOX_NPC
+	end
+
+PetalburgCoast_EventScript_BeachKid::
+	msgbox PetalburgCoast_Text_BeachKid, MSGBOX_NPC
+	end
+
+PetalburgCoast_Text_Dockhand:
+	.string "Morning! Fresh fruit off the boats,\n"
+	.string "every single day.\p"
+	.string "Head south past the warehouse and\n"
+	.string "you'll reach the old lighthouse.$"
+
+PetalburgCoast_Text_BeachKid:
+	.string "I'm going to swim out to that little\n"
+	.string "island one day. Just watch me!$"
+
 `

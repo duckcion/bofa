@@ -10,26 +10,10 @@ SeafloorCavern_Entrance_OnResume:
 	end
 
 SeafloorCavern_Entrance_EventScript_Grunt::
-	lockall
-	goto_if_eq VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT, 1, SeafloorCavern_Entrance_EventScript_GruntSpeechShort
-	waitse
-	playse SE_PIN
-	applymovement LOCALID_GRUNT, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_GRUNT, Common_Movement_Delay48
-	waitmovement 0
-	delay 20
-	call_if_eq VAR_FACING, DIR_WEST, SeafloorCavern_Entrance_EventScript_GruntFacePlayerWest
-	call_if_eq VAR_FACING, DIR_EAST, SeafloorCavern_Entrance_EventScript_GruntFacePlayerEast
-	call_if_eq VAR_FACING, DIR_NORTH, SeafloorCavern_Entrance_EventScript_GruntFacePlayerNorth
-	delay 30
-	setvar VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT, 1
-	copyobjectxytoperm LOCALID_GRUNT
-	msgbox SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_GRUNT, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
-	releaseall
+	lock
+	faceplayer
+	msgbox SeafloorCavern_Entrance_Text_MagmaBlocker, MSGBOX_DEFAULT
+	release
 	end
 
 SeafloorCavern_Entrance_EventScript_GruntSpeechShort::
@@ -86,3 +70,14 @@ SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort:
 	.string "That bunch of goons, they sure don't\n"
 	.string "look good near the sea!$"
 
+SeafloorCavern_Entrance_Text_MagmaBlocker:
+	.string "Hold it! TEAM MAGMA is guarding\n"
+	.string "this cave. MAXIE's orders.\p"
+	.string "ARCHIE is down there with the RED\n"
+	.string "ORB, and the place is crawling\l"
+	.string "with AQUA.\p"
+	.string "Nobody goes in until MAXIE says\n"
+	.string "they're ready.\p"
+	.string "Earn the RAIN BADGE and see him in\n"
+	.string "SOOTOPOLIS. Then deal with COURTNEY\l"
+	.string "in SHOAL CAVE.$"

@@ -352,8 +352,8 @@ MossdeepCity_Text_MossdeepTargetedByMagma:
 	.string "TEAM AQUA set up shop in LILYCOVE.\p"
 	.string "I also heard that someone came along\n"
 	.string "and wiped the floor with them!\p"
-	.string "But MOSSDEEP here's been targeted\n"
-	.string "by that TEAM MAGMA.\p"
+	.string "But they're back, and now they've got\n"
+	.string "their eyes on MOSSDEEP.\p"
 	.string "If you want to know what they're up to,\n"
 	.string "go visit the SPACE CENTER.$"
 

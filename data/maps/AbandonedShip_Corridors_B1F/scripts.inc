@@ -84,3 +84,73 @@ AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
 AbandonedShip_Text_TheDoorIsOpen:
 	.string "The door is open.$"
 
+@ --- BOFA new areas ---
+AbandonedShip_Corridors_B1F_EventScript_ShipAqua2::
+	trainerbattle_single TRAINER_GRUNT_SHIP_AQUA_2, AbandonedShip_Corridors_B1F_Text_ShipAqua2Intro, AbandonedShip_Corridors_B1F_Text_ShipAqua2Defeat
+	msgbox AbandonedShip_Corridors_B1F_Text_ShipAqua2Post, MSGBOX_AUTOCLOSE
+	end
+
+AbandonedShip_Corridors_B1F_EventScript_ShipSailor::
+	trainerbattle_single TRAINER_SHIP_SAILOR, AbandonedShip_Corridors_B1F_Text_ShipSailorIntro, AbandonedShip_Corridors_B1F_Text_ShipSailorDefeat
+	msgbox AbandonedShip_Corridors_B1F_Text_ShipSailorPost, MSGBOX_AUTOCLOSE
+	end
+
+AbandonedShip_Corridors_B1F_EventScript_ShipMagma3::
+	trainerbattle_single TRAINER_GRUNT_SHIP_MAGMA_3, AbandonedShip_Corridors_B1F_Text_ShipMagma3Intro, AbandonedShip_Corridors_B1F_Text_ShipMagma3Defeat
+	msgbox AbandonedShip_Corridors_B1F_Text_ShipMagma3Post, MSGBOX_AUTOCLOSE
+	end
+
+AbandonedShip_Corridors_B1F_Text_ShipAqua2Intro:
+	.string "I've been trying to pick this\n"
+	.string "storage lock for an hour!\p"
+	.string "Do you have the key? No? Then\n"
+	.string "scram!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipAqua2Defeat:
+	.string "My lucky streak is sunk!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipAqua2Post:
+	.string "If you find that STORAGE KEY, we\n"
+	.string "never met.$"
+
+AbandonedShip_Corridors_B1F_Text_ShipSailorIntro:
+	.string "I came aboard to salvage this\n"
+	.string "ship, not to run from hooded\l"
+	.string "weirdos!\p"
+	.string "Show me you're not one of them!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipSailorDefeat:
+	.string "Aye, you're all right!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipSailorPost:
+	.string "The captain's office is up on\n"
+	.string "deck, on the far side. That's\l"
+	.string "where they keep the keys.$"
+
+AbandonedShip_Corridors_B1F_Text_ShipMagma3Intro:
+	.string "Rats, ghosts and AQUA goons. And\n"
+	.string "now you!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipMagma3Defeat:
+	.string "This ship is cursed!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipMagma3Post:
+	.string "I want to go back to the volcano…$"
+
+AbandonedShip_Corridors_B1F_EventScript_ShipAqua1::
+	trainerbattle_single TRAINER_GRUNT_SHIP_AQUA_1, AbandonedShip_Corridors_B1F_Text_ShipAqua1Intro, AbandonedShip_Corridors_B1F_Text_ShipAqua1Defeat
+	msgbox AbandonedShip_Corridors_B1F_Text_ShipAqua1Post, MSGBOX_AUTOCLOSE
+	end
+
+AbandonedShip_Corridors_B1F_Text_ShipAqua1Intro:
+	.string "MAGMA brought stolen power out\n"
+	.string "here on the open sea. That's our\l"
+	.string "turf!\p"
+	.string "You're in the way, too!$"
+
+AbandonedShip_Corridors_B1F_Text_ShipAqua1Defeat:
+	.string "Blub…$"
+
+AbandonedShip_Corridors_B1F_Text_ShipAqua1Post:
+	.string "ARCHIE needs that power for a\n"
+	.string "certain submarine.$"

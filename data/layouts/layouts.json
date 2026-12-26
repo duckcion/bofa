@@ -3354,8 +3354,8 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_1F",
       "name": "MagmaHideout_1F_Layout",
-      "width": 37,
-      "height": 38,
+      "width": 36,
+      "height": 31,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/MagmaHideout_1F/border.bin",
@@ -3364,8 +3364,8 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_2F_1R",
       "name": "MagmaHideout_2F_1R_Layout",
-      "width": 33,
-      "height": 39,
+      "width": 32,
+      "height": 31,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/MagmaHideout_2F_1R/border.bin",
@@ -3374,7 +3374,7 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_2F_2R",
       "name": "MagmaHideout_2F_2R_Layout",
-      "width": 49,
+      "width": 36,
       "height": 28,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
@@ -3384,8 +3384,8 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_3F_1R",
       "name": "MagmaHideout_3F_1R_Layout",
-      "width": 28,
-      "height": 24,
+      "width": 30,
+      "height": 28,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/MagmaHideout_3F_1R/border.bin",
@@ -3404,8 +3404,8 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_4F",
       "name": "MagmaHideout_4F_Layout",
-      "width": 59,
-      "height": 28,
+      "width": 42,
+      "height": 34,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/MagmaHideout_4F/border.bin",
@@ -3784,8 +3784,8 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_3F_3R",
       "name": "MagmaHideout_3F_3R_Layout",
-      "width": 33,
-      "height": 24,
+      "width": 18,
+      "height": 22,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/MagmaHideout_3F_3R/border.bin",
@@ -3794,8 +3794,8 @@
     {
       "id": "LAYOUT_MAGMA_HIDEOUT_2F_3R",
       "name": "MagmaHideout_2F_3R_Layout",
-      "width": 60,
-      "height": 19,
+      "width": 18,
+      "height": 22,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/MagmaHideout_2F_3R/border.bin",
@@ -4484,8 +4484,8 @@
     {
       "id": "LAYOUT_HOLLOWBROOK_CEMETERY",
       "name": "HollowbrookCemetery_Layout",
-      "width": 16,
-      "height": 20,
+      "width": 24,
+      "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/HollowbrookCemetery/border.bin",
@@ -4504,8 +4504,8 @@
     {
       "id": "LAYOUT_LOST_CAVE",
       "name": "LostCave_Layout",
-      "width": 15,
-      "height": 15,
+      "width": 28,
+      "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/LostCave/border.bin",
@@ -4520,6 +4520,106 @@
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/ViridianForest/border.bin",
       "blockdata_filepath": "data/layouts/ViridianForest/map.bin"
+    },
+    {
+      "id": "LAYOUT_HONEYWIND_MEADOW",
+      "name": "HoneywindMeadow_Layout",
+      "width": 40,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/HoneywindMeadow/border.bin",
+      "blockdata_filepath": "data/layouts/HoneywindMeadow/map.bin"
+    },
+    {
+      "id": "LAYOUT_HONEYWIND_MEADOW_GREENHOUSE",
+      "name": "HoneywindMeadow_Greenhouse_Layout",
+      "width": 14,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PrettyPetalFlowerShop",
+      "border_filepath": "data/layouts/HoneywindMeadow_Greenhouse/border.bin",
+      "blockdata_filepath": "data/layouts/HoneywindMeadow_Greenhouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_GALECREST_CLIFFS",
+      "name": "GalecrestCliffs_Layout",
+      "width": 40,
+      "height": 50,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fallarbor",
+      "border_filepath": "data/layouts/GalecrestCliffs/border.bin",
+      "blockdata_filepath": "data/layouts/GalecrestCliffs/map.bin"
+    },
+    {
+      "id": "LAYOUT_GALECREST_CLIFFS_DOJO",
+      "name": "GalecrestCliffs_Dojo_Layout",
+      "width": 16,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PetalburgGym",
+      "border_filepath": "data/layouts/GalecrestCliffs_Dojo/border.bin",
+      "blockdata_filepath": "data/layouts/GalecrestCliffs_Dojo/map.bin"
+    },
+    {
+      "id": "LAYOUT_MOONFEN_MIRE",
+      "name": "MoonfenMire_Layout",
+      "width": 40,
+      "height": 42,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/MoonfenMire/border.bin",
+      "blockdata_filepath": "data/layouts/MoonfenMire/map.bin"
+    },
+    {
+      "id": "LAYOUT_HOLLOWBROOK_CEMETERY_CRYPT",
+      "name": "HollowbrookCemetery_Crypt_Layout",
+      "width": 12,
+      "height": 12,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/HollowbrookCemetery_Crypt/border.bin",
+      "blockdata_filepath": "data/layouts/HollowbrookCemetery_Crypt/map.bin"
+    },
+    {
+      "id": "LAYOUT_DRAGONTIDE_ISLE",
+      "name": "DragontideIsle_Layout",
+      "width": 30,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Pacifidlog",
+      "border_filepath": "data/layouts/DragontideIsle/border.bin",
+      "blockdata_filepath": "data/layouts/DragontideIsle/map.bin"
+    },
+    {
+      "id": "LAYOUT_FROSTVEIL_CAVERN_1F",
+      "name": "FrostveilCavern_1F_Layout",
+      "width": 24,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/FrostveilCavern_1F/border.bin",
+      "blockdata_filepath": "data/layouts/FrostveilCavern_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_FROSTVEIL_CAVERN_2F",
+      "name": "FrostveilCavern_2F_Layout",
+      "width": 24,
+      "height": 29,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/FrostveilCavern_2F/border.bin",
+      "blockdata_filepath": "data/layouts/FrostveilCavern_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_FROSTVEIL_CAVERN_LAKE",
+      "name": "FrostveilCavern_Lake_Layout",
+      "width": 18,
+      "height": 18,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/FrostveilCavern_Lake/border.bin",
+      "blockdata_filepath": "data/layouts/FrostveilCavern_Lake/map.bin"
     }
   ]
 }

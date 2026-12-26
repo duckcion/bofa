@@ -1,0 +1,46 @@
+# BOFA Split 4 extra - Rusturf Tunnel, Verdanturf side (Team Magma dig). Required: Mauville Gym stays shut until Courtney is beaten.
+# Fought after Wally (cap 47). Courtney is the split's second evil-team boss.
+cap 47
+=== TRAINER_GRUNT_RUSTURF_MAGMA_1
+Magcargo @ White Herb | Weak Armor | Modest | 44 | Shell Smash, Fire Blast, Earth Power, Ancient Power
+Golbat @ Eviolite | Infiltrator | Jolly | 44 | Brave Bird, Cross Poison, U-turn, Roost
+Sandslash @ Soft Sand | Rough Skin | Adamant | 44 | Swords Dance, Earthquake, Stone Edge, Knock Off
+Granbull @ Leftovers | Intimidate | Adamant | 44 | Play Rough, Earthquake, Fire Punch, Thunder Wave
+Magneton @ Eviolite | Analytic | Modest | 45 | Thunderbolt, Flash Cannon, Volt Switch, Signal Beam
+
+=== TRAINER_GRUNT_RUSTURF_MAGMA_2
+AI: Risky
+Quagsire @ Leftovers | Unaware | Relaxed | 44 | Scald, Earthquake, Recover, Toxic
+Magmar @ Eviolite | Vital Spirit | Naive | 45 | Fire Blast, Thunder Punch, Cross Chop, Mach Punch
+Murkrow @ Life Orb | Prankster | Adamant | 44 | Brave Bird, Sucker Punch, Thunder Wave, Roost
+Swalot @ Sitrus Berry | Gluttony | Adamant | 44 | Stockpile, Gunk Shot, Earthquake, Ice Punch
+Manectric @ Magnet | Lightning Rod | Timid | 45 | Thunderbolt, Overheat, Signal Beam, Volt Switch
+
+=== TRAINER_RUSTURF_HIKER
+Graveler @ Eviolite | Sand Veil | Adamant | 44 | Stealth Rock, Earthquake, Rock Slide, Explosion
+Marowak @ Thick Club | Rock Head | Adamant | 45 | Bonemerang, Double-Edge, Stone Edge, Fire Punch
+Hariyama @ Flame Orb | Guts | Adamant | 45 | Facade, Close Combat, Knock Off, Bullet Punch
+Bastiodon @ Leftovers | Soundproof | Calm | 44 | Metal Burst, Roar, Toxic, Flash Cannon
+Vileplume @ Black Sludge | Effect Spore | Bold | 44 | Giga Drain, Sludge Bomb, Moonlight, Sleep Powder
+
+=== TRAINER_GRUNT_RUSTURF_MAGMA_3
+# Tailwind double.
+Double: Yes
+Whimsicott @ Focus Sash | Prankster | Timid | 45 | Tailwind, Moonblast, Encore, Taunt
+Rapidash @ Life Orb | Flame Body | Jolly | 45 | Flare Blitz, High Jump Kick, Wild Charge, Protect
+Stantler @ Silk Scarf | Intimidate | Jolly | 44 | Return, Zen Headbutt, Sucker Punch, Protect
+Sigilyph @ Life Orb | Magic Guard | Timid | 45 | Air Slash, Psychic, Heat Wave, Protect
+
+=== TRAINER_GRUNT_RUSTURF_MAGMA_4
+Ariados @ Focus Sash | Insomnia | Adamant | 45 | Sticky Web, Megahorn, Poison Jab, Sucker Punch
+Liepard @ Life Orb | Prankster | Timid | 45 | Nasty Plot, Dark Pulse, Encore, Grass Knot
+Piloswine @ Eviolite | Thick Fat | Adamant | 45 | Icicle Crash, Earthquake, Ice Shard, Stone Edge
+Klang @ Eviolite | Clear Body | Adamant | 45 | Shift Gear, Gear Grind, Wild Charge, Return
+Simisear @ Petaya Berry | Gluttony | Timid | 46 | Nasty Plot, Substitute, Fire Blast, Grass Knot
+
+=== TRAINER_COURTNEY_RUSTURF
+Skarmory @ Rocky Helmet | Filter | Impish | 45 | Stealth Rock, Spikes, Whirlwind, Brave Bird
+Scrafty @ Leftovers | Intimidate | Careful | 45 | Drain Punch, Knock Off, Dragon Dance, Ice Punch
+Amoonguss @ Black Sludge | Regenerator | Relaxed | 45 | Spore, Giga Drain, Sludge Bomb, Clear Smog
+Kangaskhan @ Silk Scarf | Scrappy | Jolly | 45 | Fake Out, Return, Sucker Punch, Earthquake
+Chandelure @ Choice Scarf | Infiltrator | Modest | 46 | Fire Blast, Shadow Ball, Energy Ball, Trick

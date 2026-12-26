@@ -7,10 +7,10 @@ cap 14
 # ---------------------------------------------------------------- Route 102 (double battle)
 === TRAINER_R102_TWINS
 Double: Yes
-Pichu @ Oran Berry | Lightning Rod | Timid | 10 | Thunder Shock, Charm, Sweet Kiss, Nasty Plot
+Pichu @ Oran Berry | Lightning Rod | Timid | 10 | Thunder Shock, Charm, Sweet Kiss, Disarming Voice
 Cleffa @ Oran Berry | Magic Guard | Bold | 10 | Pound, Encore, Sweet Kiss, Copycat
 Natu @ Oran Berry | Magic Guard | Timid | 10 | Peck, Leer, Night Shade, Wish
-Mareep @ Oran Berry | Static | Modest | 10 | Thunder Shock, Growl, Thunder Wave, Tackle
+Mareep @ Oran Berry | Static | Modest | 10 | Shock Wave, Growl, Thunder Wave, Tackle
 
 # ---------------------------------------------------------------- Route 104 (south of Petalburg Woods)
 === TRAINER_R104_RICH_BOY
@@ -18,28 +18,28 @@ Mareep @ Oran Berry | Static | Modest | 10 | Thunder Shock, Growl, Thunder Wave,
 Snubbull @ Oran Berry | Intimidate | Adamant | 11 | Tackle, Bite, Charm, Scary Face
 Togepi @ Oran Berry | Serene Grace | Calm | 11 | Metronome, Charm, Pound, Sweet Kiss
 Ponyta @ Oran Berry | Flame Body | Jolly | 12 | Ember, Tackle, Tail Whip, Growl
-Purrloin @ Oran Berry | Prankster | Jolly | 11 | Scratch, Sand Attack, Assurance, Growl
+Purrloin @ Oran Berry | Prankster | Jolly | 11 | Scratch, Aerial Ace, Assurance, Growl
 
 # ---------------------------------------------------------------- Petalburg Coast (south of Trainer Grove): three trainers, getting harder
 === TRAINER_COAST_SAILOR
 Pidove @ Oran Berry | Super Luck | Jolly | 13 | Gust, Quick Attack, Leer, Growl
-Makuhita @ Oran Berry | Guts | Adamant | 13 | Arm Thrust, Fake Out, Tackle, Focus Energy
+Makuhita @ Oran Berry | Guts | Adamant | 13 | Arm Thrust, Fake Out, Feint Attack, Focus Energy
 Krabby @ Oran Berry | Hyper Cutter | Adamant | 12 | Bubble, Vise Grip, Leer, Harden
-Tentacool @ Poison Barb | Clear Body | Timid | 13 | Acid, Poison Sting, Supersonic, Bubble
+Tentacool @ Poison Barb | Clear Body | Timid | 13 | Acid, Poison Sting, Supersonic, Brine
 
 === TRAINER_COAST_TUBER
 # Huge Power Azurill. The Beauty's Corsola gives the coast a Rock type.
 Azurill @ Oran Berry | Huge Power | Adamant | 13 | Bubble, Tackle, Charm, Bounce
-Horsea @ Oran Berry | Swift Swim | Modest | 13 | Bubble, Smokescreen, Leer, Water Gun
-Psyduck @ Oran Berry | Swift Swim | Modest | 13 | Water Gun, Confusion, Tail Whip, Scratch
+Horsea @ Oran Berry | Swift Swim | Modest | 13 | Bubble, Smokescreen, Leer, Icy Wind
+Psyduck @ Oran Berry | Swift Swim | Modest | 13 | Water Gun, Confusion, Icy Wind, Swift
 Spheal @ Oran Berry | Thick Fat | Bold | 13 | Powder Snow, Defense Curl, Rollout, Water Gun
 
 === TRAINER_COAST_BEAUTY
-Staryu @ Oran Berry | Natural Cure | Timid | 13 | Water Gun, Rapid Spin, Swift, Harden
-Corsola @ Oran Berry | Solid Rock | Adamant | 13 | Bubble, Rock Blast, Harden, Tackle
-Skrelp @ Poison Barb | Poison Point | Modest | 12 | Water Gun, Acid, Smokescreen, Feint Attack
-Chinchou @ Oran Berry | Volt Absorb | Modest | 13 | Bubble, Spark, Thunder Wave, Supersonic
-Clauncher @ Oran Berry | Mega Launcher | Modest | 12 | Water Gun, Vise Grip, Flail, Bubble
+Staryu @ Oran Berry | Natural Cure | Timid | 13 | Brine, Rapid Spin, Swift, Aurora Beam
+Snubbull @ Oran Berry | Intimidate | Adamant | 13 | Bite, Headbutt, Charm, Tail Whip
+Skrelp @ Poison Barb | Poison Point | Modest | 12 | Water Gun, Acid, Shock Wave, Feint Attack
+Chinchou @ Oran Berry | Volt Absorb | Modest | 13 | Bubble, Spark, Icy Wind, Supersonic
+Cottonee @ Oran Berry | Prankster | Bold | 12 | Mega Drain, Stun Spore, Growth, Fairy Wind
 
 # ---------------------------------------------------------------- added for type variety (Dark/Psychic/Steel, Rock/Ice/Dragon)
 === TRAINER_GROVE_HEX_MANIAC

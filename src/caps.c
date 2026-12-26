@@ -38,20 +38,19 @@ static const struct LevelCapStep sLevelCaps[] =
     // Split 5 - Flannery
     // Tabitha has no cap: Mt Chimney is a back-to-back gauntlet that ends with Maxie
     {{BEAT(TRAINER_MAXIE_MT_CHIMNEY)}, 54},
+    {{BEAT(TRAINER_GLACIA_FROSTVEIL)}, 56},     // Frostveil Cavern; opens Lavaridge Gym
     {{FLAG_BADGE05_GET}, 58},
     // Split 6 - Winona
-    {{BEAT(TRAINER_SHELLY_WEATHER_INSTITUTE)}, 65},
     {RIVAL(ROUTE_119), 66},
     {{FLAG_BADGE06_GET}, 70},
     // Split 7 - Tate & Liza
     {RIVAL(LILYCOVE), 73},
     {{BEAT(TRAINER_MAXIE_MAGMA_HIDEOUT)}, 80},
-    {{BEAT(TRAINER_MATT)}, 82},
     {{FLAG_BADGE07_GET}, 86},
     // Split 8 - Juan
-    {{BEAT(TRAINER_MAXIE_MOSSDEEP), BEAT(TRAINER_TABITHA_MOSSDEEP)}, 89},
-    {{BEAT(TRAINER_ARCHIE)}, 91},
-    {{FLAG_BADGE08_GET}, 93},
+    {{BEAT(TRAINER_DRAKE_DRAGONTIDE)}, 90},     // Dragontide Isle; opens Juan's gym
+    {{FLAG_BADGE08_GET}, 92},            // Juan's gym is open before the Kyogre crisis
+    {{BEAT(TRAINER_ARCHIE)}, 96},        // Seafloor Cavern
     // Victory Road and the Elite Four
     {{BEAT(TRAINER_WALLY_VR_1)}, 97},
     {{FLAG_IS_CHAMPION}, MAX_LEVEL},

@@ -24,7 +24,7 @@ import pandas as pd
 from openpyxl import Workbook, load_workbook
 from openpyxl.comments import Comment
 from openpyxl.formatting.rule import FormulaRule
-from openpyxl.styles import Alignment, Font
+from openpyxl.styles import Alignment, Border, Font, Side
 from openpyxl.styles import PatternFill as _PatternFill
 from openpyxl.utils import get_column_letter as L
 
@@ -42,6 +42,8 @@ def PatternFill(*args, fgColor=None, bgColor=None, **kw):
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import extract as X  # noqa: E402
+import custom_locations  # noqa: E402
+import item_sheet  # noqa: E402
 import split1_plan as plan  # noqa: E402
 
 DECOMP = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -211,6 +213,7 @@ def pretty_loc(loc):
     if blank(loc) or str(loc).startswith("UNVERIFIED"):
         return "Unknown Location (no script reference)"
     parts = []
+    loc = str(loc).replace("AquaHideout_UnusedRubyMap", "OldMagmaBase_Room")
     for piece in str(loc).split(", "):
         segs = []
         for s in piece.split("_"):
@@ -226,16 +229,33 @@ MAP_ORDER = [
     "Route101", "OldaleTown", "Route103", "Route102", "PetalburgCity", "PetalburgCoast", "Route104",
     "PetalburgWoods", "RustboroCity", "Route116", "RusturfTunnel", "Hollowbrook", "GraniteShore",
     "Route105", "DewfordTown", "Route106", "GraniteCave", "Route107", "Route108", "Route109",
-    "SlateportCity", "Route110", "MauvilleCity", "Route117", "VerdanturfTown", "TrainerGrove",
+    "SlateportCity", "Route110", "MauvilleCity", "Route117", "HoneywindMeadow", "VerdanturfTown", "TrainerGrove",
     "Route111", "Route112", "FieryPath", "Route113", "FallarborTown", "Route114", "MeteorFalls",
-    "Route115", "MtChimney", "JaggedPass", "LavaridgeTown", "WraithwoodForest", "Route118",
-    "Route119", "FortreeCity", "Route120", "Route121", "SafariZone", "LilycoveCity", "MtPyre",
+    "Route115", "GalecrestCliffs", "MtChimney", "JaggedPass", "FrostveilCavern", "LavaridgeTown", "WraithwoodForest", "NewMauville", "AbandonedShip", "Route118",
+    "Route119", "FortreeCity", "Route120", "MoonfenMire", "Route121", "SafariZone", "LilycoveCity", "MtPyre", "HollowbrookCemetery",
     "Route122", "Route123", "MagmaHideout", "AquaHideout", "Route124", "MossdeepCity", "Route125",
-    "ShoalCave", "Route126", "Route127", "Route128", "SeafloorCavern", "SootopolisCity",
+    "ShoalCave", "Route126", "Route127", "DragontideIsle", "Route128", "SeafloorCavern", "SootopolisCity",
     "CaveOfOrigin", "Route129", "Route130", "Route131", "PacifidlogTown", "Route132", "Route133",
-    "Route134", "AbandonedShip", "SSTidal", "VictoryRoad", "EverGrandeCity", "BattleFrontier",
+    "Route134", "SSTidal", "VictoryRoad", "EverGrandeCity", "BattleFrontier",
 ]
 E4_ORDER = ["SidneysRoom", "PhoebesRoom", "GlaciasRoom", "DrakesRoom", "ChampionsRoom"]
+
+
+AREA_FIGHTS = {}   # trainers of the added areas -> their number, which is the order they're met in
+for _m in re.finditer(r"#define (TRAINER_\w+)\s+(\d+)", open(os.path.join(DECOMP, "include", "constants", "opponents.h"), encoding="utf-8").read()):
+    if 938 <= int(_m[2]) <= 1027 and _m[1] != "TRAINERS_COUNT":
+        AREA_FIGHTS[_m[1]] = int(_m[2])
+
+
+def trainer_loc_key(t):
+    """loc_key, but the added areas (Rusturf dig site, New Mauville, ship, Shoal Cave, old base) keep their fight order."""
+    k = loc_key(t["Location"])
+    n = AREA_FIGHTS.get(str(t["Trainer ID"]))
+    if n is None:
+        return k
+    # Rusturf is fought right before Wattson, so it files after Mauville City.
+    idx = MAP_ORDER.index("VerdanturfTown") + 0.5 if "RusturfTunnel" in str(t["Location"]) else k[1]
+    return (False, idx, -1, [n], "")
 
 
 def loc_key(loc):
@@ -243,8 +263,10 @@ def loc_key(loc):
     first = loc.split(", ")[0]
     base = first.split("_")[0]
     is_gym = "_Gym" in loc
-    idx = next((i for i, m in enumerate(MAP_ORDER) if base.startswith(m)), len(MAP_ORDER))
+    idx = max((i for i, m in enumerate(MAP_ORDER) if base.startswith(m)), key=lambda i: len(MAP_ORDER[i]), default=len(MAP_ORDER))
     e4 = next((i for i, m in enumerate(E4_ORDER) if m in loc), -1)
+    if loc.startswith("AquaHideout_UnusedRubyMap"):   # the old Magma base sits under Shoal Cave
+        idx = MAP_ORDER.index("ShoalCave") + 0.5
     if loc.startswith("UNVERIFIED"):
         idx = 999
     nums = [int(n) for n in re.findall(r"\d+", first)]
@@ -971,72 +993,10 @@ def clean_method(m):
     return "Mart" if str(m).startswith("Purchased") else str(m).replace(" (visible)", "")
 
 
-def split_fixups(df):
-    if "Coords" in df.columns:
-        ys = df["Coords"].astype(str).str.extract(r"\(\s*\d+,\s*(\d+)\)")[0].astype(float)
-        south = (df["Map"] == "Route104") & (ys >= 41)
-        df.loc[south, "Split"] = "Split 1"
-        xs = df["Coords"].astype(str).str.extract(r"\(\s*(\d+),")[0].astype(float)
-        df = df.assign(Note=df["Note"] if "Note" in df.columns else "")
-        cut = (df["Map"] == "PetalburgWoods") & (((xs == 35) & (ys == 20)) | ((xs == 42) & (ys == 20)) | ((xs == 45) & (ys == 7)))
-        df.loc[cut, "Note"] = "Behind Cut trees - not reachable in Split 2"
-        later_ = ((df["Map"] == "Route116") & (xs >= 60)) | ((df["Map"] == "RusturfTunnel") & (ys >= 10))
-        df.loc[later_, "Note"] = "Past Rusturf Tunnel - not reachable in Split 2"
-        surf = (df["Map"] == "Route103") & (xs >= 30)
-        df.loc[surf, "Note"] = "Across the water - needs Surf"
-    if "Item" in df.columns and "Method" in df.columns:
-        late = df["Method"].astype(str).str.startswith("Purchased") & df["Item"].isin(["Great Ball", "Timer Ball"])
-        df = df.assign(Note=df.get("Note", ""))
-        df.loc[late, "Note"] = "Only sold after Badge 2"
-    return df
-
-
-def chrono_sort(df):
-    def map_rank(split, mp):
-        order = plan.CHRONO_MAPS.get(split, [])
-        mp = str(mp)
-        if split in ("Split 2",) and mp.startswith("RustboroCity_Gym"):
-            return 90
-        hits = [(len(prefix), i) for i, prefix in enumerate(order) if mp.startswith(prefix)]
-        if hits:
-            return max(hits)[1]
-        return 100 + loc_key(mp)[1]
-    keys = [(SPLIT_RANK.get(str(r["Split"]), 12), map_rank(str(r["Split"]), r["Map"]),
-             METHOD_RANK.get(str(r["Method"]).split(" (")[0], 2), str(r.get("Item", r.get("TM/HM", ""))))
-            for _, r in df.iterrows()]
-    df = df.assign(_k=keys).sort_values("_k", kind="stable").drop(columns="_k")
-    return df.reset_index(drop=True)
-
-
-def planned_item_locs():
-    df = split_fixups(rd("Item Locations"))
-    for item, mp in plan.REMOVED_ITEMS:
-        df = df[~((df["Item"] == item) & (df["Map"] == mp))]
-    add = pd.DataFrame([{"Item": it, "Method": me, "Map": mp, "Split": sp, "Note": note}
-                        for it, me, mp, sp, note in plan.NEW_ITEMS])
-    return chrono_sort(pd.concat([add, df], ignore_index=True))
-
-
-def planned_tm_locs():
-    df = split_fixups(rd("TM & HM Locations").assign(Note=""))
-    add = pd.DataFrame([{"TM/HM": t, "Move Taught": mv, "Method": how, "Map": mp, "Split": sp, "Note": note}
-                        for t, mv, how, mp, sp, note in (
-        ("HM06", "Rock Smash", "NPC gift (end of forest)", "ViridianForest", "Split 1", "Shares its flag with the Mauville gift"),
-        ("TM17", "Protect", "Gym reward (Norman), x1", "PetalburgCity_Gym", "Split 1", "Only single-copy TM"),
-        ("TM09", "Bullet Seed", "NPC gift (boy), x2", "Route104", "Split 1", "North end of Route 104 South"),
-        ("HM01", "Cut", "NPC gift (the Cutter, in his house)", "RustboroCity_CuttersHouse", "Split 2", "Usable with Badge 1"),
-        ("TM68", "Wing Attack", "NPC gift (Trainer School student), x2", "RustboroCity_PokemonSchool", "Split 2", "New BOFA TM"),
-        ("TM39", "Rock Tomb", "Gym reward (Roxanne), x2", "RustboroCity_Gym", "Split 2", ""))])
-    return chrono_sort(pd.concat([add, df], ignore_index=True))
-
-
-locs = planned_item_locs()
 found = {}
-for _, l in locs.iterrows():
-    if blank(l["Item"]):
-        continue
-    key = "HM06" if str(l["Item"]) == "HM Rock Smash" else str(l["Item"])
-    found.setdefault(key, []).append(f"{pretty_loc(l['Map'])} ({l['Split']}, {clean_method(l['Method'])})")
+for r in item_sheet.rows(lambda m: pretty_loc(str(m))):
+    found.setdefault(item_sheet.label(r["item"]) if r["item"][:3] not in ("TM_", "HM_") else item_sheet.label(r["item"])[:4], []).append(
+        f"{r['where']} ({item_sheet.SPLIT_NAME[r['split']]}, {r['method']})")
 
 ws = wb.create_sheet("Items")
 setup_sheet(ws, "Items")
@@ -1095,7 +1055,12 @@ for _m in re.finditer(r"REMATCH\(([^)]*)\)", X.read_current("src/battle_setup.c"
 
 # Story fights started by a cutscene (no sight range), so the map data reads them as optional.
 STORY_FIGHTS = {"TRAINER_MATT_MUSEUM", "TRAINER_GRUNT_MT_CHIMNEY_2", "TRAINER_GRUNT_MT_CHIMNEY_3",
-                "TRAINER_TABITHA_MT_CHIMNEY", "TRAINER_MAXIE_MT_CHIMNEY"}
+                "TRAINER_TABITHA_MT_CHIMNEY", "TRAINER_MAXIE_MT_CHIMNEY",
+                "TRAINER_TABITHA_MAGMA_HIDEOUT", "TRAINER_MAXIE_MAGMA_HIDEOUT", "TRAINER_MATT",
+                "TRAINER_MAXIE_MOSSDEEP", "TRAINER_TABITHA_MOSSDEEP", "TRAINER_MAXIE_SOOTOPOLIS",
+                "TRAINER_SHELLY_SEAFLOOR_CAVERN", "TRAINER_MATT_SEAFLOOR", "TRAINER_ARCHIE",
+                "TRAINER_COURTNEY_RUSTURF", "TRAINER_TABITHA_NEW_MAUVILLE", "TRAINER_COURTNEY_SHIP", "TRAINER_COURTNEY_OLD_BASE",
+                "TRAINER_HONEY_AROMA_LADY", "TRAINER_GLACIA_FROSTVEIL", "TRAINER_GALE_MASTER", "TRAINER_MIRE_RANGERS", "TRAINER_DRAKE_DRAGONTIDE"}
 
 def trainer_title(t):
     name = str(t["Trainer"]).title()
@@ -1109,7 +1074,7 @@ def trainer_title(t):
         title += " (Double)"
     elif fmt.startswith("Tag"):
         title += " (Tag)"
-    if t.get("Weather"):
+    if t.get("Weather") and tid != "TRAINER_COURTNEY_OLD_BASE":   # she turns the Trick Room machine off
         title += " - " + str(t["Weather"]).replace("Map weather: ", "")
     if str(t["Mandatory?"]).startswith("Opt-in") and tid not in STORY_FIGHTS:
         title += " (Optional)"
@@ -1142,6 +1107,100 @@ def mon_col_style(dr, slot, side, has_mon):
     return card_style(dr, col)
 
 
+# Routes whose weather is set by triggers inside the map, not by the map header.
+PARTIAL_WEATHER = {"Route111": "Sandstorm in the desert", "Route113": "Sandstorm (falling ash)", "Route119": "Rain comes and goes",
+                   "Route120": "Rain in places", "Route123": "Rain comes and goes", "JaggedPass": "Sandstorm (falling ash) in places"}
+
+
+def map_battle_weather(folder):
+    if folder.startswith("AquaHideout_UnusedRubyMap"):
+        return "Map weather: Permanent Trick Room (slower moves first)"
+    if folder in PARTIAL_WEATHER:
+        return "Map weather: " + PARTIAL_WEATHER[folder]
+    try:
+        w = json.load(open(os.path.join(DECOMP, "data", "maps", folder, "map.json"), encoding="utf-8")).get("weather", "")
+    except OSError:
+        return None
+    if "FOG" in w:
+        return None
+    if "RAIN" in w or "THUNDER" in w:
+        return "Map weather: Rain"
+    if "DROUGHT" in w:
+        return "Map weather: Harsh sunlight"
+    if "SANDSTORM" in w:
+        return "Map weather: Sandstorm"
+    if "SNOW" in w:
+        return "Map weather: Hail"
+    return None
+
+
+# ---- level caps, read from src/caps.c so the sheets always match the game
+def load_level_caps():
+    """{split: [(cap, boss label, {trainer IDs that clear it})]} in game order."""
+    out, split = {}, None
+    leader = {1: "Norman", 2: "Roxanne", 3: "Brawly", 4: "Wattson", 5: "Flannery", 6: "Winona", 7: "Tate & Liza", 8: "Juan"}
+    for line in (X.read_current("src/caps.c") or "").split("sLevelCaps[] =")[-1].split("};")[0].splitlines():
+        m = re.match(r"\s*// Split (\d)", line)
+        if m:
+            split = f"Split {m.group(1)}"
+        elif "// Victory Road" in line:
+            split = "Elite Four & Champion"
+        m = re.match(r"\s*\{(.*), (\w+)\},", line)
+        if not (m and split):
+            continue
+        cond, cap = m.group(1), m.group(2)
+        cap = 100 if cap == "MAX_LEVEL" else int(cap)
+        ids = set(re.findall(r"BEAT\((\w+)\)", cond))
+        rival = re.search(r"RIVAL\((\w+)\)", cond)
+        badge = re.search(r"BADGE0(\d)", cond)
+        if rival:
+            label = f"Rival ({rival.group(1).replace('_', ' ').title()})"
+        elif badge:
+            label = leader[int(badge.group(1))]
+        elif ids:
+            who, _, place = sorted(ids)[0][8:].partition("_")
+            place = {"ROUTE116": "Route 116", "WRAITHWOOD": "Route 106 beach", "MAUVILLE": "Mauville", "MT_CHIMNEY": "Mt Chimney",
+                     "MAGMA_HIDEOUT": "Magma Hideout"}.get(place, "Victory Road" if place.startswith("VR") else "Seafloor Cavern" if who == "ARCHIE" else "")
+            label = who.title() + (f" ({place})" if place else "")
+        else:
+            label = "Champion"
+        out.setdefault(split, []).append((cap, label, ids, rival.group(1) if rival else None, bool(badge)))
+    return out
+
+
+LEVEL_CAPS = load_level_caps()
+SPEC_CAP = {}
+for _f in sorted(glob.glob(os.path.join(DECOMP, "tools", "trainers", "*.txt"))):
+    _cap = None
+    for _l in open(_f, encoding="utf-8"):
+        if _l.startswith("cap "):
+            _cap = int(_l.split()[1])
+        elif _l.startswith("===") and _cap:
+            for _t in _l[3:].split()[0].split(","):
+                SPEC_CAP[_t] = _cap
+
+
+def trainer_cap(split, t):
+    """The cap in force when you meet this trainer: its spec's cap, else the split's lowest cap its team fits under."""
+    caps = [c[0] for c in LEVEL_CAPS.get(split, [])]
+    top = max((int(num(m["Level"])) for m in t["mons"] if not blank(m["Level"])), default=0)
+    spec = SPEC_CAP.get(str(t["Trainer ID"]))
+    if spec in caps:
+        return spec
+    if "EverGrandeCity" in str(t["Location"]):     # past Wally: the last cap
+        return caps[-1] if caps else None
+    return next((c for c in caps if top <= c), None)
+
+
+def is_cap_boss(split, t):
+    tid = str(t["Trainer ID"])
+    for cap, _, ids, rival, badge in LEVEL_CAPS.get(split, []):
+        if tid in ids or (rival and str(t["Class"]) == "Rival" and rival in tid) or (badge and "Leader" in str(t["Class"]) and trainer_cap(split, t) == cap
+                                                                                    and not re.search(r"Magma|Aqua", str(t["Class"]))):
+            return True
+    return False
+
+
 def write_split(key, trainers):
     title = SPLIT_TITLE[key]
     ws = wb.create_sheet(title[:31])
@@ -1164,6 +1223,12 @@ def write_split(key, trainers):
         ws["A1"] = '=IFERROR(_xlfn.IMAGE("https://play.pokemonshowdown.com/sprites/gen3/rayquaza.png","Rayquaza",3,140,140),"")'
     ws["E1"] = f"  BOFA - {title.upper()}"
     ws["E2"] = "AI Flag Key:"
+    if key in LEVEL_CAPS:
+        ws.merge_cells("E4:Q4")
+        for c in range(1, 19):
+            put(ws, 4, c, None, S(T, f"{L(c)}5"))
+        ws["E4"] = "LEVEL CAPS:  " + "   >   ".join(f"Lv {c[0]} until {c[1]}" for c in LEVEL_CAPS[key])
+        ws.row_dimensions[4].height = TPL[T].row_dimensions[5].height
     for f, col in FLAG_COL.items():
         sym, colr = FLAG_ICONS[col - 6]
         put(ws, 2, col, sym, color=colr)
@@ -1178,7 +1243,11 @@ def write_split(key, trainers):
                 put(ws, r, c, None, S(T, f"{L(c)}5"))
             ws.row_dimensions[r].height = TPL[T].row_dimensions[5].height
             ws.merge_cells(start_row=r, start_column=5, end_row=r, end_column=17)
-            ws.cell(r, 5).value = loc
+            here = [x for x in trainers if x["Location"] == t["Location"]]
+            caps = sorted({c for c in (trainer_cap(key, x) for x in here) if c})
+            wx = map_battle_weather(str(t["Location"]).split(",")[0].strip()) if key.startswith("Split") else None
+            ws.cell(r, 5).value = loc + (f"  ({wx.replace('Map weather: ', '').upper()})" if wx else "") + (
+                "   -   Level cap " + ", then ".join(str(c) for c in caps) if caps else "")
             r += 2
             last_loc = loc
         mons = t["mons"][:6]
@@ -1210,7 +1279,7 @@ def write_split(key, trainers):
             if pic:
                 ws.cell(r, 2).value = f'=IFERROR(_xlfn.IMAGE("{pic}","{t["Class"]}"),"")'
         name_cell = ws.cell(r, 5)
-        name_cell.value = trainer_title(t)
+        name_cell.value = trainer_title(t) + (f"  -  LEVEL CAP BOSS (Lv {trainer_cap(key, t)})" if is_cap_boss(key, t) else "")
         if t.get("Note"):
             name_cell.comment = Comment(str(t["Note"]), "BOFA")
         for lbl_r, lbl in ((2, "Pokémon"), (3, "Nature/Abillity"), (4, "Item"), (5, "Moves")):
@@ -1312,24 +1381,6 @@ loaded["Split 2"] = sorted(loaded["Split 2"], key=lambda t: (plan.SPLIT2_ORDER.g
                                                             loc_key(t["Location"]), str(t["Trainer ID"])))
 
 
-def map_battle_weather(folder):
-    try:
-        w = json.load(open(os.path.join(DECOMP, "data", "maps", folder, "map.json"), encoding="utf-8")).get("weather", "")
-    except OSError:
-        return None
-    if "FOG" in w:
-        return None
-    if "RAIN" in w or "THUNDER" in w:
-        return "Map weather: Rain"
-    if "DROUGHT" in w:
-        return "Map weather: Harsh sunlight"
-    if "SANDSTORM" in w:
-        return "Map weather: Sandstorm"
-    if "SNOW" in w:
-        return "Map weather: Snow"
-    return None
-
-
 placed = set()
 for sname, order in plan.FIGHT_ORDER.items():
     out = []
@@ -1354,9 +1405,15 @@ for sname in split_sheets:
     if sname == "Boss Battles":
         loaded[sname] = sorted(loaded[sname], key=lambda t: (int(re.sub(r"\D", "", str(t["Split"])) or 99)
                                                              if str(t["Split"]).startswith("Split") else 98,
-                                                             loc_key(t["Location"]), str(t["Trainer ID"])))
+                                                             trainer_loc_key(t), str(t["Trainer ID"])))
     elif sname != "Split 2":
-        loaded[sname] = sorted(loaded[sname], key=lambda t: (loc_key(t["Location"]),
+        # Split 8: the gym comes before Maxie's test outside it, then Shoal Cave and
+        # the old Magma base, then Seafloor Cavern.
+        late = (lambda t: 0) if sname != "Split 8" else (
+            lambda t: 4 if "SeafloorCavern" in str(t["Location"]) else 1 if "_Gym" in str(t["Location"])
+            else 2 if "Sootopolis" in str(t["Location"])
+            else 3 if str(t["Trainer ID"]) in AREA_FIGHTS else 0)
+        loaded[sname] = sorted(loaded[sname], key=lambda t: (late(t), trainer_loc_key(t),
                                                              "Leader" in str(t["Class"]) or "Champion" in str(t["Class"]),
                                                              str(t["Trainer ID"])))
 def merge_rival_variants(trainers):
@@ -1396,128 +1453,103 @@ def plain_sheet(title, df, widths=None):
     return ws
 
 
-# ---- Item Locations: PK checklist format (Item | Location | Requirements | Obtained?)
-def ball_quantities():
-    q = {}
-    for f in glob.glob(os.path.join(DECOMP, "data", "maps", "*", "map.json")):
-        mp = os.path.basename(os.path.dirname(f))
-        try:
-            j = json.load(open(f, encoding="utf-8"))
-        except Exception:
-            continue
-        for o in j.get("object_events", []):
-            if o.get("script") == "Common_EventScript_FindItem":
-                q[(mp, o["x"], o["y"])] = max(1, int(o.get("movement_range_x") or 1))
-    return q
+# One row per item with its bag picture, grouped by kind (Run & Bun's layout). Data: item_sheet.py, read from the game files.
+def item_place(m):
+    s = pretty_loc(str(m))
+    for x, y in ((r" - (\d)R\b", ""), ("Mt Pyre", "Mt. Pyre"), ("SSTidal", "S.S. Tidal"), (r"^(.*?) City - \1", r"\1 City"),
+                 (" - Inside", ""), ("Captains Office", "Captain's Office")):
+        s = re.sub(x, y, s)
+    return s
 
 
-def requirement_from_note(note):
-    note = "" if pd.isna(note) else str(note)
-    low = note.lower()
-    if "surf" in low:
-        return "Surf"
-    if "cut tree" in low:
-        return "Cut"
-    if "rusturf tunnel" in low:
-        return "After Rusturf Tunnel"
-    if "badge" in low:
-        return note.replace("Only sold after ", "")
-    return ""
-
-
-def location_text(method, coords, note):
-    method = str(method)
-    coords = "" if pd.isna(coords) or str(coords) in ("-", "nan") else str(coords)
-    note = "" if pd.isna(note) else str(note)
-    if method.startswith("Item Ball"):
-        text = f"Item ball at {coords}" if coords else "Item ball"
-    elif method.startswith("Hidden"):
-        text = f"At {coords} (hidden)" if coords else "(hidden)"
-    elif method.startswith("NPC gift"):
-        text = "From " + method[len("NPC gift"):].strip(" ()")
-    elif method.startswith("Gym reward"):
-        text = "From " + method[len("Gym reward"):].strip(" ()")
-    elif method.startswith("NPC choice"):
-        text = "NPC choice " + method[len("NPC choice"):].strip()
-    elif method.startswith("Berry"):
-        text = f"Berry tree at {coords}" if coords else "Berry tree"
-    else:
-        text = method + (f" at {coords}" if coords else "")
-    if note and not requirement_from_note(note) and note not in text and "flag" not in note.lower():
-        text += f" ({note})"
-    return text
-
-
-_TM_ORDER = TMS + HMS
-_HM_START = len(TMS)
-
-
-def tm_name(name):
-    m = re.match(r"^(TM|HM)(\d*)\s+(?!-)(.+?)(\s+x\d+)?$", name)
-    if not m:
-        return name
-    kind, n, move, qty = m.group(1), m.group(2), m.group(3), m.group(4) or ""
-    key = re.sub(r"[^A-Z0-9]+", "_", move.upper()).strip("_")
-    if not n and key in _TM_ORDER:
-        i = _TM_ORDER.index(key)
-        n = f"{i + 1:02d}" if i < _HM_START else f"{i - _HM_START + 1:02d}"
-        kind = "TM" if i < _HM_START else "HM"
-    return f"{kind}{n} - {move}{qty}"
-
-
-il = planned_item_locs()
-il = il[il["Item"].astype(str) != "0"]
-tms = planned_tm_locs()
-tms = tms[~tms["Method"].astype(str).str.startswith(("NPC gift", "Gym reward"))]
-tms = tms.assign(Item=tms["TM/HM"].astype(str) + " - " + tms["Move Taught"].astype(str))[["Item", "Method", "Map", "Split", "Note", "Coords"]]
-allrows = chrono_sort(pd.concat([il, tms], ignore_index=True))
-qty = ball_quantities()
-irows, marts = [], {}
-cur_split = cur_area = None
-for _, r_ in allrows.iterrows():
-    split, mp = str(r_["Split"]), r_["Map"]
-    area = pretty_loc(str(mp)).split(" - ")[0]
-    if split != cur_split:
-        irows.append(("split", split))
-        cur_split, cur_area = split, None
-    if area != cur_area:
-        irows.append(("area", area))
-        cur_area = area
-    method = str(r_["Method"])
-    if method.startswith(("Mart", "Purchased")):
-        key = (split, area, pretty_loc(str(mp)))
-        if key not in marts:
-            marts[key] = []
-            irows.append(("mart", key))
-        marts[key].append(str(r_["Item"]) + (" (after Badge 2)" if "Badge 2" in str(r_.get("Note", "")) else ""))
-        continue
-    name = tm_name(str(r_["Item"]))
-    m = re.match(r"\((\d+),\s*(\d+)\)", str(r_.get("Coords", "")))
-    if m and method.startswith("Item Ball"):
-        n = qty.get((str(mp), int(m.group(1)), int(m.group(2))), 1)
-        if n > 1 and not re.search(r"x\d+$", name):
-            name += f" x{n}"
-    irows.append(("item", [name, location_text(method, r_.get("Coords"), r_.get("Note")), requirement_from_note(r_.get("Note")), "☐"]))
-
+ITEM_SHEET = item_sheet.sheet(item_place)
+SECTION_COLOR = {"Mega Stones": "8E44AD", "Held Items": "2E75B6", "Type-Boosting Items & Gems": "C55A11", "Evolution Items": "548235",
+                 "TMs": "44546A", "HMs": "44546A", "Berries": "A93226", "Key Items": "806000", "Poke Balls": "C00000",
+                 "Medicine, Vitamins & Other": "5F6B7A"}
+SPLIT_COLOR = {1: "D9D9D9", 2: "D7B99A", 3: "F4B6B6", 4: "FFF2A8", 5: "FFD0A6", 6: "CDEFF1", 7: "E3C9FB", 8: "B8E8EF",
+               item_sheet.AFTER: "FFE0A3", item_sheet.POST: "E9B8E9"}
 ws = wb.create_sheet("Item Locations")
+ws.sheet_view.showGridLines = False
 ws.freeze_panes = "A2"
-for c, (h, w) in enumerate([("Item", 30), ("Location", 62), ("Requirements", 24), ("Obtained?", 11)], 1):
-    cell = put(ws, 1, c, h, S("Items", "B1"))
-    cell.fill = PatternFill("solid", fgColor="5B95F9")
+WHERE_CHARS = 105
+for c, (h, w) in enumerate([("", 6), ("Item", 27), ("Split", 12), ("Where to find it", WHERE_CHARS)], 1):
+    cell = put(ws, 1, c, h, S("Items", "B1"), halign="left")
+    cell.fill = PatternFill("solid", fgColor="1F2A38")
+    cell.font = Font(name="Arial", size=11, bold=True, color="FFFFFFFF")
     ws.column_dimensions[L(c)].width = w
+ws.row_dimensions[1].height = 21
+_line = Side(style="thin", color="FFD5D8DC")
 rr = 2
-for kind, v in irows:
-    if kind in ("split", "area"):
-        for c in range(1, 5):
-            put(ws, rr, c, v if c == 1 else None, S("Items", "B2"), fill="C9DAF8" if kind == "split" else "E8F0FE",
-                bold=(kind == "split"), halign="left")
-    elif kind == "mart":
-        split, area, where = v
-        put(ws, rr, 1, "Mart stock", S("Items", "A2"))
-        put(ws, rr, 2, f"{where}: " + ", ".join(marts[v]), S("Items", "A2"))
-    else:
-        for c, val in enumerate(v, 1):
-            put(ws, rr, c, val, S("Items", "A2"), halign="center" if c == 4 else None)
+for sec, entries in ITEM_SHEET.items():
+    if not entries:
+        continue
+    for c in range(1, 5):
+        cell = ws.cell(rr, c)
+        cell.fill = PatternFill("solid", fgColor=SECTION_COLOR[sec])
+        cell.font = Font(name="Arial", size=13, bold=True, color="FFFFFFFF")
+        cell.alignment = Alignment(vertical="center")
+    ws.cell(rr, 1).value = sec
+    ws.row_dimensions[rr].height = 24
+    rr += 1
+    for it, nm, places in entries:
+        first = rr
+        for sp, text in places:
+            for c, v in ((3, item_sheet.SPLIT_NAME[sp]), (4, text)):
+                cell = ws.cell(rr, c)
+                cell.value = v
+                cell.font = Font(name="Arial", size=10)
+                cell.alignment = Alignment(vertical="center", horizontal="center" if c == 3 else "left", wrap_text=c == 4)
+                cell.border = Border(bottom=_line if rr == first + len(places) - 1 else None)
+            ws.cell(rr, 3).fill = PatternFill("solid", fgColor=SPLIT_COLOR[sp])
+            ws.row_dimensions[rr].height = max(24 if len(places) == 1 else 15, 13.5 * (len(text) // (WHERE_CHARS - 12) + 1) + 2)
+            rr += 1
+        for c in (1, 2):
+            for r2 in range(first, rr):
+                ws.cell(r2, c).border = Border(bottom=_line if r2 == rr - 1 else None)
+        cell = ws.cell(first, 2)
+        cell.value = nm
+        cell.font = Font(name="Arial", size=10, bold=True)
+        cell.alignment = Alignment(vertical="center", wrap_text=True)
+        if len(places) > 1:
+            for c in (1, 2):
+                ws.merge_cells(start_row=first, end_row=rr - 1, start_column=c, end_column=c)
+        ic = item_sheet.icon_png(it)
+        if ic:
+            data, (iw, ih) = ic
+            box_h = sum(ws.row_dimensions[r2].height for r2 in range(first, rr)) * 4 / 3
+            top, r2 = max(0, (box_h - ih) / 2), first
+            while top >= ws.row_dimensions[r2].height * 4 / 3:
+                top -= ws.row_dimensions[r2].height * 4 / 3
+                r2 += 1
+            img = XLImage(io.BytesIO(data))
+            img.width, img.height = iw, ih
+            img.anchor = OneCellAnchor(_from=AnchorMarker(col=0, colOff=pixels_to_EMU(max(0, (47 - iw) // 2)), row=r2 - 1,
+                                                          rowOff=pixels_to_EMU(int(top))),
+                                       ext=XDRPositiveSize2D(pixels_to_EMU(iw), pixels_to_EMU(ih)))
+            ws.add_image(img)
+
+# ---- Custom Locations: the areas added from Split 4 on
+ws = wb.create_sheet("Custom Locations")
+ws.sheet_view.showGridLines = False
+ws.column_dimensions["A"].width, ws.column_dimensions["B"].width = 24, 120
+rr = 1
+for name, sp, vals in [("Custom locations, Split 4 on", None, None)] + custom_locations.LOCATIONS:
+    for c in (1, 2):
+        ws.cell(rr, c).fill = PatternFill("solid", fgColor=SPLIT_COLOR[sp] if sp else "1F2A38")
+        ws.cell(rr, c).font = Font(name="Arial", size=13, bold=True, color="FF000000" if sp else "FFFFFFFF")
+        ws.cell(rr, c).alignment = Alignment(vertical="center")
+    ws.cell(rr, 1).value = name
+    ws.cell(rr, 2).value = f"Split {sp}" if sp else None
+    ws.row_dimensions[rr].height = 24
+    rr += 1
+    for k, v in zip(custom_locations.FIELDS, vals) if sp else [("Note", n) for n in custom_locations.NOTES]:
+        for c, x in ((1, k), (2, v)):
+            ws.cell(rr, c).value = x
+            ws.cell(rr, c).font = Font(name="Arial", size=10, bold=c == 1)
+            ws.cell(rr, c).alignment = Alignment(vertical="center", wrap_text=True)
+            ws.cell(rr, c).border = Border(bottom=_line)
+        ws.row_dimensions[rr].height = 13.5 * (len(v) // 100 + 1) + 5
+        rr += 1
     rr += 1
 
 # ---- Gift Pokemon (BOFA detail list behind Non-Wild Encounters)
@@ -1528,9 +1560,10 @@ gift_df = gift_df[["Split", "Location", "Pokemon", "How you get it", "You give",
                    "Held Item", "Moves", "Notes"]]
 plain_sheet("Gift Pokemon", gift_df)
 
-tm_df = planned_tm_locs()
-tm_df = tm_df[[c for c in tm_df.columns if c not in ("Status", "Item Const", "Flag")]]
-tm_df = tm_df.assign(Method=tm_df["Method"].map(clean_method), Map=tm_df["Map"].map(pretty_loc))
+tm_df = pd.DataFrame([{"TM/HM": item_sheet.label(r["item"])[:4], "Move Taught": item_sheet.label(r["item"])[5:], "Copies": r["qty"],
+                       "Split": item_sheet.SPLIT_NAME[r["split"]], "Method": r["method"], "Where": r["where"],
+                       "Needs": " + ".join(r["needs"] or ()), "Coords": f"({r['x']}, {r['y']})" if r["x"] is not None else "-"}
+                      for r in item_sheet.rows(item_place) if r["item"][:3] in ("TM_", "HM_")])
 plain_sheet("TM & HM Locations", tm_df)
 
 pa = rd("Pokemon Availability")

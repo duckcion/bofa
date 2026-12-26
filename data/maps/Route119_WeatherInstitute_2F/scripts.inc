@@ -4,6 +4,7 @@
 .set LOCALID_SCIENTIST, 5
 .set LOCALID_GRUNT_3, 7
 .set LOCALID_GRUNT_4, 8
+.set LOCALID_TABITHA, 9
 
 Route119_WeatherInstitute_2F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route119_WeatherInstitute_2F_OnTransition
@@ -80,6 +81,7 @@ Route119_WeatherInstitute_2F_EventScript_ShellyDefeated::
 	applymovement OBJ_EVENT_ID_PLAYER, Route119_WeatherInstitute_2F_Movement_PlayerReturnToPosition
 	waitmovement 0
 	fadescreen FADE_FROM_BLACK
+	call Route119_WeatherInstitute_2F_EventScript_TabithaScene
 	applymovement LOCALID_SCIENTIST, Route119_WeatherInstitute_2F_Movement_ScientistApproachPlayer
 	waitmovement 0
 	copyobjectxytoperm LOCALID_SCIENTIST
@@ -272,8 +274,8 @@ Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
 	.string "We have a situation here!\p"
-	.string "A TEAM MAGMA mob just passed\n"
-	.string "the WEATHER INSTITUTE.\p"
+	.string "A TEAM MAGMA mob is outside, and\n"
+	.string "their ADMIN TABITHA is with them!\p"
 	.string "They appear to be headed for\n"
 	.string "MT. PYRE!$"
 
@@ -331,3 +333,39 @@ Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
 	.string "The occasional rainfall is a blessing,\n"
 	.string "really.$"
 
+Route119_WeatherInstitute_2F_EventScript_TabithaScene::
+	addobject LOCALID_TABITHA
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	applymovement LOCALID_TABITHA, Route119_WeatherInstitute_2F_Movement_TabithaDown
+	waitmovement 0
+	msgbox Route119_WeatherInstitute_2F_Text_Tabitha, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_TABITHA, Route119_WeatherInstitute_2F_Movement_TabithaUp
+	waitmovement 0
+	removeobject LOCALID_TABITHA
+	setflag FLAG_HIDE_WEATHER_INSTITUTE_TABITHA
+	fadedefaultbgm
+	return
+
+Route119_WeatherInstitute_2F_Movement_TabithaDown:
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_left
+	step_end
+
+Route119_WeatherInstitute_2F_Movement_TabithaUp:
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+Route119_WeatherInstitute_2F_Text_Tabitha:
+	.string "TABITHA: Hehehe… Don't mind me.\n"
+	.string "I only came to see what AQUA wanted.\p"
+	.string "So they really are after the orbs at\n"
+	.string "MT. PYRE…\p"
+	.string "If ARCHIE wakes the sea, there won't\n"
+	.string "be any land left for MAXIE's dream.\p"
+	.string "…Ugh. I didn't say that.\n"
+	.string "Forget you ever saw me!$"
