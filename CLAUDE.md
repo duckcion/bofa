@@ -186,4 +186,8 @@ Branch `garett2` on https://github.com/duckcion/bofa.
   - Hideout route: 1F > 2F_2R > 2F_1R > 3F_1R > 4F, every grunt forced. **Never let a trainer see along a one-tile bridge:** they walk onto it and block it for good. Put them beside the landing with sight 1.
 - **Bosses can be talked to again** if the bag was full or the gift was declined: their scripts skip the fight once the trainer flag is set.
 - **`HollowbrookCemetery` has a `scripts.pory`** that wraps the `.inc` in `raw`. Edit the `.pory` and regenerate.
-- From Split 4 on, wild Pokemon on routes are still vanilla.
+- **Wild encounters are designed for the whole game.** The Split 1-3 grass and rod tables and the land tables of the six custom areas are the user's own: don't change them without asking.
+  - Every other table comes from `tools/encounters/tables.py`. Edit that, then run `tools/encounters/design.py` (writes `src/data/wild_encounters.json`) and `encounter_validation.py` (must show 0 errors).
+  - Reports: `sim.py 10000 sim.json`, then `reports.py sim.json`; they land in `development_reports/encounters/`.
+  - Surf tables are all Split 6 or later. `^` marks the Repel slots; never put an S-tier family there. No wild legendaries, nothing past #721.
+  - Known gap: there is no Oval Stone, so Chansey is wild, not Happiny. Piloswine learns Ancient Power at 57 and Lickitung Rollout at 47 because their evolutions need them; keep those moves.

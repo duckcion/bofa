@@ -769,6 +769,10 @@ wild = rd("Wild Encounters")
 wild["Map"] = wild["Map"].fillna("MAP_NO_MAP_ASSIGNED")
 for mp, sp in plan.ENCOUNTER_SPLIT.items():
     wild.loc[wild["Map"] == mp, "Split"] = sp
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "encounters"))
+import design as encounter_design  # noqa: E402  the encounter design knows when each place really opens
+for mp, n in encounter_design.map_splits().items():
+    wild.loc[wild["Map"] == mp, "Split"] = {9: "Elite Four & Champion", 10: "Postgame"}.get(n, f"Split {n}")
 CUSTOM_LAND = {m.group(1): [int(v) for v in m.group(2).split(",")]
                for m in re.finditer(r"\{\s*(MAP_\w+),\s*\{([\d,\s]+)\}\s*\}",
                                     X.read_current("src/data/wild_encounters_custom_rates.h") or "")}
