@@ -2,7 +2,7 @@
 
 Built from the live game data by `tools/encounters/reports.py`. Odds are exact. "Answer to" means the family passes the 1-on-1 damage check described in `encounter_balance.md`; no battles were simulated.
 
-**Repel odds** assume a lead at the table's top level (Rare Candies make that easy).
+**Repel odds** assume a lead at the table's top level (the Endless Candy makes that easy).
 
 ## Littleroot Town
 
@@ -12,11 +12,11 @@ Opens in **Split 1**. 3 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Omanyte | 3 | 60% | B | answer to Rival (Petalburg Coast), Norman |
-| Kabuto | 3 | 20% | B | answer to Rival (Petalburg Coast) |
-| Tirtouga | 3 | 20% | B | answer to Rival (Petalburg Coast) |
+| Relicanth | 3 | 60% | C | answer to Rival (Petalburg Coast), Norman, Sidney (Route 116) |
+| Corsola | 3 | 20% | C | answer to Rival (Petalburg Coast), Norman, Sidney (Route 116) |
+| Basculin | 3 | 20% | B | answer to Rival (Petalburg Coast), Norman, Sidney (Route 116); priority |
 
-Best: **Omanyte**. Most underrated: **Omanyte**. Weakest: **Tirtouga**.
+Best: **Basculin**. Most underrated: **Basculin**. Weakest: **Corsola**.
 
 ## Oldale Town
 
@@ -148,7 +148,7 @@ Opens in **Split 1**. 14 families in all, one encounter for the whole place. Mor
 | Patrat | 5 | 20% | C | answer to Rival (Petalburg Coast), Norman, Sidney (Route 116); immune to Ghost |
 | Spoink | 5 | 20% | B | long-term: Archie (Route 106), Rival (Route 110) |
 | Farfetch'd | 5 | 15% | C | answer to Rival (Petalburg Coast), Norman; immune to Ghost/Ground |
-| Glameow | 5 | 15% | B | long-term: Tate & Liza; immune to Ghost |
+| Glameow | 5 | 15% | B | long-term: Tate & Liza, Champion Garett; immune to Ghost |
 | Igglybuff | 5 | 14% | C | answer to Sidney (Route 116), Roxanne; immune to Ghost |
 | Burmy | 5 | 10% | C | immune to Ground |
 | Mareep | 5 | 6% | B | long-term: Archie (Route 106), Rival (Route 110); paralysis; has a Mega |
@@ -222,7 +222,7 @@ Opens in **Split 1**. 15 families in all, one encounter for the whole place. Mor
 | Burmy | 6 | 20% | - | C | immune to Ground |
 | Cacnea | 6 | 10% | - | B | answer to Rival (Petalburg Coast) |
 | Petilil | 7 | 10% | 29% | B | long-term: Archie (Seafloor); Leech Seed |
-| Deerling | 6 | 10% | - | B | long-term: Archie (Route 106), Winona; immune to Ghost; Leech Seed |
+| Deerling | 6 | 10% | - | B | long-term: Archie (Route 106), Wattson; immune to Ghost; Leech Seed |
 | Sewaddle | 7 | 10% | 29% | B | answer to Sidney (Route 116), Roxanne |
 | Chikorita | 7 | 10% | 29% | A | long-term: Archie (Route 106), Rival (Route 110) |
 | Snivy | 7 | 5% | 14% | A | long-term: Glacia (Frostveil); Leech Seed |
@@ -293,7 +293,7 @@ Opens in **Split 2**. 10 families in all, one encounter for the whole place.
 | Klink | 14 | 12% | - | A | long-term: Maxie (Mt Chimney), Glacia (Frostveil); immune to Poison |
 | Ferroseed | 14 | 9% | - | A | long-term: Rival (Route 110), Wally (Mauville); immune to Poison |
 | Chingling | 15 | 7% | 54% | C | team filler, type coverage |
-| Elgyem | 15 | 6% | 46% | A | long-term: Glacia (Frostveil), Rival (Route 119) |
+| Elgyem | 15 | 6% | 46% | A | long-term: Wally (Mauville), Glacia (Frostveil) |
 | Mawile | 14 | 6% | - | B | long-term: Glacia (Frostveil); Intimidate; immune to Ghost; has a Mega |
 | Klefki | 13 | 5% | - | B | answer to Roxanne; immune to Dragon/Poison |
 
@@ -311,7 +311,7 @@ Opens in **Split 2**. 10 families in all, one encounter for the whole place.
 | Paras | 11 | 17% | - | D | team filler, type coverage |
 | Venipede | 12 | 15% | 38% | B | answer to Archie (Route 106) |
 | Dustox | 11 | 12% | - | D | immune to Ground |
-| Foongus | 12 | 10% | 25% | C | long-term: Rival (Route 119), Juan; Leech Seed |
+| Foongus | 12 | 10% | 25% | C | long-term: Wattson, Rival (Route 119); Leech Seed |
 | Spinarak | 11 | 8% | - | C | answer to Sidney (Route 116), Brawly & Phoebe; Intimidate (50% of them); priority |
 | Karrablast | 12 | 6% | 15% | A | long-term: Rival (Route 110), Wally (Mauville) |
 | Shelmet | 12 | 5% | 12% | B | long-term: Rival (Route 110), Wally (Mauville) |
@@ -337,7 +337,7 @@ Opens in **Split 2**. 16 families in all, one encounter for the whole place. Mor
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Swellow | 57 | 20% | - | C | immune to Ghost/Ground |
-| Jigglypuff | 58 | 20% | - | C | immune to Ghost |
+| Jigglypuff | 58 | 20% | - | C | long-term: Wally (Victory Road), Glacia (League); immune to Ghost |
 | Altaria | 57 | 10% | - | B | answer to Winona; immune to Ground; has a Mega |
 | Noctowl | 59 | 10% | 34% | B | immune to Ghost/Ground |
 | Machoke | 57 | 10% | - | A | answer to Rival (Route 119), Maxie (Magma Hideout); priority |
@@ -355,7 +355,7 @@ Opens in **Split 2**. 16 families in all, one encounter for the whole place. Mor
 | Wailord | 57 | 60% | - | C | answer to Rival (Route 119), Winona, Maxie (Magma Hideout) |
 | Seadra | 58 | 30% | - | A | answer to Winona, Tate & Liza |
 | Dragalge | 59 | 5% | 56% | B | team filler, type coverage |
-| Dewgong | 59 | 4% | 44% | C | long-term: Drake (Dragontide) |
+| Dewgong | 59 | 4% | 44% | C | long-term: Drake (Dragontide), Glacia (League) |
 | Blastoise | 57 | 1% | - | A | answer to Winona; Rapid Spin; has a Mega |
 
 Best: **Machop**. Most underrated: **Swablu**. Weakest: **Seel**.
@@ -374,7 +374,7 @@ Opens in **Split 2**. 9 families in all, one encounter for the whole place.
 | Karrablast | 13 | 12% | - | A | long-term: Rival (Route 110), Wally (Mauville) |
 | Shelmet | 13 | 12% | - | B | long-term: Rival (Route 110), Wally (Mauville) |
 | Chingling | 15 | 10% | 100% | C | team filler, type coverage |
-| Litleo | 14 | 8% | - | A | long-term: Rival (Route 110), Wattson; immune to Ghost; burns |
+| Litleo | 14 | 8% | - | A | answer to Brawly & Phoebe; immune to Ghost; burns |
 | Purrloin | 13 | 5% | - | B | answer to Sidney (Route 116); immune to Psychic; Fake Out |
 | Pawniard | 13 | 5% | - | B | long-term: Wattson, Glacia (Frostveil); immune to Poison/Psychic |
 
@@ -391,15 +391,15 @@ Opens in **Split 2**. 10 families in all, one encounter for the whole place.
 | Budew | 12 | 20% | - | B | long-term: Juan |
 | Bellsprout | 12 | 20% | - | B | long-term: Rival (Route 110), Wattson |
 | Exeggcute | 12 | 15% | - | B | long-term: Rival (Route 110), Rival (Route 119) |
-| Foongus | 13 | 15% | 54% | C | long-term: Rival (Route 119), Juan; Leech Seed |
+| Foongus | 13 | 15% | 54% | C | long-term: Wattson, Rival (Route 119); Leech Seed |
 | Ferroseed | 12 | 10% | - | A | long-term: Rival (Route 110), Wally (Mauville); immune to Poison |
-| Maractus | 13 | 8% | 29% | C | answer to Roxanne, Archie (Route 106); Leech Seed |
+| Maractus | 13 | 8% | 29% | C | answer to Sidney (Route 116), Roxanne, Archie (Route 106); Leech Seed; priority |
 | Carnivine | 13 | 5% | 18% | B | team filler, type coverage |
 | Treecko | 12 | 3% | - | A | long-term: Juan, Archie (Seafloor); has a Mega |
 | Turtwig | 12 | 2% | - | A | answer to Roxanne, Archie (Route 106), Brawly & Phoebe |
 | Bulbasaur | 12 | 2% | - | A | answer to Archie (Route 106); has a Mega |
 
-Best: **Turtwig**. Most underrated: **Budew**. Weakest: **Foongus**.
+Best: **Turtwig**. Most underrated: **Maractus**. Weakest: **Foongus**.
 
 ## Rusturf Tunnel
 
@@ -444,7 +444,7 @@ Opens in **Split 3**. 16 families in all, one encounter for the whole place. Mor
 | Wingull | 22 | 12% | - | C | long-term: Maxie (Mt Chimney); immune to Ground |
 | Natu | 22 | 10% | - | B | immune to Ground |
 | Emolga | 23 | 8% | 27% | B | answer to Archie (Route 106), Rival (Route 110); immune to Ground; paralysis |
-| Vullaby | 23 | 7% | 23% | B | long-term: Tate & Liza; immune to Ground/Psychic |
+| Vullaby | 23 | 7% | 23% | B | long-term: Glacia (Frostveil), Winona; immune to Ground/Psychic |
 | Rufflet | 23 | 6% | 20% | A | answer to Wally (Mauville), Wattson; immune to Ghost/Ground |
 | Hawlucha | 23 | 5% | 17% | B | answer to Archie (Route 106); immune to Ground |
 | Skarmory | 23 | 4% | 13% | B | answer to Brawly & Phoebe, Wally (Mauville); immune to Ground/Poison |
@@ -457,7 +457,7 @@ Opens in **Split 3**. 16 families in all, one encounter for the whole place. Mor
 | Pelipper | 59 | 30% | 88% | C | immune to Ground |
 | Mantine | 57 | 5% | - | C | answer to Rival (Route 119), Maxie (Magma Hideout); immune to Ground |
 | Qwilfish | 59 | 4% | 12% | B | team filler, type coverage |
-| Corsola | 57 | 1% | - | C | long-term: Archie (Seafloor) |
+| Corsola | 57 | 1% | - | C | long-term: Archie (Seafloor), Glacia (League) |
 
 Best: **Rufflet**. Most underrated: **Emolga**. Weakest: **Corsola**.
 
@@ -475,9 +475,9 @@ Opens in **Split 3**. 11 families in all, one encounter for the whole place.
 | Nosepass | 20 | 12% | - | B | answer to Rival (Route 110) |
 | Snorunt | 21 | 10% | 20% | B | answer to Wattson; has a Mega |
 | Mawile | 21 | 8% | 16% | B | long-term: Glacia (Frostveil); Intimidate; immune to Ghost; has a Mega |
-| Carbink | 21 | 6% | 12% | C | long-term: Flannery; immune to Dragon; Stealth Rock |
+| Carbink | 21 | 6% | 12% | C | long-term: Flannery, Sidney (League); immune to Dragon; Stealth Rock |
 | Shuckle | 20 | 5% | - | C | team filler, type coverage |
-| Cryogonal | 21 | 3% | 6% | C | answer to Wattson; priority |
+| Cryogonal | 21 | 3% | 6% | C | answer to Archie (Route 106), Wattson; priority |
 | Druddigon | 21 | 2% | 4% | B | answer to Archie (Route 106), Brawly & Phoebe, Rival (Route 110) |
 
 **Rock Smash - Granite Cave B2F** (Split 3, your table, unchanged)
@@ -487,7 +487,7 @@ Opens in **Split 3**. 11 families in all, one encounter for the whole place.
 | Geodude | 5-20 | 70% | 14% | B | answer to Wally (Mauville); immune to Electric |
 | Nosepass | 10-20 | 30% | 86% | B | answer to Rival (Route 110) |
 
-Best: **Druddigon**. Most underrated: **Druddigon**. Weakest: **Cryogonal**.
+Best: **Druddigon**. Most underrated: **Druddigon**. Weakest: **Shuckle**.
 
 ## Granite Cave Stevens Room
 
@@ -498,19 +498,19 @@ Opens in **Split 3**. 12 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Geodude | 20-21 | 18% | - | B | answer to Wally (Mauville); immune to Electric |
-| Tyrunt | 20-21 | 15% | - | A | answer to Rival (Route 110), Wally (Mauville), Wattson; Stealth Rock |
+| Nosepass | 20-21 | 15% | - | B | answer to Rival (Route 110) |
 | Onix | 20-21 | 13% | - | B | long-term: Maxie (Mt Chimney), Glacia (Frostveil); immune to Electric; has a Mega |
-| Amaura | 20-21 | 12% | - | B | answer to Rival (Route 110); Stealth Rock |
+| Bronzor | 20-21 | 12% | - | B | answer to Archie (Route 106), Wally (Mauville); immune to Poison |
 | Aron | 20-22 | 11% | 37% | B | immune to Poison; has a Mega |
 | Magnemite | 20-22 | 9% | 30% | A | answer to Archie (Route 106), Rival (Route 110), Wally (Mauville); immune to Poison; paralysis |
-| Anorith | 21 | 6% | - | B | answer to Rival (Route 110), Wally (Mauville) |
-| Lileep | 21 | 6% | - | B | answer to Rival (Route 110) |
-| Shieldon | 21-22 | 4% | 13% | B | answer to Archie (Route 106), Wally (Mauville); immune to Poison |
-| Cranidos | 21-22 | 3% | 10% | B | answer to Rival (Route 110) |
+| Mawile | 21 | 6% | - | B | long-term: Glacia (Frostveil); Intimidate; immune to Ghost; has a Mega |
+| Carbink | 21 | 6% | - | C | long-term: Flannery, Sidney (League); immune to Dragon; Stealth Rock |
+| Pawniard | 21-22 | 4% | 13% | B | answer to Wattson; immune to Poison/Psychic |
+| Klink | 21-22 | 3% | 10% | A | long-term: Maxie (Mt Chimney), Glacia (Frostveil); immune to Poison |
 | Ferroseed | 21-22 | 2% | 7% | A | answer to Rival (Route 110), Wally (Mauville); immune to Poison |
 | Beldum | 22 | 1% | 3% | S | answer to Wattson; immune to Poison; has a Mega |
 
-Best: **Beldum**. Most underrated: **Amaura**. Weakest: **Aron**.
+Best: **Beldum**. Most underrated: **Nosepass**. Weakest: **Carbink**.
 
 ## Hollowbrook
 
@@ -541,7 +541,7 @@ Opens in **Split 3**. 7 families in all, one encounter for the whole place. More
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Seel | 23-25 | 60% | C | long-term: Drake (Dragontide) |
+| Seel | 23-25 | 60% | C | long-term: Drake (Dragontide), Glacia (League) |
 | Spheal | 23-25 | 40% | A | answer to Wattson |
 
 **Surf - Route 106** (Split 6)
@@ -551,8 +551,8 @@ Opens in **Split 3**. 7 families in all, one encounter for the whole place. More
 | Tentacruel | 57 | 60% | - | B | answer to Rival (Route 119), Maxie (Magma Hideout) |
 | Pelipper | 59 | 30% | 88% | C | immune to Ground |
 | Luvdisc | 57 | 5% | - | D | priority |
-| Corsola | 59 | 4% | 12% | C | long-term: Archie (Seafloor) |
-| Lapras | 57 | 1% | - | A | long-term: Drake (Dragontide) |
+| Corsola | 59 | 4% | 12% | C | long-term: Archie (Seafloor), Glacia (League) |
+| Lapras | 57 | 1% | - | A | long-term: Drake (Dragontide), Glacia (League) |
 
 Best: **Lapras**. Most underrated: **Tentacool**. Weakest: **Luvdisc**.
 
@@ -593,7 +593,7 @@ Opens in **Split 4**. 17 families in all, one encounter for the whole place. Mor
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Skitty | 36 | 20% | - | B | immune to Ghost; Fake Out |
+| Skitty | 36 | 20% | - | B | long-term: Champion Garett; immune to Ghost; Fake Out |
 | Cottonee | 37 | 20% | - | B | immune to Ghost; Leech Seed |
 | Yanma | 37-39 | 15% | - | A | long-term: Juan; immune to Ground |
 | Buneary | 38 | 10% | - | B | answer to Rival (Route 110), Wattson, Glacia (Frostveil); immune to Ghost; has a Mega |
@@ -658,7 +658,7 @@ Opens in **Split 4**. 6 families in all, one encounter for the whole place. More
 |---|---|---|---|---|---|
 | Floatzel | 57 | 60% | - | B | answer to Winona, Maxie (Magma Hideout) |
 | Staryu | 58 | 30% | - | A | answer to Winona, Maxie (Magma Hideout); Rapid Spin |
-| Corsola | 59 | 5% | 56% | C | long-term: Archie (Seafloor) |
+| Corsola | 59 | 5% | 56% | C | long-term: Archie (Seafloor), Glacia (League) |
 | Luvdisc | 59 | 4% | 44% | D | priority |
 | Blastoise | 57 | 1% | - | A | answer to Winona; Rapid Spin; has a Mega |
 
@@ -689,8 +689,8 @@ Opens in **Split 4**. 18 families in all, one encounter for the whole place. Mor
 | Plusle | 36 | 5% | 25% | D | answer to Glacia (Frostveil); paralysis |
 | Minun | 36 | 5% | 25% | D | paralysis |
 | Elekid | 34 | 4% | - | S | answer to Rival (Route 110), Wattson, Glacia (Frostveil) |
-| Voltorb | 35 | 4% | - | C | long-term: Archie (Seafloor); paralysis |
-| Mime Jr. | 34-35 | 2% | - | B | long-term: Tate & Liza; immune to Dragon |
+| Voltorb | 35 | 4% | - | C | long-term: Archie (Seafloor), Champion Garett; paralysis |
+| Mime Jr. | 34-35 | 2% | - | B | long-term: Tate & Liza, Sidney (League); immune to Dragon |
 
 **Surf - Route 110** (Split 6)
 
@@ -721,7 +721,7 @@ Opens in **Split 4**. 22 families in all, one encounter for the whole place. Mor
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Graveler | 36 | 60% | - | B | answer to Wally (Mauville), Glacia (Frostveil); immune to Electric |
-| Crustle | 38 | 30% | 88% | B | answer to Rival (Route 110), Wally (Mauville) |
+| Crustle | 38 | 30% | 88% | B | answer to Rival (Route 110), Wally (Mauville), Maxie (Mt Chimney) |
 | Nosepass | 36 | 5% | - | B | answer to Rival (Route 110), Glacia (Frostveil), Flannery; immune to Poison |
 | Bonsly | 38 | 4% | 12% | D | priority |
 | Shuckle | 36 | 1% | - | C | team filler, type coverage |
@@ -733,12 +733,12 @@ Opens in **Split 4**. 22 families in all, one encounter for the whole place. Mor
 | Cacturne | 56 | 20% | - | B | answer to Tate & Liza; immune to Psychic |
 | Hippowdon | 57 | 20% | - | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Electric |
 | Claydol | 56 | 10% | - | A | immune to Electric; Rapid Spin |
-| Drapion | 58 | 10% | 34% | B | answer to Tate & Liza; immune to Psychic |
-| Maractus | 58 | 10% | 34% | C | Leech Seed |
+| Gligar | 58 | 10% | 34% | B | answer to Winona; immune to Electric/Ground |
+| Maractus | 58 | 10% | 34% | C | answer to Tate & Liza; Leech Seed; priority |
 | Flygon | 57 | 10% | - | A | answer to Tate & Liza; immune to Electric |
-| Krookodile | 58 | 5% | 17% | A | answer to Rival (Route 119), Winona, Tate & Liza; Intimidate (50% of them); immune to Electric/Psychic |
+| Krookodile | 58 | 5% | 17% | A | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); Intimidate (50% of them); immune to Electric/Psychic |
 | Helioptile | 57 | 5% | - | B | answer to Tate & Liza; immune to Ghost; paralysis |
-| Sigilyph | 56 | 4% | - | B | long-term: Drake (Dragontide), Juan; immune to Ground; Tailwind |
+| Sigilyph | 56 | 4% | - | B | answer to Winona; immune to Ground; Tailwind |
 | Darmanitan | 58 | 4% | 14% | B | answer to Tate & Liza; burns |
 | Gabite | 56-57 | 2% | - | S | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Electric; has a Mega |
 
@@ -749,7 +749,7 @@ Opens in **Split 4**. 22 families in all, one encounter for the whole place. Mor
 | Whiscash | 57 | 60% | - | C | immune to Electric |
 | Basculin | 59 | 30% | 88% | B | answer to Winona, Maxie (Magma Hideout); priority |
 | Quagsire | 57 | 5% | - | D | answer to Maxie (Magma Hideout); immune to Electric |
-| Stunfisk | 59 | 4% | 12% | C | immune to Electric; paralysis |
+| Stunfisk | 59 | 4% | 12% | C | long-term: Wally (Victory Road); immune to Electric; paralysis |
 | Feebas | 57 | 1% | - | A | answer to Winona, Tate & Liza |
 
 Best: **Gible**. Most underrated: **Hippopotas**. Weakest: **Bonsly**.
@@ -773,14 +773,15 @@ Opens in **Split 4**. 18 families in all, one encounter for the whole place. Mor
 | Diggersby | 35 | 20% | - | C | answer to Glacia (Frostveil); immune to Electric/Ghost |
 | Ledian | 36 | 20% | - | C | immune to Ground; priority |
 | Aipom | 37 | 10% | 34% | B | long-term: Winona, Tate & Liza; immune to Ghost |
-| Herdier | 36 | 10% | - | A | answer to Rival (Route 110), Wally (Mauville), Maxie (Mt Chimney); Intimidate (50% of them); immune to Ghost |
+| Herdier | 36 | 10% | - | A | answer to Rival (Route 110), Wally (Mauville), Wattson; Intimidate (50% of them); immune to Ghost |
 | Togetic | 35 | 10% | - | A | answer to Wattson; immune to Ground |
 | Illumise | 37 | 10% | 34% | D | paralysis |
 | Kirlia | 35 | 5% | - | A | answer to Rival (Route 110), Wally (Mauville), Wattson; has a Mega |
 | Miltank | 37 | 5% | 17% | B | answer to Maxie (Mt Chimney), Glacia (Frostveil); immune to Ghost |
 | Vivillon | 35 | 4% | - | C | immune to Ground |
 | Volbeat | 37 | 4% | 14% | D | paralysis |
-| Chansey | 35-36 | 2% | - | A | immune to Ghost |
+| Luxio | 35 | 1% | - | A | answer to Rival (Route 110), Wattson, Glacia (Frostveil); Fake Out; paralysis |
+| Luxray | 36 | 1% | - | A | answer to Rival (Route 110), Wattson, Glacia (Frostveil); Fake Out; paralysis |
 
 **Surf - Route 117** (Split 6)
 
@@ -792,7 +793,7 @@ Opens in **Split 4**. 18 families in all, one encounter for the whole place. Mor
 | Masquerain | 59 | 4% | 12% | C | answer to Rival (Route 119); Intimidate; immune to Ground |
 | Quagsire | 57 | 1% | - | D | answer to Maxie (Magma Hideout); immune to Electric |
 
-Best: **Ralts**. Most underrated: **Psyduck**. Weakest: **Volbeat**.
+Best: **Lillipup**. Most underrated: **Psyduck**. Weakest: **Volbeat**.
 
 ## Route 118
 
@@ -820,7 +821,7 @@ Opens in **Split 4**. 17 families in all, one encounter for the whole place. Mor
 | Zebstrika | 58 | 5% | 21% | B | answer to Rival (Route 119); paralysis |
 | Linoone | 58 | 4% | 17% | D | immune to Ghost; strong priority |
 | Kangaskhan | 57 | 4% | - | B | answer to Tate & Liza; immune to Ghost; has a Mega |
-| Eevee | 56-57 | 2% | - | A | answer to Winona, Tate & Liza; immune to Dragon/Psychic |
+| Minccino | 56-57 | 2% | - | B | answer to Tate & Liza; immune to Ghost |
 
 **Surf - Route 118** (Split 6)
 
@@ -853,7 +854,7 @@ Opens in **Split 4**. 5 families in all, one encounter for the whole place. More
 | Octillery | 57 | 60% | - | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout) |
 | Alomomola | 59 | 30% | 88% | C | answer to Maxie (Magma Hideout); priority |
 | Clamperl | 57 | 5% | - | B | long-term: Drake (Dragontide) |
-| Relicanth | 59 | 4% | 12% | C | long-term: Archie (Seafloor) |
+| Relicanth | 59 | 4% | 12% | C | long-term: Archie (Seafloor), Champion Garett |
 | Seadra | 57 | 1% | - | A | answer to Winona, Tate & Liza |
 
 Best: **Horsea**. Most underrated: **Remoraid**. Weakest: **Relicanth**.
@@ -870,15 +871,15 @@ Opens in **Split 5**. 11 families in all, one encounter for the whole place.
 | Weezing | 46 | 20% | - | B | answer to Glacia (Frostveil) |
 | Muk | 45 | 10% | - | B | answer to Glacia (Frostveil), Rival (Route 119); priority |
 | Magmar | 47 | 10% | 40% | A | answer to Glacia (Frostveil) |
-| Heatmor | 45 | 10% | - | C | answer to Glacia (Frostveil) |
+| Heatmor | 45 | 10% | - | C | answer to Glacia (Frostveil); priority |
 | Pansear | 47 | 10% | 40% | B | answer to Glacia (Frostveil); burns |
-| Darmanitan | 47 | 5% | 20% | B | answer to Glacia (Frostveil); burns |
+| Darmanitan | 47 | 5% | 20% | B | answer to Glacia (Frostveil), Flannery; burns |
 | Torkoal | 46 | 5% | - | C | answer to Maxie (Mt Chimney); Rapid Spin |
 | Growlithe | 45 | 4% | - | S | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); Intimidate |
 | Vulpix | 46 | 4% | - | S | answer to Glacia (Frostveil); burns |
 | Blaziken | 45-46 | 2% | - | A | answer to Glacia (Frostveil), Flannery; has a Mega |
 
-Best: **Growlithe**. Most underrated: **Slugma**. Weakest: **Torkoal**.
+Best: **Growlithe**. Most underrated: **Darumaka**. Weakest: **Torkoal**.
 
 ## Frostveil Cavern
 
@@ -889,10 +890,10 @@ Opens in **Split 5**. 9 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Swinub | 46 | 25% | - | S | answer to Glacia (Frostveil), Flannery, Winona; immune to Electric |
-| Cubchoo | 47 | 25% | - | B | answer to Glacia (Frostveil), Rival (Route 119), Winona; priority |
+| Cubchoo | 47 | 25% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); priority |
 | Smoochum | 46-48 | 14% | 40% | C | answer to Glacia (Frostveil) |
 | Bergmite | 47-48 | 11% | 4% | C | answer to Winona; Rapid Spin; priority |
-| Vanillite | 46 | 10% | - | B | long-term: Drake (Dragontide); priority |
+| Vanillite | 46 | 10% | - | B | answer to Rival (Route 119); priority |
 | Snover | 48 | 10% | 40% | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); has a Mega |
 | Sneasel | 47-48 | 5% | 16% | B | answer to Winona; immune to Psychic |
 
@@ -900,10 +901,10 @@ Opens in **Split 5**. 9 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Cubchoo | 47-48 | 25% | - | B | answer to Glacia (Frostveil), Rival (Route 119), Winona; priority |
+| Cubchoo | 47-48 | 25% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); priority |
 | Swinub | 48 | 20% | - | S | answer to Glacia (Frostveil), Flannery, Winona; immune to Electric |
 | Smoochum | 47-48 | 14% | - | C | answer to Glacia (Frostveil) |
-| Vanillite | 49 | 10% | 40% | B | long-term: Drake (Dragontide); priority |
+| Vanillite | 49 | 10% | 40% | B | answer to Rival (Route 119); priority |
 | Bergmite | 47 | 10% | - | C | answer to Winona; Rapid Spin; priority |
 | Snover | 49 | 10% | 40% | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); has a Mega |
 | Sneasel | 47-49 | 9% | 16% | B | answer to Winona; immune to Psychic |
@@ -916,14 +917,14 @@ Opens in **Split 5**. 9 families in all, one encounter for the whole place.
 | Bergmite | 48 | 20% | - | C | answer to Winona; Rapid Spin; priority |
 | Snover | 49 | 20% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); has a Mega |
 | Sneasel | 48-50 | 19% | 40% | B | answer to Winona; immune to Psychic |
-| Cubchoo | 48 | 10% | - | B | answer to Glacia (Frostveil), Rival (Route 119), Winona; priority |
-| Vanillite | 49 | 10% | - | B | long-term: Drake (Dragontide); priority |
+| Cubchoo | 48 | 10% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); priority |
+| Vanillite | 49 | 10% | - | B | answer to Rival (Route 119); priority |
 | Smoochum | 50 | 10% | 40% | C | answer to Glacia (Frostveil) |
 | Swinub | 49 | 5% | - | S | answer to Glacia (Frostveil), Flannery, Winona; immune to Electric |
 | Cryogonal | 49-50 | 5% | 16% | C | answer to Winona; Rapid Spin; priority |
 | Delibird | 50 | 1% | 4% | D | immune to Ground |
 
-Best: **Swinub**. Most underrated: **Snover**. Weakest: **Delibird**.
+Best: **Swinub**. Most underrated: **Cubchoo**. Weakest: **Delibird**.
 
 ## Jagged Pass
 
@@ -935,7 +936,7 @@ Opens in **Split 5**. 11 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Machoke | 47 | 20% | - | A | answer to Maxie (Mt Chimney), Glacia (Frostveil), Flannery; priority |
 | Rhydon | 48 | 20% | - | A | answer to Maxie (Mt Chimney), Glacia (Frostveil), Flannery; immune to Electric |
-| Drapion | 47 | 10% | - | B | answer to Glacia (Frostveil); immune to Psychic |
+| Torkoal | 47 | 10% | - | C | answer to Maxie (Mt Chimney); Rapid Spin |
 | Camerupt | 49 | 10% | 34% | B | answer to Glacia (Frostveil), Flannery; immune to Electric; has a Mega |
 | Dugtrio | 47 | 10% | - | C | immune to Electric |
 | Grumpig | 49 | 10% | 34% | B | answer to Glacia (Frostveil) |
@@ -957,7 +958,7 @@ Opens in **Split 5**. 30 families in all, one encounter for the whole place. Mor
 |---|---|---|---|---|
 | Whiscash | 46 | 60% | C | answer to Maxie (Mt Chimney); immune to Electric |
 | Quagsire | 48 | 20% | D | answer to Maxie (Mt Chimney); immune to Electric |
-| Relicanth | 46 | 20% | C | long-term: Archie (Seafloor) |
+| Relicanth | 46 | 20% | C | long-term: Archie (Seafloor), Champion Garett |
 
 **Grass / cave - Meteor Falls 1F 1R** (Split 5)
 
@@ -966,10 +967,10 @@ Opens in **Split 5**. 30 families in all, one encounter for the whole place. Mor
 | Golbat | 46 | 20% | - | B | answer to Winona; immune to Ground |
 | Solrock | 47 | 20% | - | C | answer to Glacia (Frostveil); burns |
 | Lunatone | 46 | 10% | - | C | answer to Glacia (Frostveil), Winona |
-| Clefairy | 48 | 10% | 43% | B | long-term: Tate & Liza; immune to Ghost |
+| Clefairy | 48 | 10% | 43% | B | long-term: Tate & Liza, Glacia (League); immune to Ghost |
 | Claydol | 46 | 10% | - | A | immune to Electric; Rapid Spin |
 | Elgyem | 47 | 10% | - | A | answer to Glacia (Frostveil), Rival (Route 119), Winona; Trick Room |
-| Sigilyph | 48 | 8% | 35% | B | long-term: Drake (Dragontide), Juan; immune to Ground; Tailwind |
+| Sigilyph | 48 | 8% | 35% | B | answer to Glacia (Frostveil), Winona; immune to Ground; Tailwind |
 | Munna | 48 | 5% | 22% | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Flannery; Trick Room |
 | Carbink | 47 | 5% | - | C | answer to Flannery; immune to Dragon; Stealth Rock |
 | Shelgon | 46-47 | 2% | - | S | answer to Glacia (Frostveil), Flannery, Rival (Route 119); Intimidate; immune to Ground; has a Mega |
@@ -990,20 +991,20 @@ Opens in **Split 5**. 30 families in all, one encounter for the whole place. Mor
 |---|---|---|---|---|
 | Whiscash | 80 | 60% | C | immune to Electric |
 | Seaking | 82 | 20% | C | priority |
-| Dragonair | 80 | 20% | S | answer to Drake (Dragontide), Juan; immune to Ground; paralysis; strong priority |
+| Dragonair | 80 | 20% | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 
 **Grass / cave - Meteor Falls B1F 2R** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Crobat | 81 | 20% | - | B | immune to Ground |
-| Druddigon | 82 | 20% | - | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Druddigon | 82 | 20% | - | B | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
 | Noivern | 81 | 10% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
 | Haxorus | 82 | 10% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
 | Solrock | 83 | 10% | 40% | C | burns |
-| Carbink | 83 | 10% | 40% | C | immune to Dragon; Stealth Rock |
+| Carbink | 83 | 10% | 40% | C | answer to Sidney (League); immune to Dragon; Stealth Rock |
 | Shelgon | 81-82 | 8% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
-| Aerodactyl | 83 | 5% | 20% | A | answer to Drake (Dragontide), Archie (Seafloor); immune to Ground; has a Mega |
+| Beheeyem | 83 | 5% | 20% | A | answer to Drake (Dragontide), Wally (Victory Road), Glacia (League); Trick Room |
 | Lunatone | 82 | 5% | - | C | team filler, type coverage |
 | Zweilous | 81 | 1% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Psychic; priority |
 | Sliggoo | 82 | 1% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
@@ -1014,12 +1015,12 @@ Opens in **Split 5**. 30 families in all, one encounter for the whole place. Mor
 |---|---|---|---|---|---|
 | Crobat | 80 | 20% | - | B | immune to Ground |
 | Solrock | 81 | 20% | - | C | burns |
-| Aerodactyl | 80 | 10% | - | A | answer to Drake (Dragontide), Archie (Seafloor); immune to Ground; has a Mega |
-| Clefairy | 82 | 10% | 34% | B | immune to Ghost |
-| Beheeyem | 80 | 10% | - | A | answer to Drake (Dragontide); Trick Room |
-| Druddigon | 82 | 10% | 34% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Swoobat | 80 | 10% | - | B | immune to Ground; Trick Room |
+| Clefairy | 82 | 10% | 34% | B | answer to Glacia (League); immune to Ghost |
+| Beheeyem | 80 | 10% | - | A | answer to Drake (Dragontide), Wally (Victory Road), Glacia (League); Trick Room |
+| Druddigon | 82 | 10% | 34% | B | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
 | Noivern | 80 | 5% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
-| Carbink | 82 | 5% | 17% | C | immune to Dragon; Stealth Rock |
+| Carbink | 82 | 5% | 17% | C | answer to Sidney (League); immune to Dragon; Stealth Rock |
 | Sigilyph | 82 | 4% | 14% | B | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
 | Shelgon | 81 | 4% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
 | Lunatone | 80 | 1% | - | C | team filler, type coverage |
@@ -1030,10 +1031,10 @@ Opens in **Split 5**. 30 families in all, one encounter for the whole place. Mor
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Whiscash | 80 | 60% | - | C | immune to Electric |
-| Feebas | 81 | 30% | - | A | answer to Drake (Dragontide) |
-| Relicanth | 82 | 5% | 56% | C | answer to Archie (Seafloor) |
+| Feebas | 81 | 30% | - | A | answer to Drake (Dragontide), Glacia (League) |
+| Relicanth | 82 | 5% | 56% | C | answer to Archie (Seafloor), Champion Garett |
 | Crobat | 82 | 4% | 44% | B | immune to Ground |
-| Dragonair | 80 | 1% | - | S | answer to Drake (Dragontide), Juan; immune to Ground; paralysis; strong priority |
+| Dragonair | 80 | 1% | - | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 
 **Grass / cave - Meteor Falls Stevens Cave** (Postgame)
 
@@ -1047,7 +1048,7 @@ Opens in **Split 5**. 30 families in all, one encounter for the whole place. Mor
 | Klinklang | 94 | 10% | 34% | A | immune to Poison |
 | Mawile | 94 | 5% | 17% | B | Intimidate; immune to Ghost; has a Mega |
 | Skarmory | 93 | 5% | - | B | immune to Ground/Poison |
-| Aerodactyl | 94 | 4% | 14% | A | immune to Ground; has a Mega |
+| Solrock | 94 | 4% | 14% | C | burns |
 | Lunatone | 93 | 4% | - | C | team filler, type coverage |
 | Metang | 92-93 | 2% | - | S | immune to Poison; has a Mega |
 
@@ -1088,7 +1089,7 @@ Opens in **Split 5**. 10 families in all, one encounter for the whole place.
 | Dunsparce | 47 | 10% | 40% | C | long-term: Tate & Liza; immune to Ghost |
 | Torkoal | 46 | 10% | - | C | answer to Maxie (Mt Chimney); Rapid Spin |
 | Klang | 45 | 10% | - | A | answer to Maxie (Mt Chimney), Glacia (Frostveil), Winona; immune to Poison |
-| Heatmor | 47 | 10% | 40% | C | answer to Glacia (Frostveil) |
+| Heatmor | 47 | 10% | 40% | C | answer to Glacia (Frostveil); priority |
 | Durant | 45-46 | 8% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119); immune to Poison |
 | Excadrill | 47 | 5% | 20% | B | answer to Winona; immune to Electric/Poison; Stealth Rock; Rapid Spin |
 | Pawniard | 46 | 5% | - | B | answer to Glacia (Frostveil); immune to Poison/Psychic; priority |
@@ -1128,11 +1129,11 @@ Opens in **Split 5**. 20 families in all, one encounter for the whole place. Mor
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Crustle | 45 | 60% | - | B | long-term: Tate & Liza, Archie (Seafloor); Sticky Web |
+| Crustle | 45 | 60% | - | B | answer to Maxie (Mt Chimney); Sticky Web |
 | Graveler | 47 | 30% | 88% | B | answer to Glacia (Frostveil); immune to Electric |
 | Bonsly | 45 | 5% | - | D | priority |
 | Boldore | 47 | 4% | 12% | B | answer to Rival (Route 119); Stealth Rock |
-| Kabuto | 45 | 1% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Rival (Route 119) |
+| Onix | 45 | 1% | - | B | answer to Maxie (Mt Chimney), Glacia (Frostveil), Flannery; immune to Electric/Poison; has a Mega |
 
 **Surf - Route 114** (Split 6)
 
@@ -1144,7 +1145,7 @@ Opens in **Split 5**. 20 families in all, one encounter for the whole place. Mor
 | Golduck | 59 | 4% | 44% | B | answer to Maxie (Magma Hideout) |
 | Greninja | 57 | 1% | - | A | answer to Tate & Liza; immune to Psychic |
 
-Best: **Poliwag**. Most underrated: **Kabuto**. Weakest: **Bonsly**.
+Best: **Poliwag**. Most underrated: **Onix**. Weakest: **Bonsly**.
 
 ## Abandoned Ship
 
@@ -1187,9 +1188,9 @@ Opens in **Split 6**. 15 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Meditite | 56 | 20% | - | A | answer to Rival (Route 119), Winona, Tate & Liza; has a Mega |
-| Woobat | 57 | 20% | - | B | immune to Ground; Trick Room |
+| Woobat | 57 | 20% | - | B | answer to Winona; immune to Ground; Trick Room |
 | Throh | 59-60 | 14% | 71% | B | answer to Rival (Route 119), Maxie (Magma Hideout) |
-| Sawk | 56-60 | 14% | 29% | B | answer to Maxie (Magma Hideout), Tate & Liza; priority |
+| Sawk | 56-60 | 14% | 29% | B | answer to Winona, Maxie (Magma Hideout), Tate & Liza; priority |
 | Buneary | 58 | 10% | - | B | answer to Rival (Route 119), Tate & Liza; immune to Ghost; has a Mega |
 | Tyrogue | 59 | 10% | - | C | long-term: Archie (Seafloor); Fake Out; Rapid Spin |
 | Riolu | 57 | 6% | - | A | answer to Winona, Tate & Liza; immune to Poison; strong priority; has a Mega |
@@ -1209,7 +1210,7 @@ Best: **Gible**. Most underrated: **Throh**. Weakest: **Wingull**.
 
 ## Mirage Tower
 
-Opens in **Split 6**. 16 families in all, one encounter for the whole place.
+Opens in **Split 6**. 13 families in all, one encounter for the whole place.
 
 **Grass / cave - Mirage Tower 1F, Mirage Tower 2F** (Split 6)
 
@@ -1218,15 +1219,15 @@ Opens in **Split 6**. 16 families in all, one encounter for the whole place.
 | Claydol | 57 | 20% | - | A | immune to Electric; Rapid Spin |
 | Crustle | 58 | 20% | - | B | answer to Tate & Liza; Sticky Web |
 | Cofagrigus | 57 | 10% | - | B | answer to Tate & Liza; immune to Fighting/Normal; burns; priority |
-| Golurk | 59 | 10% | 34% | B | answer to Rival (Route 119), Tate & Liza; immune to Electric/Fighting/Normal; Stealth Rock |
+| Golurk | 59 | 10% | 34% | B | answer to Rival (Route 119), Winona, Tate & Liza; immune to Electric/Fighting/Normal; Stealth Rock |
 | Flygon | 57 | 10% | - | A | answer to Tate & Liza; immune to Electric |
 | Bronzong | 59 | 10% | 34% | B | answer to Winona; immune to Poison |
 | Sandslash | 59 | 5% | 17% | C | immune to Electric; Rapid Spin |
 | Hippowdon | 58 | 5% | - | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Electric |
-| Cradily | 57 | 4% | - | B | answer to Rival (Route 119) |
-| Armaldo | 59 | 4% | 14% | B | answer to Tate & Liza |
-| Archeops | 57 | 1% | - | A | answer to Rival (Route 119), Winona, Tate & Liza; immune to Ground; Stealth Rock |
-| Aerodactyl | 58 | 1% | - | A | answer to Winona; immune to Ground; has a Mega |
+| Sigilyph | 57 | 4% | - | B | answer to Winona; immune to Ground; Tailwind |
+| Darmanitan | 59 | 4% | 14% | B | answer to Tate & Liza; burns |
+| Gabite | 57 | 1% | - | S | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Electric; has a Mega |
+| Volcarona | 58 | 1% | - | S | answer to Winona, Tate & Liza; Sticky Web |
 
 **Grass / cave - Mirage Tower 3F, Mirage Tower 4F** (Split 6)
 
@@ -1234,18 +1235,18 @@ Opens in **Split 6**. 16 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Claydol | 58 | 20% | - | A | immune to Electric; Rapid Spin |
 | Cofagrigus | 59 | 20% | - | B | answer to Tate & Liza; immune to Fighting/Normal; burns; priority |
-| Golurk | 58 | 10% | - | B | answer to Rival (Route 119), Tate & Liza; immune to Electric/Fighting/Normal; Stealth Rock |
+| Golurk | 58 | 10% | - | B | answer to Rival (Route 119), Winona, Tate & Liza; immune to Electric/Fighting/Normal; Stealth Rock |
 | Crustle | 60 | 10% | 34% | B | answer to Tate & Liza; Sticky Web |
-| Omastar | 60 | 10% | 34% | B | answer to Winona |
-| Kabutops | 59 | 10% | - | B | answer to Rival (Route 119) |
-| Cradily | 58 | 5% | - | B | answer to Rival (Route 119) |
-| Armaldo | 60 | 5% | 17% | B | answer to Tate & Liza |
-| Bastiodon | 58 | 4% | - | B | immune to Poison |
-| Rampardos | 60 | 4% | 14% | B | answer to Tate & Liza |
-| Archeops | 58 | 1% | - | A | answer to Rival (Route 119), Winona, Tate & Liza; immune to Ground; Stealth Rock |
-| Aerodactyl | 59 | 1% | - | A | answer to Winona; immune to Ground; has a Mega |
+| Bronzong | 60 | 10% | 34% | B | answer to Winona; immune to Poison |
+| Flygon | 59 | 10% | - | A | answer to Tate & Liza; immune to Electric |
+| Krookodile | 58 | 5% | - | A | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); Intimidate (50% of them); immune to Electric/Psychic |
+| Darmanitan | 60 | 5% | 17% | B | answer to Tate & Liza; burns |
+| Sigilyph | 58 | 4% | - | B | answer to Winona; immune to Ground; Tailwind |
+| Hippowdon | 60 | 4% | 14% | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Electric |
+| Gabite | 58 | 1% | - | S | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Electric; has a Mega |
+| Volcarona | 59 | 1% | - | S | answer to Winona, Tate & Liza; Sticky Web |
 
-Best: **Archen**. Most underrated: **Hippopotas**. Weakest: **Sandshrew**.
+Best: **Gible**. Most underrated: **Hippopotas**. Weakest: **Sandshrew**.
 
 ## New Mauville
 
@@ -1255,7 +1256,7 @@ Opens in **Split 6**. 11 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Electrode | 57 | 20% | - | C | long-term: Archie (Seafloor); paralysis |
+| Electrode | 57 | 20% | - | C | long-term: Archie (Seafloor), Champion Garett; paralysis |
 | Magneton | 58 | 20% | - | A | answer to Winona, Tate & Liza; immune to Poison; paralysis |
 | Klinklang | 57 | 10% | - | A | answer to Winona; immune to Poison |
 | Ditto | 59 | 10% | 34% | D | immune to Ghost |
@@ -1265,7 +1266,7 @@ Opens in **Split 6**. 11 families in all, one encounter for the whole place.
 | Beheeyem | 59 | 5% | 17% | A | answer to Rival (Route 119), Winona; Trick Room |
 | Galvantula | 57 | 4% | - | B | answer to Rival (Route 119); Sticky Web |
 | Porygon | 59 | 4% | 14% | A | answer to Winona, Tate & Liza; immune to Ghost |
-| Rotom | 57-58 | 2% | - | A | immune to Fighting/Normal; paralysis |
+| Rotom | 57-58 | 2% | - | A | long-term: Champion Garett; immune to Fighting/Normal; paralysis |
 
 Best: **Elekid**. Most underrated: **Joltik**. Weakest: **Ditto**.
 
@@ -1286,7 +1287,7 @@ Opens in **Split 6**. 7 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Tentacruel | 57 | 60% | - | B | answer to Rival (Route 119), Maxie (Magma Hideout) |
-| Walrein | 58 | 30% | - | A | long-term: Drake (Dragontide) |
+| Walrein | 58 | 30% | - | A | long-term: Drake (Dragontide), Glacia (League) |
 | Mantine | 59 | 5% | 56% | C | answer to Rival (Route 119), Maxie (Magma Hideout); immune to Ground |
 | Pelipper | 59 | 4% | 44% | C | immune to Ground |
 | Qwilfish | 57 | 1% | - | B | team filler, type coverage |
@@ -1327,7 +1328,7 @@ Opens in **Split 6**. 5 families in all, one encounter for the whole place.
 |---|---|---|---|---|
 | Dragalge | 57 | 60% | B | team filler, type coverage |
 | Jellicent | 59 | 20% | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Fighting/Normal; priority |
-| Relicanth | 57 | 20% | C | long-term: Archie (Seafloor) |
+| Relicanth | 57 | 20% | C | long-term: Archie (Seafloor), Champion Garett |
 
 **Surf - Route 108** (Split 6)
 
@@ -1335,7 +1336,7 @@ Opens in **Split 6**. 5 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Jellicent | 57 | 60% | - | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); immune to Fighting/Normal; priority |
 | Lumineon | 59 | 30% | 88% | B | team filler, type coverage |
-| Relicanth | 57 | 5% | - | C | long-term: Archie (Seafloor) |
+| Relicanth | 57 | 5% | - | C | long-term: Archie (Seafloor), Champion Garett |
 | Dragalge | 59 | 4% | 12% | B | team filler, type coverage |
 | Feebas | 57 | 1% | - | A | answer to Winona, Tate & Liza |
 
@@ -1366,7 +1367,7 @@ Opens in **Split 6**. 18 families in all, one encounter for the whole place.
 | Aipom | 59 | 5% | 22% | B | answer to Winona, Tate & Liza; immune to Ghost |
 | Galvantula | 58 | 5% | - | B | answer to Rival (Route 119); Sticky Web |
 | Kecleon | 59 | 4% | 17% | C | answer to Tate & Liza; immune to Ghost; Fake Out; priority |
-| Scolipede | 59 | 4% | 17% | B | answer to Rival (Route 119); Sticky Web |
+| Scolipede | 59 | 4% | 17% | B | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); Sticky Web |
 | Sceptile | 57-58 | 2% | - | A | long-term: Juan, Archie (Seafloor); has a Mega |
 
 **Surf - Route 119** (Split 6)
@@ -1379,7 +1380,7 @@ Opens in **Split 6**. 18 families in all, one encounter for the whole place.
 | Masquerain | 59 | 4% | 12% | C | answer to Rival (Route 119); Intimidate; immune to Ground |
 | Feraligatr | 57 | 1% | - | A | answer to Rival (Route 119), Winona, Maxie (Magma Hideout); Intimidate (50% of them) |
 
-Best: **Totodile**. Most underrated: **Tangela**. Weakest: **Paras**.
+Best: **Totodile**. Most underrated: **Venipede**. Weakest: **Paras**.
 
 ## Hollowbrook Cemetery
 
@@ -1390,22 +1391,22 @@ Opens in **Split 7**. 6 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Litwick | 67-70 | 30% | 71% | A | immune to Fighting/Normal; burns; priority |
-| Haunter | 66-69 | 24% | - | A | immune to Fighting/Normal; has a Mega |
+| Haunter | 66-69 | 24% | - | A | answer to Champion Garett; immune to Fighting/Normal; has a Mega |
 | Honedge | 66-69 | 20% | - | A | immune to Fighting/Normal/Poison; priority |
 | Dusclops | 67-68 | 15% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Fighting/Normal |
-| Rotom | 68-70 | 9% | 29% | A | immune to Fighting/Normal; paralysis |
-| Spiritomb | 66-67 | 2% | - | A | answer to Tate & Liza; immune to Fighting/Normal/Psychic |
+| Rotom | 68-70 | 9% | 29% | A | answer to Champion Garett; immune to Fighting/Normal; paralysis |
+| Spiritomb | 66-67 | 2% | - | A | answer to Tate & Liza, Wally (Victory Road), Phoebe (League); immune to Fighting/Normal/Psychic |
 
 **Grass / cave - Hollowbrook Cemetery Crypt** (Split 7, your table, unchanged)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Litwick | 68-69 | 30% | - | A | immune to Fighting/Normal; burns; priority |
-| Haunter | 68-69 | 24% | - | A | immune to Fighting/Normal; has a Mega |
+| Haunter | 68-69 | 24% | - | A | answer to Champion Garett; immune to Fighting/Normal; has a Mega |
 | Honedge | 70 | 20% | 80% | A | immune to Fighting/Normal/Poison; priority |
 | Dusclops | 68-69 | 15% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Fighting/Normal |
-| Rotom | 68-70 | 9% | 16% | A | immune to Fighting/Normal; paralysis |
-| Spiritomb | 69-70 | 2% | 4% | A | answer to Tate & Liza; immune to Fighting/Normal/Psychic |
+| Rotom | 68-70 | 9% | 16% | A | answer to Champion Garett; immune to Fighting/Normal; paralysis |
+| Spiritomb | 69-70 | 2% | 4% | A | answer to Tate & Liza, Wally (Victory Road), Phoebe (League); immune to Fighting/Normal/Psychic |
 
 Best: **Duskull**. Most underrated: **Spiritomb**. Weakest: **Rotom**.
 
@@ -1417,19 +1418,19 @@ Opens in **Split 7**. 7 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Tentacruel | 63 | 60% | B | answer to Maxie (Magma Hideout) |
-| Shellder | 65 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Staryu | 63 | 20% | A | answer to Maxie (Magma Hideout); Rapid Spin |
+| Tentacruel | 63 | 60% | B | answer to Maxie (Magma Hideout), Glacia (League) |
+| Shellder | 65 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
+| Staryu | 63 | 20% | A | answer to Maxie (Magma Hideout), Wally (Victory Road); Rapid Spin |
 
 **Surf - Lilycove City** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Octillery | 63 | 60% | - | B | answer to Maxie (Magma Hideout), Drake (Dragontide) |
-| Staryu | 64 | 30% | - | A | answer to Maxie (Magma Hideout); Rapid Spin |
-| Mantine | 65 | 5% | 56% | C | answer to Maxie (Magma Hideout); immune to Ground |
+| Octillery | 63 | 60% | - | B | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League) |
+| Staryu | 64 | 30% | - | A | answer to Maxie (Magma Hideout), Wally (Victory Road); Rapid Spin |
+| Mantine | 65 | 5% | 56% | C | answer to Maxie (Magma Hideout), Glacia (League); immune to Ground |
 | Pelipper | 65 | 4% | 44% | C | immune to Ground |
-| Lapras | 63 | 1% | - | A | answer to Drake (Dragontide) |
+| Lapras | 63 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
 Best: **Staryu**. Most underrated: **Remoraid**. Weakest: **Wingull**.
 
@@ -1441,16 +1442,16 @@ Opens in **Split 7**. 17 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Magcargo | 67 | 20% | - | B | burns |
-| Torkoal | 68 | 20% | - | C | Rapid Spin |
-| Graveler | 67 | 10% | - | B | immune to Electric |
+| Magcargo | 67 | 20% | - | B | answer to Wally (Victory Road), Glacia (League); burns |
+| Torkoal | 68 | 20% | - | C | answer to Glacia (League); Rapid Spin |
+| Graveler | 67 | 10% | - | B | answer to Sidney (League); immune to Electric |
 | Weezing | 69 | 10% | 34% | B | team filler, type coverage |
-| Magmar | 67 | 10% | - | A | answer to Tate & Liza |
+| Magmar | 67 | 10% | - | A | answer to Tate & Liza, Glacia (League) |
 | Rhydon | 69 | 10% | 34% | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric |
 | Onix | 67 | 5% | - | B | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric/Poison; has a Mega |
-| Houndoom | 69 | 5% | 17% | B | immune to Psychic; has a Mega |
-| Camerupt | 69 | 4% | 14% | B | immune to Electric; has a Mega |
-| Darmanitan | 68 | 4% | - | B | answer to Tate & Liza, Juan; burns |
+| Houndoom | 69 | 5% | 17% | B | answer to Wally (Victory Road), Phoebe (League); immune to Psychic; has a Mega |
+| Camerupt | 69 | 4% | 14% | B | answer to Wally (Victory Road), Glacia (League); immune to Electric; has a Mega |
+| Darmanitan | 68 | 4% | - | B | answer to Tate & Liza, Juan, Wally (Victory Road); burns |
 | Charizard | 67 | 1% | - | A | answer to Maxie (Magma Hideout); immune to Ground; has a Mega |
 | Volcarona | 68 | 1% | - | S | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); Sticky Web |
 
@@ -1458,16 +1459,16 @@ Opens in **Split 7**. 17 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Heatmor | 68 | 20% | - | C | team filler, type coverage |
-| Torkoal | 69 | 20% | - | C | Rapid Spin |
+| Heatmor | 68 | 20% | - | C | answer to Tate & Liza, Wally (Victory Road); priority |
+| Torkoal | 69 | 20% | - | C | answer to Glacia (League); Rapid Spin |
 | Rhydon | 68 | 10% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric |
-| Excadrill | 70 | 10% | 40% | B | immune to Electric/Poison; Stealth Rock; Rapid Spin |
-| Darmanitan | 68 | 10% | - | B | answer to Tate & Liza, Juan; burns |
-| Rapidash | 70 | 10% | 40% | A | team filler, type coverage |
-| Houndoom | 68 | 5% | - | B | immune to Psychic; has a Mega |
-| Magmar | 70 | 5% | 20% | A | answer to Tate & Liza |
-| Carbink | 68 | 4% | - | C | immune to Dragon; Stealth Rock |
-| Growlithe | 69 | 4% | - | S | answer to Tate & Liza, Drake (Dragontide); Intimidate; strong priority |
+| Excadrill | 70 | 10% | 40% | B | answer to Wally (Victory Road); immune to Electric/Poison; Stealth Rock; Rapid Spin |
+| Darmanitan | 68 | 10% | - | B | answer to Tate & Liza, Juan, Wally (Victory Road); burns |
+| Rapidash | 70 | 10% | 40% | A | answer to Wally (Victory Road) |
+| Houndoom | 68 | 5% | - | B | answer to Wally (Victory Road), Phoebe (League); immune to Psychic; has a Mega |
+| Magmar | 70 | 5% | 20% | A | answer to Tate & Liza, Glacia (League) |
+| Carbink | 68 | 4% | - | C | answer to Sidney (League); immune to Dragon; Stealth Rock |
+| Growlithe | 69 | 4% | - | S | answer to Tate & Liza, Drake (Dragontide), Glacia (League); Intimidate; strong priority |
 | Charizard | 68 | 1% | - | A | answer to Maxie (Magma Hideout); immune to Ground; has a Mega |
 | Volcarona | 69 | 1% | - | S | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); Sticky Web |
 
@@ -1488,11 +1489,11 @@ Opens in **Split 7**. 12 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Murkrow | 61 | 21% | - | A | answer to Tate & Liza, Archie (Seafloor); immune to Ground/Psychic |
-| Tympole | 60 | 20% | - | A | answer to Maxie (Magma Hideout); immune to Electric; priority |
-| Joltik | 62-63 | 14% | - | B | answer to Juan; Sticky Web |
-| Slowpoke | 63 | 10% | - | B | answer to Maxie (Magma Hideout); has a Mega |
-| Trubbish | 64 | 10% | 71% | B | team filler, type coverage |
+| Murkrow | 61 | 21% | - | A | answer to Tate & Liza, Archie (Seafloor), Wally (Victory Road); immune to Ground/Psychic |
+| Tympole | 60 | 20% | - | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Wally (Victory Road); immune to Electric; priority |
+| Joltik | 62-63 | 14% | - | B | answer to Juan, Champion Garett; Sticky Web |
+| Slowpoke | 63 | 10% | - | B | answer to Maxie (Magma Hideout), Wally (Victory Road), Glacia (League); has a Mega |
+| Trubbish | 64 | 10% | 71% | B | answer to Juan |
 | Shinx | 60 | 10% | - | A | answer to Tate & Liza, Juan, Archie (Seafloor); Fake Out; paralysis |
 | Goomy | 60-61 | 6% | - | S | answer to Tate & Liza, Drake (Dragontide), Juan |
 | Yanma | 62 | 5% | - | A | answer to Juan; immune to Ground |
@@ -1502,9 +1503,9 @@ Opens in **Split 7**. 12 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Slowpoke | 60-63 | 64% | - | B | answer to Maxie (Magma Hideout); has a Mega |
-| Tympole | 61-64 | 31% | 100% | A | answer to Maxie (Magma Hideout); immune to Electric; priority |
-| Stunfisk | 62 | 5% | - | C | immune to Electric; paralysis |
+| Slowpoke | 60-63 | 64% | - | B | answer to Maxie (Magma Hideout), Wally (Victory Road), Glacia (League); has a Mega |
+| Tympole | 61-64 | 31% | 100% | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Wally (Victory Road); immune to Electric; priority |
+| Stunfisk | 62 | 5% | - | C | answer to Wally (Victory Road); immune to Electric; paralysis |
 
 Best: **Goomy**. Most underrated: **Slowpoke**. Weakest: **Barboach**.
 
@@ -1516,9 +1517,9 @@ Opens in **Split 7**. 6 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Corsola | 69 | 60% | C | answer to Archie (Seafloor) |
+| Corsola | 69 | 60% | C | answer to Archie (Seafloor), Glacia (League) |
 | Clawitzer | 71 | 20% | A | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); priority |
-| Barbaracle | 69 | 20% | B | team filler, type coverage |
+| Barbaracle | 69 | 20% | B | answer to Glacia (League) |
 
 **Surf - Mossdeep City** (Split 7)
 
@@ -1526,15 +1527,15 @@ Opens in **Split 7**. 6 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Wailord | 69 | 60% | - | C | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide) |
 | Clawitzer | 70 | 30% | - | A | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); priority |
-| Corsola | 71 | 5% | 56% | C | answer to Archie (Seafloor) |
-| Mantine | 71 | 4% | 44% | C | answer to Maxie (Magma Hideout); immune to Ground |
-| Lapras | 69 | 1% | - | A | answer to Drake (Dragontide) |
+| Corsola | 71 | 5% | 56% | C | answer to Archie (Seafloor), Glacia (League) |
+| Mantine | 71 | 4% | 44% | C | answer to Maxie (Magma Hideout), Glacia (League); immune to Ground |
+| Lapras | 69 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
 Best: **Clauncher**. Most underrated: **Wailmer**. Weakest: **Corsola**.
 
 ## Mt Pyre
 
-Opens in **Split 7**. 33 families in all, one encounter for the whole place.
+Opens in **Split 7**. 32 families in all, one encounter for the whole place.
 
 **Grass / cave - Mt Pyre 1F, Mt Pyre 2F, Mt Pyre 3F** (Split 7)
 
@@ -1542,59 +1543,59 @@ Opens in **Split 7**. 33 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Banette | 64 | 20% | - | B | immune to Fighting/Normal; burns; paralysis; has a Mega |
 | Dusclops | 65 | 20% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Fighting/Normal |
-| Cofagrigus | 64 | 10% | - | B | answer to Tate & Liza; immune to Fighting/Normal; burns; priority |
-| Haunter | 66 | 10% | 34% | A | immune to Fighting/Normal; has a Mega |
+| Cofagrigus | 64 | 10% | - | B | answer to Tate & Liza, Champion Garett; immune to Fighting/Normal; burns; priority |
+| Haunter | 66 | 10% | 34% | A | answer to Champion Garett; immune to Fighting/Normal; has a Mega |
 | Lampent | 64 | 10% | - | A | immune to Fighting/Normal; burns; priority |
 | Hypno | 66 | 10% | 34% | B | team filler, type coverage |
 | Drifblim | 66 | 5% | 17% | B | immune to Fighting/Ground/Normal |
 | Phantump | 65 | 5% | - | B | answer to Tate & Liza, Drake (Dragontide), Juan; immune to Fighting/Normal; burns; Leech Seed |
 | Gourgeist | 66 | 4% | 14% | B | answer to Juan; immune to Fighting/Normal; burns; priority |
 | Doublade | 65 | 4% | - | A | immune to Fighting/Normal/Poison; priority |
-| Rotom | 64-65 | 2% | - | A | immune to Fighting/Normal; paralysis |
+| Rotom | 64-65 | 2% | - | A | answer to Champion Garett; immune to Fighting/Normal; paralysis |
 
 **Grass / cave - Mt Pyre 4F, Mt Pyre 5F, Mt Pyre 6F** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Dusclops | 65 | 20% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Fighting/Normal |
-| Sableye | 66 | 20% | - | B | answer to Tate & Liza; immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
-| Golurk | 65 | 10% | - | B | answer to Tate & Liza, Drake (Dragontide); immune to Electric/Fighting/Normal; Stealth Rock |
+| Sableye | 66 | 20% | - | B | answer to Tate & Liza, Wally (Victory Road); immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
+| Golurk | 65 | 10% | - | B | answer to Tate & Liza, Drake (Dragontide), Wally (Victory Road); immune to Electric/Fighting/Normal; Stealth Rock |
 | Misdreavus | 67 | 10% | 34% | B | answer to Drake (Dragontide); immune to Fighting/Normal; priority |
-| Haunter | 65 | 10% | - | A | immune to Fighting/Normal; has a Mega |
-| Cofagrigus | 67 | 10% | 34% | B | answer to Tate & Liza; immune to Fighting/Normal; burns; priority |
+| Haunter | 65 | 10% | - | A | answer to Champion Garett; immune to Fighting/Normal; has a Mega |
+| Cofagrigus | 67 | 10% | 34% | B | answer to Tate & Liza, Champion Garett; immune to Fighting/Normal; burns; priority |
 | Doublade | 67 | 5% | 17% | A | immune to Fighting/Normal/Poison; priority |
-| Absol | 66 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide); immune to Psychic; has a Mega |
+| Absol | 66 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide), Phoebe (League); immune to Psychic; has a Mega |
 | Lampent | 67 | 4% | 14% | A | immune to Fighting/Normal; burns; priority |
-| Zoroark | 66 | 4% | - | A | answer to Tate & Liza; immune to Psychic |
-| Rotom | 65-66 | 2% | - | A | immune to Fighting/Normal; paralysis |
+| Zoroark | 66 | 4% | - | A | answer to Tate & Liza, Phoebe (League); immune to Psychic |
+| Rotom | 65-66 | 2% | - | A | answer to Champion Garett; immune to Fighting/Normal; paralysis |
 
 **Grass / cave - Mt Pyre Exterior** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Murkrow | 64 | 20% | - | A | answer to Tate & Liza, Archie (Seafloor); immune to Ground/Psychic |
-| Vulpix | 65 | 20% | - | S | answer to Tate & Liza; burns |
-| Skuntank | 64 | 10% | - | B | answer to Tate & Liza; immune to Psychic |
+| Murkrow | 64 | 20% | - | A | answer to Tate & Liza, Archie (Seafloor), Wally (Victory Road); immune to Ground/Psychic |
+| Vulpix | 65 | 20% | - | S | answer to Tate & Liza, Wally (Victory Road), Glacia (League); burns |
+| Skuntank | 64 | 10% | - | B | answer to Tate & Liza, Wally (Victory Road); immune to Psychic |
 | Noctowl | 66 | 10% | 34% | B | immune to Ghost/Ground |
-| Espurr | 64 | 10% | - | C | Fake Out; Trick Room |
+| Espurr | 64 | 10% | - | C | answer to Champion Garett; Fake Out; Trick Room |
 | Granbull | 66 | 10% | 34% | C | answer to Drake (Dragontide), Archie (Seafloor); Intimidate; immune to Dragon |
-| Houndoom | 66 | 5% | 17% | B | immune to Psychic; has a Mega |
+| Houndoom | 66 | 5% | 17% | B | answer to Wally (Victory Road), Phoebe (League); immune to Psychic; has a Mega |
 | Chimecho | 65 | 5% | - | C | team filler, type coverage |
 | Misdreavus | 66 | 4% | 14% | B | answer to Drake (Dragontide); immune to Fighting/Normal; priority |
-| Absol | 65 | 4% | - | A | answer to Tate & Liza, Drake (Dragontide); immune to Psychic; has a Mega |
-| Eevee | 64-65 | 2% | - | A | answer to Tate & Liza, Drake (Dragontide), Juan; immune to Dragon/Psychic; paralysis |
+| Absol | 65 | 4% | - | A | answer to Tate & Liza, Drake (Dragontide), Phoebe (League); immune to Psychic; has a Mega |
+| Lampent | 64-65 | 2% | - | A | immune to Fighting/Normal; burns; priority |
 
 **Grass / cave - Mt Pyre Summit** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Chimecho | 66 | 20% | - | C | team filler, type coverage |
-| Sableye | 67 | 20% | - | B | answer to Tate & Liza; immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
+| Sableye | 67 | 20% | - | B | answer to Tate & Liza, Wally (Victory Road); immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
 | Xatu | 66 | 10% | - | B | immune to Ground |
-| Gothitelle | 68 | 10% | 34% | A | Trick Room |
-| Munna | 66 | 10% | - | B | Trick Room |
-| Reuniclus | 68 | 10% | 34% | A | answer to Tate & Liza; Trick Room |
-| Absol | 66 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide); immune to Psychic; has a Mega |
+| Gothitelle | 68 | 10% | 34% | A | answer to Glacia (League); Trick Room |
+| Munna | 66 | 10% | - | B | answer to Wally (Victory Road), Glacia (League), Champion Garett; Trick Room |
+| Reuniclus | 68 | 10% | 34% | A | answer to Tate & Liza, Champion Garett; Trick Room |
+| Absol | 66 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide), Phoebe (League); immune to Psychic; has a Mega |
 | Girafarig | 68 | 5% | 17% | B | answer to Tate & Liza, Juan; immune to Ghost |
 | Sigilyph | 68 | 4% | 14% | B | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
 | Gardevoir | 67 | 4% | - | A | answer to Tate & Liza, Drake (Dragontide), Juan; has a Mega |
@@ -1611,8 +1612,8 @@ Opens in **Split 7**. 18 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Seaking | 61 | 60% | C | priority |
-| Stunfisk | 63 | 20% | C | immune to Electric; paralysis |
-| Feebas | 61 | 20% | A | answer to Tate & Liza, Drake (Dragontide) |
+| Stunfisk | 63 | 20% | C | answer to Wally (Victory Road); immune to Electric; paralysis |
+| Feebas | 61 | 20% | A | answer to Tate & Liza, Drake (Dragontide), Glacia (League) |
 
 **Grass / cave - Route 120** (Split 7)
 
@@ -1620,13 +1621,13 @@ Opens in **Split 7**. 18 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Nuzleaf | 61 | 20% | - | B | answer to Tate & Liza, Juan; immune to Psychic; Fake Out |
 | Carnivine | 62 | 20% | - | B | team filler, type coverage |
-| Zoroark | 61 | 10% | - | A | answer to Tate & Liza; immune to Psychic |
+| Zoroark | 61 | 10% | - | A | answer to Tate & Liza, Phoebe (League); immune to Psychic |
 | Leavanny | 62 | 10% | - | B | answer to Tate & Liza, Juan; Sticky Web |
 | Scyther | 63 | 10% | 34% | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Poison; has a Mega |
 | Sawsbuck | 63 | 10% | 34% | B | answer to Tate & Liza, Juan, Archie (Seafloor); immune to Ghost; Leech Seed |
-| Absol | 61 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide); immune to Psychic; has a Mega |
+| Absol | 61 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide), Phoebe (League); immune to Psychic; has a Mega |
 | Roselia | 63 | 5% | 17% | B | answer to Juan |
-| Kecleon | 61 | 4% | - | C | answer to Tate & Liza; immune to Ghost; Fake Out; priority |
+| Kecleon | 61 | 4% | - | C | answer to Tate & Liza, Wally (Victory Road), Glacia (League); immune to Ghost; Fake Out; priority |
 | Unfezant | 63 | 4% | 14% | C | answer to Tate & Liza, Drake (Dragontide), Juan; immune to Ghost/Ground |
 | Venusaur | 61-62 | 2% | - | A | answer to Juan, Archie (Seafloor); has a Mega |
 
@@ -1636,7 +1637,7 @@ Opens in **Split 7**. 18 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Swanna | 61 | 60% | - | B | answer to Maxie (Magma Hideout); immune to Ground; Tailwind; priority |
 | Masquerain | 63 | 30% | 100% | C | Intimidate; immune to Ground |
-| Stunfisk | 61 | 5% | - | C | immune to Electric; paralysis |
+| Stunfisk | 61 | 5% | - | C | answer to Wally (Victory Road); immune to Electric; paralysis |
 | Sliggoo | 62 | 4% | - | S | answer to Tate & Liza, Drake (Dragontide), Juan |
 | Swampert | 61 | 1% | - | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Archie (Seafloor); immune to Electric; has a Mega |
 
@@ -1651,7 +1652,7 @@ Opens in **Split 7**. 18 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Kingler | 62 | 60% | B | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide) |
-| Slowbro | 64 | 20% | B | answer to Maxie (Magma Hideout); has a Mega |
+| Slowbro | 64 | 20% | B | answer to Maxie (Magma Hideout), Wally (Victory Road), Glacia (League); has a Mega |
 | Sharpedo | 62 | 20% | C | answer to Tate & Liza; immune to Psychic; has a Mega |
 
 **Grass / cave - Route 121** (Split 7)
@@ -1659,14 +1660,14 @@ Opens in **Split 7**. 18 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Hypno | 62 | 20% | - | B | team filler, type coverage |
-| Stantler | 63 | 20% | - | B | answer to Tate & Liza, Archie (Seafloor); Intimidate; immune to Ghost |
-| Purugly | 62 | 10% | - | B | answer to Tate & Liza; immune to Ghost; Fake Out; priority |
+| Stantler | 63 | 20% | - | B | answer to Tate & Liza, Archie (Seafloor), Wally (Victory Road); Intimidate; immune to Ghost |
+| Purugly | 62 | 10% | - | B | answer to Tate & Liza, Champion Garett; immune to Ghost; Fake Out; priority |
 | Banette | 63 | 10% | - | B | immune to Fighting/Normal; burns; paralysis; has a Mega |
-| Eevee | 64 | 10% | 34% | A | answer to Tate & Liza, Drake (Dragontide), Juan; immune to Dragon/Psychic; paralysis |
-| Reuniclus | 64 | 10% | 34% | A | answer to Tate & Liza; Trick Room |
-| Espurr | 62 | 5% | - | C | Fake Out; Trick Room |
-| Gothitelle | 64 | 5% | 17% | A | Trick Room |
-| Furfrou | 62 | 4% | - | C | answer to Tate & Liza; immune to Ghost |
+| Skitty | 64 | 10% | 34% | B | answer to Champion Garett; immune to Ghost; Fake Out |
+| Reuniclus | 64 | 10% | 34% | A | answer to Tate & Liza, Champion Garett; Trick Room |
+| Espurr | 62 | 5% | - | C | answer to Champion Garett; Fake Out; Trick Room |
+| Gothitelle | 64 | 5% | 17% | A | answer to Glacia (League); Trick Room |
+| Furfrou | 62 | 4% | - | C | answer to Tate & Liza, Champion Garett; immune to Ghost |
 | Linoone | 64 | 4% | 14% | D | immune to Ghost; strong priority |
 | Gardevoir | 62-63 | 2% | - | A | answer to Tate & Liza, Drake (Dragontide), Juan; has a Mega |
 
@@ -1675,12 +1676,12 @@ Opens in **Split 7**. 18 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Pelipper | 62 | 60% | - | C | immune to Ground |
-| Staryu | 63 | 30% | - | A | answer to Maxie (Magma Hideout); Rapid Spin |
-| Slowbro | 64 | 5% | 56% | B | answer to Maxie (Magma Hideout); has a Mega |
-| Crawdaunt | 64 | 4% | 44% | C | answer to Tate & Liza, Drake (Dragontide); immune to Psychic |
+| Staryu | 63 | 30% | - | A | answer to Maxie (Magma Hideout), Wally (Victory Road); Rapid Spin |
+| Slowbro | 64 | 5% | 56% | B | answer to Maxie (Magma Hideout), Wally (Victory Road), Glacia (League); has a Mega |
+| Crawdaunt | 64 | 4% | 44% | C | answer to Tate & Liza, Drake (Dragontide), Glacia (League); immune to Psychic |
 | Gyarados | 62 | 1% | - | A | answer to Maxie (Magma Hideout), Tate & Liza, Juan; Intimidate; immune to Ground; has a Mega |
 
-Best: **Eevee**. Most underrated: **Krabby**. Weakest: **Zigzagoon**.
+Best: **Ralts**. Most underrated: **Krabby**. Weakest: **Zigzagoon**.
 
 ## Route 122
 
@@ -1691,18 +1692,18 @@ Opens in **Split 7**. 7 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Lumineon | 64 | 60% | B | team filler, type coverage |
-| Jellicent | 66 | 20% | B | answer to Maxie (Magma Hideout), Drake (Dragontide); immune to Fighting/Normal; priority |
+| Jellicent | 66 | 20% | B | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League); immune to Fighting/Normal; priority |
 | Seaking | 64 | 20% | C | priority |
 
 **Surf - Route 122** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Jellicent | 64 | 60% | - | B | answer to Maxie (Magma Hideout), Drake (Dragontide); immune to Fighting/Normal; priority |
+| Jellicent | 64 | 60% | - | B | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League); immune to Fighting/Normal; priority |
 | Wailord | 66 | 30% | 88% | C | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide) |
 | Drifblim | 64 | 5% | - | B | immune to Fighting/Ground/Normal |
-| Relicanth | 66 | 4% | 12% | C | answer to Archie (Seafloor) |
-| Lapras | 64 | 1% | - | A | answer to Drake (Dragontide) |
+| Relicanth | 66 | 4% | 12% | C | answer to Archie (Seafloor), Champion Garett |
+| Lapras | 64 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
 Best: **Lapras**. Most underrated: **Frillish**. Weakest: **Goldeen**.
 
@@ -1714,7 +1715,7 @@ Opens in **Split 7**. 19 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Crawdaunt | 65 | 60% | C | answer to Tate & Liza, Drake (Dragontide); immune to Psychic |
+| Crawdaunt | 65 | 60% | C | answer to Tate & Liza, Drake (Dragontide), Glacia (League); immune to Psychic |
 | Whiscash | 67 | 20% | C | immune to Electric |
 | Gyarados | 65 | 20% | A | answer to Maxie (Magma Hideout), Tate & Liza, Juan; Intimidate; immune to Ground; has a Mega |
 
@@ -1725,12 +1726,12 @@ Opens in **Split 7**. 19 families in all, one encounter for the whole place.
 | Seviper | 65 | 20% | - | C | team filler, type coverage |
 | Zangoose | 66 | 20% | - | C | answer to Tate & Liza; immune to Ghost |
 | Breloom | 65 | 10% | - | A | team filler, type coverage |
-| Cacturne | 67 | 10% | 34% | B | answer to Tate & Liza; immune to Psychic |
+| Cacturne | 67 | 10% | 34% | B | answer to Tate & Liza, Sidney (League), Phoebe (League); immune to Psychic |
 | Roselia | 65 | 10% | - | B | answer to Juan |
 | Pancham | 67 | 10% | 34% | B | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); immune to Psychic |
 | Exeggcute | 65 | 5% | - | B | team filler, type coverage |
 | Heracross | 67 | 5% | 17% | B | answer to Tate & Liza, Drake (Dragontide), Juan; has a Mega |
-| Bouffalant | 67 | 4% | 14% | B | answer to Tate & Liza, Drake (Dragontide); immune to Ghost |
+| Bouffalant | 67 | 4% | 14% | B | answer to Tate & Liza, Drake (Dragontide), Wally (Victory Road); immune to Ghost |
 | Swellow | 66 | 4% | - | C | immune to Ghost/Ground |
 | Serperior | 65-66 | 2% | - | A | Leech Seed |
 
@@ -1738,7 +1739,7 @@ Opens in **Split 7**. 19 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Slowbro | 65 | 60% | - | B | answer to Maxie (Magma Hideout); has a Mega |
+| Slowbro | 65 | 60% | - | B | answer to Maxie (Magma Hideout), Wally (Victory Road), Glacia (League); has a Mega |
 | Golduck | 67 | 30% | 100% | B | answer to Maxie (Magma Hideout) |
 | Swanna | 65 | 5% | - | B | answer to Maxie (Magma Hideout); immune to Ground; Tailwind; priority |
 | Sliggoo | 66 | 4% | - | S | answer to Tate & Liza, Drake (Dragontide), Juan |
@@ -1755,48 +1756,48 @@ Opens in **Split 7**. 7 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Wailord | 69 | 60% | C | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide) |
-| Shellder | 71 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Shellder | 71 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
 | Seadra | 69 | 20% | A | answer to Tate & Liza |
 
 **Surf - Route 124** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Tentacruel | 69 | 60% | - | B | answer to Maxie (Magma Hideout) |
-| Walrein | 70 | 30% | - | A | answer to Drake (Dragontide) |
-| Shellder | 71 | 5% | 56% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Staryu | 71 | 4% | 44% | A | answer to Maxie (Magma Hideout); Rapid Spin |
+| Tentacruel | 69 | 60% | - | B | answer to Maxie (Magma Hideout), Glacia (League) |
+| Walrein | 70 | 30% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
+| Shellder | 71 | 5% | 56% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
+| Staryu | 71 | 4% | 44% | A | answer to Maxie (Magma Hideout), Wally (Victory Road); Rapid Spin |
 | Dragonair | 69 | 1% | - | S | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); immune to Ground; paralysis; strong priority |
 
 Best: **Dratini**. Most underrated: **Tentacool**. Weakest: **Wailmer**.
 
 ## Safari Zone
 
-Opens in **Split 7**. 70 families in all, one encounter for the whole place.
+Opens in **Split 7**. 69 families in all, one encounter for the whole place.
 
 **Good Rod - Safari Zone Southwest** (Split 7)
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Seaking | 62 | 60% | C | priority |
-| Politoed | 64 | 20% | A | answer to Maxie (Magma Hideout), Drake (Dragontide) |
+| Politoed | 64 | 20% | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League) |
 | Gyarados | 62 | 20% | A | answer to Maxie (Magma Hideout), Tate & Liza, Juan; Intimidate; immune to Ground; has a Mega |
 
 **Good Rod - Safari Zone Northwest** (Split 7)
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Politoed | 64 | 60% | A | answer to Maxie (Magma Hideout), Drake (Dragontide) |
-| Basculin | 66 | 20% | B | answer to Maxie (Magma Hideout); priority |
-| Feebas | 64 | 20% | A | answer to Tate & Liza, Drake (Dragontide) |
+| Politoed | 64 | 60% | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League) |
+| Basculin | 66 | 20% | B | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League); priority |
+| Feebas | 64 | 20% | A | answer to Tate & Liza, Drake (Dragontide), Glacia (League) |
 
 **Good Rod - Safari Zone Southeast** (Split 7)
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Octillery | 64 | 60% | B | answer to Maxie (Magma Hideout), Drake (Dragontide) |
+| Octillery | 64 | 60% | B | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League) |
 | Quagsire | 66 | 20% | D | answer to Maxie (Magma Hideout); immune to Electric |
-| Seismitoad | 64 | 20% | A | answer to Maxie (Magma Hideout); immune to Electric; priority |
+| Seismitoad | 64 | 20% | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Wally (Victory Road); immune to Electric; priority |
 
 **Grass / cave - Safari Zone South** (Split 7)
 
@@ -1804,15 +1805,15 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Girafarig | 62 | 20% | - | B | answer to Tate & Liza, Juan; immune to Ghost |
 | Dodrio | 63 | 20% | - | B | answer to Tate & Liza; immune to Ghost/Ground |
-| Tauros | 62 | 10% | - | A | answer to Tate & Liza; Intimidate; immune to Ghost |
-| Nidorina | 63 | 10% | - | B | immune to Electric |
-| Nidorino | 64 | 10% | 34% | A | answer to Tate & Liza, Juan; immune to Electric |
+| Tauros | 62 | 10% | - | A | answer to Tate & Liza, Wally (Victory Road), Sidney (League); Intimidate; immune to Ghost |
+| Nidorina | 63 | 10% | - | B | answer to Wally (Victory Road); immune to Electric |
+| Nidorino | 64 | 10% | 34% | A | answer to Tate & Liza, Juan, Wally (Victory Road); immune to Electric |
 | Persian | 64 | 10% | 34% | C | answer to Tate & Liza; immune to Ghost; Fake Out |
-| Miltank | 62 | 5% | - | B | answer to Tate & Liza; immune to Ghost |
+| Miltank | 62 | 5% | - | B | answer to Tate & Liza, Phoebe (League), Champion Garett; immune to Ghost |
 | Diggersby | 64 | 5% | 17% | C | answer to Tate & Liza, Drake (Dragontide); immune to Electric/Ghost |
-| Kangaskhan | 64 | 4% | 14% | B | answer to Tate & Liza, Drake (Dragontide); immune to Ghost; has a Mega |
+| Kangaskhan | 64 | 4% | 14% | B | answer to Tate & Liza, Drake (Dragontide), Glacia (League); immune to Ghost; has a Mega |
 | Pinsir | 63 | 4% | - | B | answer to Tate & Liza, Juan, Archie (Seafloor); has a Mega |
-| Chansey | 62-63 | 2% | - | A | immune to Ghost |
+| Lucario | 62-63 | 2% | - | A | answer to Tate & Liza, Wally (Victory Road); immune to Poison; strong priority; has a Mega |
 
 **Grass / cave - Safari Zone Southwest** (Split 7)
 
@@ -1821,14 +1822,14 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 | Rhydon | 62 | 20% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric |
 | Dodrio | 63 | 20% | - | B | answer to Tate & Liza; immune to Ghost/Ground |
 | Wobbuffet | 62 | 10% | - | C | team filler, type coverage |
-| Lickitung | 63 | 10% | - | B | answer to Tate & Liza, Drake (Dragontide); immune to Ghost |
+| Lickitung | 63 | 10% | - | B | answer to Tate & Liza, Drake (Dragontide), Wally (Victory Road); immune to Ghost |
 | Golduck | 64 | 10% | 34% | B | answer to Maxie (Magma Hideout) |
 | Xatu | 64 | 10% | 34% | B | immune to Ground |
-| Kangaskhan | 64 | 5% | 17% | B | answer to Tate & Liza, Drake (Dragontide); immune to Ghost; has a Mega |
-| Tauros | 63 | 5% | - | A | answer to Tate & Liza; Intimidate; immune to Ghost |
+| Kangaskhan | 64 | 5% | 17% | B | answer to Tate & Liza, Drake (Dragontide), Glacia (League); immune to Ghost; has a Mega |
+| Tauros | 63 | 5% | - | A | answer to Tate & Liza, Wally (Victory Road), Sidney (League); Intimidate; immune to Ghost |
 | Exeggcute | 64 | 4% | 14% | B | team filler, type coverage |
-| Eevee | 63 | 4% | - | A | answer to Tate & Liza, Drake (Dragontide), Juan; immune to Dragon/Psychic; paralysis |
-| Chansey | 62-63 | 2% | - | A | immune to Ghost |
+| Ursaring | 63 | 4% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Ghost |
+| Flygon | 62-63 | 2% | - | A | answer to Tate & Liza, Wally (Victory Road); immune to Electric |
 
 **Grass / cave - Safari Zone North** (Split 7)
 
@@ -1837,22 +1838,22 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 | Donphan | 64 | 20% | - | B | immune to Electric; Rapid Spin |
 | Xatu | 65 | 20% | - | B | immune to Ground |
 | Scyther | 64 | 10% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Poison; has a Mega |
-| Gligar | 66 | 10% | 34% | B | immune to Electric/Ground |
+| Gligar | 66 | 10% | 34% | B | answer to Drake (League); immune to Electric/Ground |
 | Rhydon | 64 | 10% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric |
 | Primeape | 66 | 10% | 34% | B | answer to Maxie (Magma Hideout), Tate & Liza, Juan |
 | Heracross | 64 | 5% | - | B | answer to Tate & Liza, Drake (Dragontide), Juan; has a Mega |
 | Dunsparce | 66 | 5% | 17% | C | answer to Tate & Liza; immune to Ghost |
 | Pancham | 66 | 4% | 14% | B | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); immune to Psychic |
-| Machoke | 65 | 4% | - | A | answer to Maxie (Magma Hideout), Archie (Seafloor); priority |
+| Machoke | 65 | 4% | - | A | answer to Maxie (Magma Hideout), Archie (Seafloor), Wally (Victory Road); priority |
 | Munchlax | 64-65 | 2% | - | A | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); immune to Ghost |
 
 **Grass / cave - Safari Zone Northwest** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Bouffalant | 64 | 20% | - | B | answer to Tate & Liza, Drake (Dragontide); immune to Ghost |
+| Bouffalant | 64 | 20% | - | B | answer to Tate & Liza, Drake (Dragontide), Wally (Victory Road); immune to Ghost |
 | Sawsbuck | 65 | 20% | - | B | answer to Tate & Liza, Juan, Archie (Seafloor); immune to Ghost; Leech Seed |
-| Rapidash | 64 | 10% | - | A | team filler, type coverage |
+| Rapidash | 64 | 10% | - | A | answer to Wally (Victory Road) |
 | Luxray | 66 | 10% | 34% | A | answer to Tate & Liza, Juan, Archie (Seafloor); Fake Out; paralysis |
 | Girafarig | 64 | 10% | - | B | answer to Tate & Liza, Juan; immune to Ghost |
 | Zangoose | 66 | 10% | 34% | C | answer to Tate & Liza; immune to Ghost |
@@ -1867,29 +1868,29 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Noctowl | 64 | 20% | - | B | immune to Ghost/Ground |
-| Aipom | 65 | 20% | - | B | answer to Tate & Liza; immune to Ghost; Fake Out |
-| Murkrow | 64 | 10% | - | A | answer to Tate & Liza, Archie (Seafloor); immune to Ground/Psychic |
+| Aipom | 65 | 20% | - | B | answer to Tate & Liza, Champion Garett; immune to Ghost; Fake Out |
+| Murkrow | 64 | 10% | - | A | answer to Tate & Liza, Archie (Seafloor), Wally (Victory Road); immune to Ground/Psychic |
 | Sunkern | 66 | 10% | 34% | D | team filler, type coverage |
 | Kricketune | 66 | 10% | 34% | D | team filler, type coverage |
-| Ampharos | 65 | 10% | - | B | answer to Archie (Seafloor); paralysis; has a Mega |
+| Ampharos | 65 | 10% | - | B | answer to Archie (Seafloor), Glacia (League), Champion Garett; paralysis; has a Mega |
 | Chatot | 64 | 5% | - | C | immune to Ghost/Ground |
-| Stantler | 66 | 5% | 17% | B | answer to Tate & Liza, Archie (Seafloor); Intimidate; immune to Ghost |
+| Stantler | 66 | 5% | 17% | B | answer to Tate & Liza, Archie (Seafloor), Wally (Victory Road); Intimidate; immune to Ghost |
 | Ariados | 66 | 4% | 14% | C | answer to Juan, Archie (Seafloor); Intimidate (50% of them); priority |
-| Gligar | 65 | 4% | - | B | immune to Electric/Ground |
-| Togetic | 64-65 | 2% | - | A | answer to Tate & Liza, Juan; immune to Ground |
+| Gligar | 65 | 4% | - | B | answer to Drake (League); immune to Electric/Ground |
+| Togetic | 64-65 | 2% | - | A | answer to Tate & Liza, Juan, Wally (Victory Road); immune to Ground |
 
 **Grass / cave - Safari Zone Northeast** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Forretress | 64 | 20% | - | C | answer to Archie (Seafloor); immune to Poison; Rapid Spin |
+| Forretress | 64 | 20% | - | C | answer to Archie (Seafloor), Sidney (League), Glacia (League); immune to Poison; Rapid Spin |
 | Noctowl | 65 | 20% | - | B | immune to Ghost/Ground |
 | Munchlax | 66 | 10% | 34% | A | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); immune to Ghost |
-| Houndoom | 65 | 10% | - | B | immune to Psychic; has a Mega |
-| Miltank | 64 | 10% | - | B | answer to Tate & Liza; immune to Ghost |
+| Houndoom | 65 | 10% | - | B | answer to Wally (Victory Road), Phoebe (League); immune to Psychic; has a Mega |
+| Miltank | 64 | 10% | - | B | answer to Tate & Liza, Phoebe (League), Champion Garett; immune to Ghost |
 | Girafarig | 66 | 10% | 34% | B | answer to Tate & Liza, Juan; immune to Ghost |
 | Ursaring | 64 | 5% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Ghost |
-| Murkrow | 66 | 5% | 17% | A | answer to Tate & Liza, Archie (Seafloor); immune to Ground/Psychic |
+| Murkrow | 66 | 5% | 17% | A | answer to Tate & Liza, Archie (Seafloor), Wally (Victory Road); immune to Ground/Psychic |
 | Shuckle | 66 | 4% | 14% | C | team filler, type coverage |
 | Smeargle | 65 | 4% | - | D | immune to Ghost |
 | Pupitar | 64-65 | 2% | - | S | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Psychic; has a Mega |
@@ -1898,20 +1899,20 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Graveler | 64 | 60% | - | B | immune to Electric |
+| Graveler | 64 | 60% | - | B | answer to Sidney (League); immune to Electric |
 | Sudowoodo | 66 | 30% | 88% | D | priority |
 | Shuckle | 64 | 5% | - | C | team filler, type coverage |
 | Boldore | 66 | 4% | 12% | B | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); Stealth Rock |
-| Aerodactyl | 64 | 1% | - | A | answer to Drake (Dragontide), Archie (Seafloor); immune to Ground; has a Mega |
+| Rhydon | 64 | 1% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric |
 
 **Rock Smash - Safari Zone Northeast** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Shuckle | 64 | 60% | - | C | team filler, type coverage |
-| Graveler | 66 | 30% | 88% | B | immune to Electric |
+| Graveler | 66 | 30% | 88% | B | answer to Sidney (League); immune to Electric |
 | Sudowoodo | 64 | 5% | - | D | priority |
-| Nosepass | 66 | 4% | 12% | B | immune to Poison; paralysis |
+| Nosepass | 66 | 4% | 12% | B | answer to Sidney (League), Glacia (League); immune to Poison; paralysis |
 | Pupitar | 64 | 1% | - | S | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Psychic; has a Mega |
 
 **Surf - Safari Zone Southwest** (Split 7)
@@ -1919,9 +1920,9 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Golduck | 62 | 60% | - | B | answer to Maxie (Magma Hideout) |
-| Azumarill | 63 | 30% | - | A | answer to Maxie (Magma Hideout), Archie (Seafloor); immune to Dragon |
-| Slowbro | 64 | 5% | 56% | B | answer to Maxie (Magma Hideout); has a Mega |
-| Politoed | 64 | 4% | 44% | A | answer to Maxie (Magma Hideout), Drake (Dragontide) |
+| Azumarill | 63 | 30% | - | A | answer to Maxie (Magma Hideout), Archie (Seafloor), Sidney (League); immune to Dragon |
+| Slowbro | 64 | 5% | 56% | B | answer to Maxie (Magma Hideout), Wally (Victory Road), Glacia (League); has a Mega |
+| Politoed | 64 | 4% | 44% | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League) |
 | Dragonair | 62 | 1% | - | S | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); immune to Ground; paralysis; strong priority |
 
 **Surf - Safari Zone Northwest** (Split 7)
@@ -1932,16 +1933,16 @@ Opens in **Split 7**. 70 families in all, one encounter for the whole place.
 | Quagsire | 66 | 30% | 88% | D | answer to Maxie (Magma Hideout); immune to Electric |
 | Floatzel | 64 | 5% | - | B | answer to Maxie (Magma Hideout), Drake (Dragontide) |
 | Lombre | 66 | 4% | 12% | C | team filler, type coverage |
-| Blastoise | 64 | 1% | - | A | answer to Drake (Dragontide); Rapid Spin; has a Mega |
+| Blastoise | 64 | 1% | - | A | answer to Drake (Dragontide), Glacia (League); Rapid Spin; has a Mega |
 
 **Surf - Safari Zone Southeast** (Split 7)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Quagsire | 64 | 60% | - | D | answer to Maxie (Magma Hideout); immune to Electric |
-| Azumarill | 65 | 30% | - | A | answer to Maxie (Magma Hideout), Archie (Seafloor); immune to Dragon |
-| Seismitoad | 66 | 5% | 56% | A | answer to Maxie (Magma Hideout); immune to Electric; priority |
-| Octillery | 66 | 4% | 44% | B | answer to Maxie (Magma Hideout), Drake (Dragontide) |
+| Azumarill | 65 | 30% | - | A | answer to Maxie (Magma Hideout), Archie (Seafloor), Sidney (League); immune to Dragon |
+| Seismitoad | 66 | 5% | 56% | A | answer to Maxie (Magma Hideout), Drake (Dragontide), Wally (Victory Road); immune to Electric; priority |
+| Octillery | 66 | 4% | 44% | B | answer to Maxie (Magma Hideout), Drake (Dragontide), Glacia (League) |
 | Feraligatr | 64 | 1% | - | A | answer to Maxie (Magma Hideout), Tate & Liza, Drake (Dragontide); Intimidate (50% of them) |
 
 Best: **Dratini**. Most underrated: **Pancham**. Weakest: **Smeargle**.
@@ -1962,16 +1963,16 @@ Opens in **Split 7**. 17 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Heatmor | 62 | 20% | - | C | team filler, type coverage |
+| Heatmor | 62 | 20% | - | C | answer to Tate & Liza, Wally (Victory Road); priority |
 | Solrock | 63 | 20% | - | C | burns |
-| Rapidash | 62 | 10% | - | A | team filler, type coverage |
-| Torkoal | 64 | 10% | 42% | C | Rapid Spin |
+| Rapidash | 62 | 10% | - | A | answer to Wally (Victory Road) |
+| Torkoal | 64 | 10% | 42% | C | answer to Glacia (League); Rapid Spin |
 | Rhydon | 62 | 10% | - | A | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); immune to Electric |
-| Pansear | 64 | 10% | 42% | B | burns |
-| Darmanitan | 62 | 5% | - | B | answer to Tate & Liza, Juan; burns |
-| Growlithe | 63 | 5% | - | S | answer to Tate & Liza, Drake (Dragontide); Intimidate; strong priority |
-| Vulpix | 62 | 4% | - | S | answer to Tate & Liza; burns |
-| Magmar | 64 | 4% | 17% | A | answer to Tate & Liza |
+| Pansear | 64 | 10% | 42% | B | answer to Wally (Victory Road); burns |
+| Darmanitan | 62 | 5% | - | B | answer to Tate & Liza, Juan, Wally (Victory Road); burns |
+| Growlithe | 63 | 5% | - | S | answer to Tate & Liza, Drake (Dragontide), Glacia (League); Intimidate; strong priority |
+| Vulpix | 62 | 4% | - | S | answer to Tate & Liza, Wally (Victory Road), Glacia (League); burns |
+| Magmar | 64 | 4% | 17% | A | answer to Tate & Liza, Glacia (League) |
 | Volcarona | 62-63 | 2% | - | S | answer to Tate & Liza, Drake (Dragontide), Archie (Seafloor); Sticky Web |
 
 **Surf - Scorched Slab** (Split 7)
@@ -1980,9 +1981,9 @@ Opens in **Split 7**. 17 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Whiscash | 62 | 60% | - | C | immune to Electric |
 | Crobat | 64 | 30% | 88% | B | immune to Ground |
-| Stunfisk | 62 | 5% | - | C | immune to Electric; paralysis |
+| Stunfisk | 62 | 5% | - | C | answer to Wally (Victory Road); immune to Electric; paralysis |
 | Quagsire | 64 | 4% | 12% | D | answer to Maxie (Magma Hideout); immune to Electric |
-| Feebas | 62 | 1% | - | A | answer to Tate & Liza, Drake (Dragontide) |
+| Feebas | 62 | 1% | - | A | answer to Tate & Liza, Drake (Dragontide), Glacia (League) |
 
 Best: **Growlithe**. Most underrated: **Darumaka**. Weakest: **Wooper**.
 
@@ -1994,18 +1995,18 @@ Opens in **Split 8**. 12 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Sableye | 82 | 20% | - | B | immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
+| Sableye | 82 | 20% | - | B | answer to Wally (Victory Road); immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
 | Crobat | 83 | 20% | - | B | immune to Ground |
 | Noivern | 82 | 10% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
 | Solrock | 84 | 10% | 34% | C | burns |
 | Claydol | 82 | 10% | - | A | immune to Electric; Rapid Spin |
 | Chimecho | 84 | 10% | 34% | C | team filler, type coverage |
-| Bronzong | 84 | 5% | 17% | B | answer to Drake (Dragontide); immune to Poison |
+| Bronzong | 84 | 5% | 17% | B | answer to Drake (Dragontide), Drake (League); immune to Poison |
 | Lunatone | 83 | 5% | - | C | team filler, type coverage |
-| Carbink | 84 | 4% | 14% | C | immune to Dragon; Stealth Rock |
+| Carbink | 84 | 4% | 14% | C | answer to Sidney (League); immune to Dragon; Stealth Rock |
 | Shelgon | 83 | 4% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
 | Haxorus | 82 | 1% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
-| Druddigon | 83 | 1% | - | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Druddigon | 83 | 1% | - | B | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
 
 Best: **Bagon**. Most underrated: **Druddigon**. Weakest: **Carbink**.
 
@@ -2018,16 +2019,16 @@ Opens in **Split 8**. 8 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Horsea | 78-80 | 80% | A | team filler, type coverage |
-| Dratini | 79 | 20% | S | answer to Drake (Dragontide), Juan; immune to Ground; paralysis; strong priority |
+| Dratini | 79 | 20% | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 
 **Grass / cave - Dragontide Isle** (Split 8, your table, unchanged)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Noibat | 76-77 | 25% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
-| Larvitar | 77-78 | 25% | - | S | answer to Drake (Dragontide), Archie (Seafloor); immune to Psychic; has a Mega |
+| Larvitar | 77-78 | 25% | - | S | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League); immune to Psychic; has a Mega |
 | Axew | 78-79 | 14% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
-| Gible | 79-80 | 14% | 29% | S | answer to Drake (Dragontide), Juan; immune to Electric; has a Mega |
+| Gible | 79-80 | 14% | 29% | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Electric; has a Mega |
 | Deino | 76-80 | 11% | 71% | S | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Psychic; priority |
 | Goomy | 76-77 | 11% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
 
@@ -2036,7 +2037,7 @@ Opens in **Split 8**. 8 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Horsea | 76-80 | 66% | 100% | A | team filler, type coverage |
-| Dratini | 77-79 | 34% | - | S | answer to Drake (Dragontide), Juan; immune to Ground; paralysis; strong priority |
+| Dratini | 77-79 | 34% | - | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 
 Best: **Deino**. Most underrated: **Goomy**. Weakest: **Horsea**.
 
@@ -2048,8 +2049,8 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Octillery | 76 | 60% | B | answer to Drake (Dragontide) |
-| Corsola | 78 | 20% | C | answer to Archie (Seafloor) |
+| Octillery | 76 | 60% | B | answer to Drake (Dragontide), Glacia (League), Champion Garett |
+| Corsola | 78 | 20% | C | answer to Archie (Seafloor), Glacia (League) |
 | Floatzel | 76 | 20% | B | answer to Drake (Dragontide) |
 
 **Surf - Pacifidlog Town** (Split 8)
@@ -2057,12 +2058,12 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Floatzel | 76 | 60% | - | B | answer to Drake (Dragontide) |
-| Clawitzer | 77 | 30% | - | A | answer to Drake (Dragontide); priority |
-| Octillery | 78 | 5% | 56% | B | answer to Drake (Dragontide) |
-| Corsola | 78 | 4% | 44% | C | answer to Archie (Seafloor) |
-| Carracosta | 76 | 1% | - | B | priority |
+| Clawitzer | 77 | 30% | - | A | answer to Drake (Dragontide), Glacia (League), Champion Garett; priority |
+| Octillery | 78 | 5% | 56% | B | answer to Drake (Dragontide), Glacia (League), Champion Garett |
+| Corsola | 78 | 4% | 44% | C | answer to Archie (Seafloor), Glacia (League) |
+| Kingler | 76 | 1% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
 
-Best: **Clauncher**. Most underrated: **Buizel**. Weakest: **Corsola**.
+Best: **Clauncher**. Most underrated: **Krabby**. Weakest: **Corsola**.
 
 ## Route 125
 
@@ -2072,19 +2073,19 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Dewgong | 76 | 60% | C | answer to Drake (Dragontide); priority |
-| Walrein | 78 | 20% | A | answer to Drake (Dragontide) |
-| Shellder | 76 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Dewgong | 76 | 60% | C | answer to Drake (Dragontide), Glacia (League); priority |
+| Walrein | 78 | 20% | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
+| Shellder | 76 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
 
 **Surf - Route 125** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Walrein | 76 | 60% | - | A | answer to Drake (Dragontide) |
-| Shellder | 78 | 30% | 88% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Dewgong | 76 | 5% | - | C | answer to Drake (Dragontide); priority |
+| Walrein | 76 | 60% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
+| Shellder | 78 | 30% | 88% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
+| Dewgong | 76 | 5% | - | C | answer to Drake (Dragontide), Glacia (League); priority |
 | Delibird | 78 | 4% | 12% | D | immune to Ground |
-| Empoleon | 76 | 1% | - | A | immune to Poison; priority |
+| Empoleon | 76 | 1% | - | A | answer to Wally (Victory Road), Glacia (League); immune to Poison; priority |
 
 Best: **Spheal**. Most underrated: **Shellder**. Weakest: **Delibird**.
 
@@ -2105,10 +2106,10 @@ Opens in **Split 8**. 8 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Alomomola | 76 | 60% | - | C | priority |
-| Mantine | 78 | 30% | 88% | C | immune to Ground |
+| Mantine | 78 | 30% | 88% | C | answer to Glacia (League); immune to Ground |
 | Luvdisc | 76 | 5% | - | D | priority |
 | Qwilfish | 78 | 4% | 12% | B | team filler, type coverage |
-| Relicanth | 76 | 1% | - | C | answer to Archie (Seafloor) |
+| Relicanth | 76 | 1% | - | C | answer to Archie (Seafloor), Champion Garett |
 
 Best: **Horsea**. Most underrated: **Clamperl**. Weakest: **Luvdisc**.
 
@@ -2121,7 +2122,7 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Sharpedo | 76 | 60% | C | immune to Psychic; priority; has a Mega |
-| Basculin | 78 | 20% | B | priority |
+| Basculin | 78 | 20% | B | answer to Drake (Dragontide), Glacia (League); priority |
 | Seadra | 76 | 20% | A | team filler, type coverage |
 
 **Surf - Route 127** (Split 8)
@@ -2130,11 +2131,11 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Sharpedo | 76 | 60% | - | C | immune to Psychic; priority; has a Mega |
 | Seadra | 77 | 30% | - | A | team filler, type coverage |
-| Basculin | 78 | 5% | 56% | B | priority |
+| Basculin | 78 | 5% | 56% | B | answer to Drake (Dragontide), Glacia (League); priority |
 | Floatzel | 78 | 4% | 44% | B | answer to Drake (Dragontide) |
-| Gyarados | 76 | 1% | - | A | answer to Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
+| Gyarados | 76 | 1% | - | A | answer to Juan, Archie (Seafloor), Wally (Victory Road); Intimidate; immune to Ground; has a Mega |
 
-Best: **Magikarp**. Most underrated: **Buizel**. Weakest: **Carvanha**.
+Best: **Magikarp**. Most underrated: **Basculin**. Weakest: **Carvanha**.
 
 ## Route 128
 
@@ -2145,18 +2146,18 @@ Opens in **Split 8**. 6 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Luvdisc | 76 | 60% | D | priority |
-| Octillery | 78 | 20% | B | answer to Drake (Dragontide) |
-| Staryu | 76 | 20% | A | Rapid Spin |
+| Octillery | 78 | 20% | B | answer to Drake (Dragontide), Glacia (League), Champion Garett |
+| Staryu | 76 | 20% | A | answer to Wally (Victory Road); Rapid Spin |
 
 **Surf - Route 128** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Corsola | 76 | 60% | - | C | answer to Archie (Seafloor) |
-| Staryu | 77 | 30% | - | A | Rapid Spin |
-| Barbaracle | 78 | 5% | 56% | B | team filler, type coverage |
+| Corsola | 76 | 60% | - | C | answer to Archie (Seafloor), Glacia (League) |
+| Staryu | 77 | 30% | - | A | answer to Wally (Victory Road); Rapid Spin |
+| Barbaracle | 78 | 5% | 56% | B | answer to Glacia (League) |
 | Luvdisc | 78 | 4% | 44% | D | priority |
-| Carracosta | 76 | 1% | - | B | priority |
+| Seadra | 76 | 1% | - | A | team filler, type coverage |
 
 Best: **Staryu**. Most underrated: **Remoraid**. Weakest: **Luvdisc**.
 
@@ -2168,19 +2169,19 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Wailord | 76 | 60% | C | answer to Drake (Dragontide) |
-| Mantine | 78 | 20% | C | immune to Ground |
-| Relicanth | 76 | 20% | C | answer to Archie (Seafloor) |
+| Wailord | 76 | 60% | C | answer to Drake (Dragontide), Wally (Victory Road), Sidney (League) |
+| Mantine | 78 | 20% | C | answer to Glacia (League); immune to Ground |
+| Relicanth | 76 | 20% | C | answer to Archie (Seafloor), Champion Garett |
 
 **Surf - Route 129** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Wailord | 76 | 60% | - | C | answer to Drake (Dragontide) |
+| Wailord | 76 | 60% | - | C | answer to Drake (Dragontide), Wally (Victory Road), Sidney (League) |
 | Lumineon | 78 | 30% | 88% | B | team filler, type coverage |
-| Relicanth | 76 | 5% | - | C | answer to Archie (Seafloor) |
-| Mantine | 78 | 4% | 12% | C | immune to Ground |
-| Lapras | 76 | 1% | - | A | answer to Drake (Dragontide) |
+| Relicanth | 76 | 5% | - | C | answer to Archie (Seafloor), Champion Garett |
+| Mantine | 78 | 4% | 12% | C | answer to Glacia (League); immune to Ground |
+| Lapras | 76 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
 Best: **Lapras**. Most underrated: **Finneon**. Weakest: **Mantyke**.
 
@@ -2193,7 +2194,7 @@ Opens in **Split 8**. 7 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Alomomola | 76 | 60% | C | priority |
-| Jellicent | 78 | 20% | B | answer to Drake (Dragontide); immune to Fighting/Normal; priority |
+| Jellicent | 78 | 20% | B | answer to Drake (Dragontide), Glacia (League); immune to Fighting/Normal; priority |
 | Dragalge | 76 | 20% | B | team filler, type coverage |
 
 **Grass / cave - Route 130** (Split 8)
@@ -2207,11 +2208,11 @@ Opens in **Split 8**. 7 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Jellicent | 76 | 60% | - | B | answer to Drake (Dragontide); immune to Fighting/Normal; priority |
+| Jellicent | 76 | 60% | - | B | answer to Drake (Dragontide), Glacia (League); immune to Fighting/Normal; priority |
 | Alomomola | 78 | 30% | 88% | C | priority |
-| Slowbro | 76 | 5% | - | B | has a Mega |
+| Slowbro | 76 | 5% | - | B | answer to Wally (Victory Road), Glacia (League); has a Mega |
 | Dragalge | 78 | 4% | 12% | B | team filler, type coverage |
-| Dragonair | 76 | 1% | - | S | answer to Drake (Dragontide), Juan; immune to Ground; paralysis; strong priority |
+| Dragonair | 76 | 1% | - | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 
 Best: **Dratini**. Most underrated: **Frillish**. Weakest: **Ditto**.
 
@@ -2223,19 +2224,19 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Clawitzer | 76 | 60% | A | answer to Drake (Dragontide); priority |
+| Clawitzer | 76 | 60% | A | answer to Drake (Dragontide), Glacia (League), Champion Garett; priority |
 | Lumineon | 78 | 20% | B | team filler, type coverage |
-| Barbaracle | 76 | 20% | B | team filler, type coverage |
+| Barbaracle | 76 | 20% | B | answer to Glacia (League) |
 
 **Surf - Route 131** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Lumineon | 76 | 60% | - | B | team filler, type coverage |
-| Clawitzer | 77 | 30% | - | A | answer to Drake (Dragontide); priority |
-| Barbaracle | 78 | 5% | 56% | B | team filler, type coverage |
-| Corsola | 78 | 4% | 44% | C | answer to Archie (Seafloor) |
-| Blastoise | 76 | 1% | - | A | answer to Drake (Dragontide); Rapid Spin; has a Mega |
+| Clawitzer | 77 | 30% | - | A | answer to Drake (Dragontide), Glacia (League), Champion Garett; priority |
+| Barbaracle | 78 | 5% | 56% | B | answer to Glacia (League) |
+| Corsola | 78 | 4% | 44% | C | answer to Archie (Seafloor), Glacia (League) |
+| Blastoise | 76 | 1% | - | A | answer to Drake (Dragontide), Glacia (League); Rapid Spin; has a Mega |
 
 Best: **Clauncher**. Most underrated: **Finneon**. Weakest: **Corsola**.
 
@@ -2247,7 +2248,7 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Kingler | 77 | 60% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Kingler | 77 | 60% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
 | Sharpedo | 79 | 20% | C | immune to Psychic; priority; has a Mega |
 | Seadra | 77 | 20% | A | team filler, type coverage |
 
@@ -2257,9 +2258,9 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Qwilfish | 77 | 60% | - | B | team filler, type coverage |
 | Seadra | 78 | 30% | - | A | team filler, type coverage |
-| Kingler | 79 | 5% | 56% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Kingler | 79 | 5% | 56% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
 | Sharpedo | 79 | 4% | 44% | C | immune to Psychic; priority; has a Mega |
-| Kabutops | 77 | 1% | - | B | team filler, type coverage |
+| Barbaracle | 77 | 1% | - | B | answer to Glacia (League) |
 
 Best: **Horsea**. Most underrated: **Krabby**. Weakest: **Carvanha**.
 
@@ -2271,16 +2272,16 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Shellder | 77 | 60% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Kingler | 79 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Shellder | 77 | 60% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
+| Kingler | 79 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
 | Clamperl | 77 | 20% | B | answer to Drake (Dragontide) |
 
 **Surf - Route 133** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Kingler | 77 | 60% | - | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Shellder | 79 | 30% | 88% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Kingler | 77 | 60% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Shellder | 79 | 30% | 88% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
 | Qwilfish | 77 | 5% | - | B | team filler, type coverage |
 | Clamperl | 79 | 4% | 12% | B | answer to Drake (Dragontide) |
 | Samurott | 77 | 1% | - | A | answer to Drake (Dragontide); priority |
@@ -2295,32 +2296,32 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Barbaracle | 77 | 60% | B | team filler, type coverage |
-| Basculin | 79 | 20% | B | priority |
+| Barbaracle | 77 | 60% | B | answer to Glacia (League) |
+| Basculin | 79 | 20% | B | answer to Drake (Dragontide), Glacia (League); priority |
 | Seadra | 77 | 20% | A | team filler, type coverage |
 
 **Surf - Route 134** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Barbaracle | 77 | 60% | - | B | team filler, type coverage |
+| Barbaracle | 77 | 60% | - | B | answer to Glacia (League) |
 | Seadra | 78 | 30% | - | A | team filler, type coverage |
-| Basculin | 79 | 5% | 56% | B | priority |
-| Kingler | 79 | 4% | 44% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Swampert | 77 | 1% | - | A | answer to Drake (Dragontide), Archie (Seafloor); immune to Electric; has a Mega |
+| Basculin | 79 | 5% | 56% | B | answer to Drake (Dragontide), Glacia (League); priority |
+| Kingler | 79 | 4% | 44% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Swampert | 77 | 1% | - | A | answer to Drake (Dragontide), Archie (Seafloor), Wally (Victory Road); immune to Electric; has a Mega |
 
-Best: **Mudkip**. Most underrated: **Krabby**. Weakest: **Basculin**.
+Best: **Mudkip**. Most underrated: **Krabby**. Weakest: **Binacle**.
 
 ## Seafloor Cavern
 
-Opens in **Split 8**. 21 families in all, one encounter for the whole place.
+Opens in **Split 8**. 20 families in all, one encounter for the whole place.
 
 **Good Rod - Seafloor Cavern Room6, Seafloor Cavern Room7, Seafloor Cavern Entrance** (Split 8)
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Lanturn | 80 | 60% | C | paralysis |
-| Relicanth | 82 | 20% | C | answer to Archie (Seafloor) |
+| Relicanth | 82 | 20% | C | answer to Archie (Seafloor), Champion Garett |
 | Dragalge | 80 | 20% | B | team filler, type coverage |
 
 **Grass / cave - Seafloor Cavern Room1, Seafloor Cavern Room2, Seafloor Cavern Room3, Seafloor Cavern Room4** (Split 8)
@@ -2328,44 +2329,44 @@ Opens in **Split 8**. 21 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Crobat | 80 | 20% | - | B | immune to Ground |
-| Boldore | 81 | 20% | - | B | answer to Drake (Dragontide), Archie (Seafloor); Stealth Rock |
-| Crustle | 80 | 10% | - | B | answer to Archie (Seafloor); Sticky Web |
+| Boldore | 81 | 20% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Wally (Victory Road); Stealth Rock |
+| Crustle | 80 | 10% | - | B | answer to Archie (Seafloor), Wally (Victory Road); Sticky Web |
 | Mawile | 82 | 10% | 34% | B | Intimidate; immune to Ghost; has a Mega |
-| Sableye | 80 | 10% | - | B | immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
-| Carbink | 82 | 10% | 34% | C | immune to Dragon; Stealth Rock |
-| Kingler | 80 | 5% | - | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Druddigon | 82 | 5% | 17% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Metang | 80-81 | 5% | - | S | answer to Drake (Dragontide), Archie (Seafloor); immune to Poison; has a Mega |
+| Sableye | 80 | 10% | - | B | answer to Wally (Victory Road); immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
+| Carbink | 82 | 10% | 34% | C | answer to Sidney (League); immune to Dragon; Stealth Rock |
+| Kingler | 80 | 5% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Druddigon | 82 | 5% | 17% | B | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
+| Metang | 80-81 | 5% | - | S | answer to Drake (Dragontide), Archie (Seafloor), Wally (Victory Road); immune to Poison; has a Mega |
 | Aggron | 82 | 4% | 14% | B | immune to Poison; has a Mega |
-| Omastar | 81 | 1% | - | B | answer to Drake (Dragontide) |
+| Walrein | 81 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
 **Grass / cave - Seafloor Cavern Room5, Seafloor Cavern Room6, Seafloor Cavern Room7, Seafloor Cavern Room8** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Boldore | 81 | 20% | - | B | answer to Drake (Dragontide), Archie (Seafloor); Stealth Rock |
+| Boldore | 81 | 20% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Wally (Victory Road); Stealth Rock |
 | Crobat | 82 | 20% | - | B | immune to Ground |
-| Onix | 81 | 10% | - | B | answer to Drake (Dragontide), Archie (Seafloor); immune to Electric/Poison; has a Mega |
-| Sableye | 83 | 10% | 34% | B | immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
-| Barbaracle | 81 | 10% | - | B | team filler, type coverage |
-| Graveler | 83 | 10% | 34% | B | immune to Electric |
-| Druddigon | 81 | 5% | - | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Onix | 81 | 10% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Wally (Victory Road); immune to Electric/Poison; has a Mega |
+| Sableye | 83 | 10% | 34% | B | answer to Wally (Victory Road); immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
+| Barbaracle | 81 | 10% | - | B | answer to Glacia (League) |
+| Graveler | 83 | 10% | 34% | B | answer to Sidney (League); immune to Electric |
+| Druddigon | 81 | 5% | - | B | answer to Drake (Dragontide), Juan, Archie (Seafloor) |
 | Aggron | 83 | 5% | 17% | B | immune to Poison; has a Mega |
-| Metang | 81-82 | 5% | - | S | answer to Drake (Dragontide), Archie (Seafloor); immune to Poison; has a Mega |
-| Kabutops | 83 | 4% | 14% | B | team filler, type coverage |
-| Excadrill | 82 | 1% | - | B | immune to Electric/Poison; Stealth Rock; Rapid Spin |
+| Metang | 81-82 | 5% | - | S | answer to Drake (Dragontide), Archie (Seafloor), Wally (Victory Road); immune to Poison; has a Mega |
+| Kingler | 83 | 4% | 14% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Excadrill | 82 | 1% | - | B | answer to Wally (Victory Road); immune to Electric/Poison; Stealth Rock; Rapid Spin |
 
 **Surf - Seafloor Cavern Room6, Seafloor Cavern Room7, Seafloor Cavern Entrance** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Jellicent | 80 | 60% | - | B | answer to Drake (Dragontide); immune to Fighting/Normal; priority |
+| Jellicent | 80 | 60% | - | B | answer to Drake (Dragontide), Glacia (League); immune to Fighting/Normal; priority |
 | Lanturn | 82 | 30% | 88% | C | paralysis |
 | Dragalge | 80 | 5% | - | B | team filler, type coverage |
-| Relicanth | 82 | 4% | 12% | C | answer to Archie (Seafloor) |
-| Lapras | 80 | 1% | - | A | answer to Drake (Dragontide) |
+| Relicanth | 82 | 4% | 12% | C | answer to Archie (Seafloor), Champion Garett |
+| Lapras | 80 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
-Best: **Beldum**. Most underrated: **Roggenrola**. Weakest: **Chinchou**.
+Best: **Beldum**. Most underrated: **Druddigon**. Weakest: **Chinchou**.
 
 ## Shoal Cave
 
@@ -2375,69 +2376,69 @@ Opens in **Split 8**. 18 families in all, one encounter for the whole place.
 
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
-| Dewgong | 78 | 60% | C | answer to Drake (Dragontide); priority |
-| Kingler | 80 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Shellder | 78 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor) |
+| Dewgong | 78 | 60% | C | answer to Drake (Dragontide), Glacia (League); priority |
+| Kingler | 80 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Shellder | 78 | 20% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
 
 **Grass / cave - Shoal Cave Low Tide Stairs Room, Shoal Cave Low Tide Lower Room** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Crobat | 79 | 20% | - | B | immune to Ground |
-| Glalie | 80 | 20% | - | B | answer to Drake (Dragontide); immune to Fighting/Normal; has a Mega |
-| Piloswine | 79 | 10% | - | S | answer to Drake (Dragontide); immune to Electric |
-| Beartic | 81 | 10% | 34% | B | answer to Drake (Dragontide); priority |
-| Avalugg | 79 | 10% | - | C | answer to Drake (Dragontide), Archie (Seafloor); Rapid Spin; priority |
-| Walrein | 81 | 10% | 34% | A | answer to Drake (Dragontide) |
-| Vanilluxe | 79 | 5% | - | B | answer to Drake (Dragontide); priority |
-| Jynx | 81 | 5% | 17% | C | answer to Drake (Dragontide), Juan |
-| Sneasel | 81 | 4% | 14% | B | answer to Drake (Dragontide); immune to Psychic |
-| Cryogonal | 80 | 4% | - | C | answer to Drake (Dragontide); Rapid Spin; priority |
-| Aurorus | 79-80 | 2% | - | B | answer to Drake (Dragontide), Archie (Seafloor); Stealth Rock |
+| Glalie | 80 | 20% | - | B | answer to Drake (Dragontide), Champion Garett; immune to Fighting/Normal; has a Mega |
+| Piloswine | 79 | 10% | - | S | answer to Drake (Dragontide), Wally (Victory Road), Sidney (League); immune to Electric |
+| Beartic | 81 | 10% | 34% | B | answer to Drake (Dragontide), Wally (Victory Road), Sidney (League); priority |
+| Avalugg | 79 | 10% | - | C | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League); Rapid Spin; priority |
+| Walrein | 81 | 10% | 34% | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
+| Vanilluxe | 79 | 5% | - | B | answer to Drake (Dragontide), Glacia (League); priority |
+| Jynx | 81 | 5% | 17% | C | answer to Drake (Dragontide), Juan, Drake (League) |
+| Sneasel | 81 | 4% | 14% | B | answer to Drake (Dragontide), Wally (Victory Road), Phoebe (League); immune to Psychic |
+| Cryogonal | 80 | 4% | - | C | answer to Drake (Dragontide), Glacia (League), Drake (League); Rapid Spin; priority |
+| Absol | 79-80 | 2% | - | A | answer to Drake (Dragontide), Phoebe (League); immune to Psychic; has a Mega |
 
 **Grass / cave - Shoal Cave Low Tide Inner Room, Shoal Cave Low Tide Entrance Room** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Walrein | 78 | 20% | - | A | answer to Drake (Dragontide) |
+| Walrein | 78 | 20% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 | Crobat | 79 | 20% | - | B | immune to Ground |
-| Dewgong | 78 | 10% | - | C | answer to Drake (Dragontide); priority |
-| Kingler | 80 | 10% | 34% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Glalie | 78 | 10% | - | B | answer to Drake (Dragontide); immune to Fighting/Normal; has a Mega |
-| Barbaracle | 80 | 10% | 34% | B | team filler, type coverage |
-| Shellder | 80 | 5% | 17% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Jynx | 79 | 5% | - | C | answer to Drake (Dragontide), Juan |
+| Dewgong | 78 | 10% | - | C | answer to Drake (Dragontide), Glacia (League); priority |
+| Kingler | 80 | 10% | 34% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Glalie | 78 | 10% | - | B | answer to Drake (Dragontide), Champion Garett; immune to Fighting/Normal; has a Mega |
+| Barbaracle | 80 | 10% | 34% | B | answer to Glacia (League) |
+| Shellder | 80 | 5% | 17% | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
+| Jynx | 79 | 5% | - | C | answer to Drake (Dragontide), Juan, Drake (League) |
 | Delibird | 80 | 4% | 14% | D | immune to Ground |
-| Cryogonal | 79 | 4% | - | C | answer to Drake (Dragontide); Rapid Spin; priority |
-| Lapras | 78-79 | 2% | - | A | answer to Drake (Dragontide) |
+| Cryogonal | 79 | 4% | - | C | answer to Drake (Dragontide), Glacia (League), Drake (League); Rapid Spin; priority |
+| Lapras | 78-79 | 2% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
 **Grass / cave - Shoal Cave Low Tide Ice Room** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Glalie | 80 | 20% | - | B | answer to Drake (Dragontide); immune to Fighting/Normal; has a Mega |
-| Piloswine | 81 | 20% | - | S | answer to Drake (Dragontide); immune to Electric |
-| Lapras | 80 | 10% | - | A | answer to Drake (Dragontide) |
-| Vanilluxe | 82 | 10% | 34% | B | answer to Drake (Dragontide); priority |
-| Beartic | 80 | 10% | - | B | answer to Drake (Dragontide); priority |
-| Abomasnow | 82 | 10% | 34% | B | answer to Drake (Dragontide); has a Mega |
-| Jynx | 80 | 5% | - | C | answer to Drake (Dragontide), Juan |
-| Sneasel | 82 | 5% | 17% | B | answer to Drake (Dragontide); immune to Psychic |
-| Cryogonal | 82 | 4% | 14% | C | answer to Drake (Dragontide); Rapid Spin; priority |
-| Avalugg | 81 | 4% | - | C | answer to Drake (Dragontide), Archie (Seafloor); Rapid Spin; priority |
-| Aurorus | 80-81 | 2% | - | B | answer to Drake (Dragontide), Archie (Seafloor); Stealth Rock |
+| Glalie | 80 | 20% | - | B | answer to Drake (Dragontide), Champion Garett; immune to Fighting/Normal; has a Mega |
+| Piloswine | 81 | 20% | - | S | answer to Drake (Dragontide), Wally (Victory Road), Sidney (League); immune to Electric |
+| Lapras | 80 | 10% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
+| Vanilluxe | 82 | 10% | 34% | B | answer to Drake (Dragontide), Glacia (League); priority |
+| Beartic | 80 | 10% | - | B | answer to Drake (Dragontide), Wally (Victory Road), Sidney (League); priority |
+| Abomasnow | 82 | 10% | 34% | B | answer to Drake (Dragontide), Glacia (League); has a Mega |
+| Jynx | 80 | 5% | - | C | answer to Drake (Dragontide), Juan, Drake (League) |
+| Sneasel | 82 | 5% | 17% | B | answer to Drake (Dragontide), Wally (Victory Road), Phoebe (League); immune to Psychic |
+| Cryogonal | 82 | 4% | 14% | C | answer to Drake (Dragontide), Glacia (League), Drake (League); Rapid Spin; priority |
+| Avalugg | 81 | 4% | - | C | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League); Rapid Spin; priority |
+| Absol | 80-81 | 2% | - | A | answer to Drake (Dragontide), Phoebe (League); immune to Psychic; has a Mega |
 
 **Surf - Shoal Cave Low Tide Inner Room, Shoal Cave Low Tide Entrance Room** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
-| Walrein | 78 | 60% | - | A | answer to Drake (Dragontide) |
-| Dewgong | 80 | 30% | 88% | C | answer to Drake (Dragontide); priority |
-| Shellder | 78 | 5% | - | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Kingler | 80 | 4% | 12% | B | answer to Drake (Dragontide), Archie (Seafloor) |
-| Lapras | 78 | 1% | - | A | answer to Drake (Dragontide) |
+| Walrein | 78 | 60% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
+| Dewgong | 80 | 30% | 88% | C | answer to Drake (Dragontide), Glacia (League); priority |
+| Shellder | 78 | 5% | - | B | answer to Drake (Dragontide), Archie (Seafloor), Sidney (League) |
+| Kingler | 80 | 4% | 12% | B | answer to Drake (Dragontide), Archie (Seafloor), Glacia (League) |
+| Lapras | 78 | 1% | - | A | answer to Drake (Dragontide), Glacia (League), Drake (League) |
 
-Best: **Swinub**. Most underrated: **Amaura**. Weakest: **Delibird**.
+Best: **Swinub**. Most underrated: **Krabby**. Weakest: **Delibird**.
 
 ## Sky Pillar
 
@@ -2449,18 +2450,18 @@ Opens in **Split 8**. 12 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Banette | 84 | 20% | - | B | immune to Fighting/Normal; burns; paralysis; has a Mega |
 | Claydol | 85 | 20% | - | A | immune to Electric; Rapid Spin |
-| Golurk | 84 | 10% | - | B | answer to Drake (Dragontide); immune to Electric/Fighting/Normal; Stealth Rock |
-| Sableye | 86 | 10% | 34% | B | immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
+| Golurk | 84 | 10% | - | B | answer to Drake (Dragontide), Wally (Victory Road), Drake (League); immune to Electric/Fighting/Normal; Stealth Rock |
+| Sableye | 86 | 10% | 34% | B | answer to Wally (Victory Road); immune to Fighting/Normal/Psychic; Fake Out; burns; has a Mega |
 | Sigilyph | 84 | 10% | - | B | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
 | Altaria | 86 | 10% | 34% | B | immune to Ground; has a Mega |
-| Bronzong | 86 | 5% | 17% | B | answer to Drake (Dragontide); immune to Poison |
+| Bronzong | 86 | 5% | 17% | B | answer to Drake (Dragontide), Drake (League); immune to Poison |
 | Noivern | 85 | 5% | - | A | answer to Drake (Dragontide), Juan, Archie (Seafloor); immune to Ground; Tailwind |
 | Skarmory | 86 | 4% | 14% | B | answer to Drake (Dragontide), Archie (Seafloor); immune to Ground/Poison |
-| Aerodactyl | 85 | 4% | - | A | answer to Drake (Dragontide), Archie (Seafloor); immune to Ground; has a Mega |
-| Archeops | 84 | 1% | - | A | answer to Drake (Dragontide), Archie (Seafloor); immune to Ground; Stealth Rock |
+| Lunatone | 85 | 4% | - | C | team filler, type coverage |
+| Dragonair | 84 | 1% | - | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 | Shelgon | 85 | 1% | - | S | answer to Drake (Dragontide), Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
 
-Best: **Bagon**. Most underrated: **Sigilyph**. Weakest: **Swablu**.
+Best: **Bagon**. Most underrated: **Sigilyph**. Weakest: **Lunatone**.
 
 ## Sootopolis City
 
@@ -2471,18 +2472,18 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | Tier | Why catch it |
 |---|---|---|---|---|
 | Seaking | 78 | 60% | C | priority |
-| Feebas | 80 | 20% | A | answer to Drake (Dragontide) |
-| Gyarados | 78 | 20% | A | answer to Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
+| Feebas | 80 | 20% | A | answer to Drake (Dragontide), Glacia (League) |
+| Gyarados | 78 | 20% | A | answer to Juan, Archie (Seafloor), Wally (Victory Road); Intimidate; immune to Ground; has a Mega |
 
 **Surf - Sootopolis City** (Split 8)
 
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Seaking | 78 | 60% | - | C | priority |
-| Gyarados | 79 | 30% | - | A | answer to Juan, Archie (Seafloor); Intimidate; immune to Ground; has a Mega |
+| Gyarados | 79 | 30% | - | A | answer to Juan, Archie (Seafloor), Wally (Victory Road); Intimidate; immune to Ground; has a Mega |
 | Golduck | 80 | 5% | 56% | B | team filler, type coverage |
-| Feebas | 80 | 4% | 44% | A | answer to Drake (Dragontide) |
-| Dragonair | 78 | 1% | - | S | answer to Drake (Dragontide), Juan; immune to Ground; paralysis; strong priority |
+| Feebas | 80 | 4% | 44% | A | answer to Drake (Dragontide), Glacia (League) |
+| Dragonair | 78 | 1% | - | S | answer to Drake (Dragontide), Juan, Wally (Victory Road); immune to Ground; paralysis; strong priority |
 
 Best: **Dratini**. Most underrated: **Psyduck**. Weakest: **Goldeen**.
 
@@ -2496,9 +2497,9 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Clamperl | 77 | 60% | - | B | answer to Drake (Dragontide) |
 | Seadra | 78 | 30% | - | A | team filler, type coverage |
-| Relicanth | 79 | 5% | 56% | C | answer to Archie (Seafloor) |
+| Relicanth | 79 | 5% | 56% | C | answer to Archie (Seafloor), Champion Garett |
 | Lanturn | 79 | 4% | 44% | C | paralysis |
-| Omastar | 77 | 1% | - | B | answer to Drake (Dragontide) |
+| Staryu | 77 | 1% | - | A | answer to Wally (Victory Road); Rapid Spin |
 
 Best: **Horsea**. Most underrated: **Clamperl**. Weakest: **Chinchou**.
 
@@ -2511,10 +2512,10 @@ Opens in **Split 8**. 5 families in all, one encounter for the whole place.
 | Pokemon | Level | Chance | With Repel | Tier | Why catch it |
 |---|---|---|---|---|---|
 | Dragalge | 77 | 60% | - | B | team filler, type coverage |
-| Relicanth | 79 | 30% | 88% | C | answer to Archie (Seafloor) |
-| Jellicent | 77 | 5% | - | B | answer to Drake (Dragontide); immune to Fighting/Normal; priority |
+| Relicanth | 79 | 30% | 88% | C | answer to Archie (Seafloor), Champion Garett |
+| Jellicent | 77 | 5% | - | B | answer to Drake (Dragontide), Glacia (League); immune to Fighting/Normal; priority |
 | Clamperl | 79 | 4% | 12% | B | answer to Drake (Dragontide) |
-| Kabutops | 77 | 1% | - | B | team filler, type coverage |
+| Qwilfish | 77 | 1% | - | B | team filler, type coverage |
 
 Best: **Frillish**. Most underrated: **Frillish**. Weakest: **Relicanth**.
 
@@ -2640,9 +2641,9 @@ Opens in **Postgame**. 12 families in all, one encounter for the whole place.
 | Kecleon | 92 | 10% | - | C | immune to Ghost; Fake Out; priority |
 | Crobat | 94 | 10% | 34% | B | immune to Ground |
 | Porygon | 92 | 5% | - | A | immune to Ghost |
-| Eevee | 94 | 5% | 17% | A | immune to Dragon/Psychic; paralysis; priority |
+| Togetic | 94 | 5% | 17% | A | immune to Ground |
 | Snorlax | 94 | 4% | 14% | A | immune to Ghost |
-| Aerodactyl | 93 | 4% | - | A | immune to Ground; has a Mega |
+| Lucario | 93 | 4% | - | A | immune to Poison; strong priority; has a Mega |
 | Volcarona | 92 | 1% | - | S | Sticky Web |
 | Metang | 93 | 1% | - | S | immune to Poison; has a Mega |
 
@@ -2670,15 +2671,15 @@ Opens in **Postgame**. 12 families in all, one encounter for the whole place.
 |---|---|---|---|---|---|
 | Ditto | 92 | 20% | - | D | immune to Ghost |
 | Exploud | 93 | 20% | - | B | immune to Ghost |
-| Cradily | 92 | 10% | - | B | team filler, type coverage |
-| Armaldo | 94 | 10% | 34% | B | team filler, type coverage |
-| Omastar | 92 | 10% | - | B | team filler, type coverage |
-| Kabutops | 94 | 10% | 34% | B | team filler, type coverage |
-| Rampardos | 92 | 5% | - | B | team filler, type coverage |
-| Bastiodon | 94 | 5% | 17% | B | immune to Poison |
-| Carracosta | 92 | 4% | - | B | priority |
-| Tyrantrum | 94 | 4% | 14% | A | Stealth Rock |
-| Aurorus | 92 | 1% | - | B | Stealth Rock |
-| Archeops | 93 | 1% | - | A | immune to Ground; Stealth Rock |
+| Claydol | 92 | 10% | - | A | immune to Electric; Rapid Spin |
+| Crustle | 94 | 10% | 34% | B | Sticky Web |
+| Krookodile | 92 | 10% | - | A | Intimidate (50% of them); immune to Electric/Psychic |
+| Flygon | 94 | 10% | 34% | A | immune to Electric |
+| Excadrill | 92 | 5% | - | B | immune to Electric/Poison; Stealth Rock; Rapid Spin |
+| Golurk | 94 | 5% | 17% | B | immune to Electric/Fighting/Normal; Stealth Rock |
+| Onix | 92 | 4% | - | B | immune to Electric/Poison; has a Mega |
+| Cofagrigus | 94 | 4% | 14% | B | immune to Fighting/Normal; burns; priority |
+| Pupitar | 92 | 1% | - | S | immune to Psychic; has a Mega |
+| Gabite | 93 | 1% | - | S | immune to Electric; has a Mega |
 
-Best: **Tyrunt**. Most underrated: **Whismur**. Weakest: **Ditto**.
+Best: **Larvitar**. Most underrated: **Whismur**. Weakest: **Ditto**.

@@ -4,7 +4,7 @@ All odds come from the live tables. The one-encounter rule is per named place, s
 
 ## Repel
 
-Repel hides wild Pokemon below your lead's level. From Split 4 on only some slots have the table's top level, so a lead at exactly that level narrows the table. Rare Candies let you set the level. Most of your Splits 1-3 tables use a single level, so Repel does nothing there; the ones with two or three levels (Route 104, Lost Cave, Steven's Room and others) can be narrowed. It never works on rods.
+Repel hides wild Pokemon below your lead's level. From Split 4 on only some slots have the table's top level, so a lead at exactly that level narrows the table. The Endless Candy lets you set the level. Most of your Splits 1-3 tables use a single level, so Repel does nothing there; the ones with two or three levels (Route 104, Lost Cave, Steven's Room and others) can be narrowed. It never works on rods.
 
 Strong (S or A) Pokemon that Repel lifts to 25% or more:
 
@@ -27,7 +27,6 @@ Strong (S or A) Pokemon that Repel lifts to 25% or more:
 | Split 7 | Mt Pyre Summit | Grass / cave | Gothitelle | 10% | 34% |
 | Split 7 | Mt Pyre Summit | Grass / cave | Reuniclus | 10% | 34% |
 | Split 7 | Route 120 | Grass / cave | Scyther | 10% | 34% |
-| Split 7 | Route 121 | Grass / cave | Eevee | 10% | 34% |
 | Split 7 | Route 121 | Grass / cave | Reuniclus | 10% | 34% |
 | Split 7 | Route 124 | Surf | Staryu | 4% | 44% |
 | Split 7 | Safari Zone Northeast | Grass / cave | Munchlax | 10% | 34% |
@@ -41,13 +40,14 @@ Strong (S or A) Pokemon that Repel lifts to 25% or more:
 | Split 8 | Shoal Cave Low Tide Stairs Room | Grass / cave | Walrein | 10% | 34% |
 | Split 8 | Sootopolis City | Surf | Feebas | 4% | 44% |
 | Victory Road | Victory Road B2F | Grass / cave | Klinklang | 10% | 34% |
+| Postgame | Desert Underpass | Grass / cave | Flygon | 10% | 34% |
 | Postgame | Meteor Falls Stevens Cave | Grass / cave | Klinklang | 10% | 34% |
 
 ## Dupes Clause
 
 - Owning a family removes it from every later table, and its share goes to the rest. Catch common, narrow tables first to clean up the wide ones.
 - Sea routes share the same fish, so by Split 8 most of a route's common slots are dupes and the 5%, 4% and 1% slots become likely. This is the main way to reach Lapras and Dratini.
-- The trades and gifts count as families too: Geodude or Rhyhorn, Lileep or Anorith, Dwebble and Skorupi all remove slots later on.
+- The trades and gifts count as families too: Geodude or Rhyhorn, Lillipup/Glameow/Buneary, Skorupi, the ranch egg, Eevee, Togepi/Elekid/Magby, Tyrantrum or Aurorus and Metang all remove slots later on.
 
 ## Places worth saving
 
@@ -56,8 +56,8 @@ The average tier (1 to 5) of the best table when the place opens, against the be
 | Place | Opens | Now | Later table | Later |
 |---|---|---|---|---|
 | Route 102 | Split 1 | 2.4 | Surf, Route 102, Split 6 | 3.5 |
-| Route 118 | Split 4 | 2.4 | Grass / cave, Route 118, Split 6 | 2.8 |
 | Route 117 | Split 4 | 3.2 | Surf, Route 117, Split 6 | 3.6 |
+| Route 118 | Split 4 | 2.4 | Grass / cave, Route 118, Split 6 | 2.8 |
 | Meteor Falls | Split 5 | 2.9 | Grass / cave, Meteor Falls B1F 2R, Split 8 | 3.2 |
 
 Saving a place costs you a team member until then. Places with only one table never gain from waiting.
@@ -74,7 +74,7 @@ Families at 60% or more of a table before any Dupes Clause:
 
 | Split | Place | Method | Family | Chance | Tier |
 |---|---|---|---|---|---|
-| Split 1 | Littleroot Town | Good Rod | Omanyte | 60% | B |
+| Split 1 | Littleroot Town | Good Rod | Relicanth | 60% | C |
 | Split 1 | Petalburg City | Good Rod | Azurill | 100% | A |
 | Split 1 | Petalburg Coast | Good Rod | Shellder | 60% | B |
 | Split 1 | Route 102 | Good Rod | Goldeen | 80% | C |
@@ -207,7 +207,7 @@ Families at 60% or more of a table before any Dupes Clause:
 
 ## Exploits to know about
 
-- **Rare Candies + Repel**: any lead can sit at the exact level. The tables put mid-tier Pokemon on the Repel slots for this reason; the S-tier ones are never on them in the new tables.
+- **Endless Candy + Repel**: any lead can sit at the exact level. The tables put mid-tier Pokemon on the Repel slots for this reason; the S-tier ones are never on them in the new tables.
 - **Dragontide Isle grass and Moonfen Mire** use one Pokemon per level, so Repel is much stronger there (see the table above).
 - **Lead abilities work as in recent games**: Magnet Pull and Static pull Steel and Electric types, Flash Fire pulls Fire, Storm Drain pulls Water, Harvest pulls Grass, Synchronize copies natures.
 - **Floors of one cave can differ** (Mt. Pyre, Safari Zone, Shoal Cave, Meteor Falls). Walk to the floor you want before your first encounter.

@@ -32,6 +32,7 @@
 #include "random.h"
 #include "save.h"
 #include "script.h"
+#include "script_pokemon_util.h"
 #include "sound.h"
 #include "string_util.h"
 #include "strings.h"
@@ -150,7 +151,6 @@ enum {
 struct InGameTrade {
     u8 nickname[POKEMON_NAME_LENGTH + 1];
     u16 species;
-    u8 ivs[NUM_STATS];
     u8 abilityNum;
     u32 otId;
     u8 conditions[CONTEST_CATEGORIES_COUNT];
@@ -3096,9 +3096,9 @@ static void TradeMons(u8 playerPartyIdx, u8 partnerPartyIdx)
 
     SWAP(*playerMon, *partnerMon, sTradeAnim->tempMon);
 
-    // By default, a Pokémon received from a trade will have 70 Friendship.
+    // BOFA: like every other Pokémon, a traded one has full friendship.
     // Eggs use Friendship to track egg cycles, so don't set this on Eggs.
-    friendship = 70;
+    friendship = MAX_FRIENDSHIP;
     if (!GetMonData(playerMon, MON_DATA_IS_EGG))
         SetMonData(playerMon, MON_DATA_FRIENDSHIP, &friendship);
 
@@ -4535,16 +4535,18 @@ static void CreateInGameTradePokemonInternal(u8 whichPlayerMon, u8 whichInGameTr
     struct Mail mail;
     u8 metLocation = METLOC_IN_GAME_TRADE;
     u8 mailNum;
+    u8 ivs[NUM_STATS];
     struct Pokemon *pokemon = &gEnemyParty[0];
 
     CreateMon(pokemon, inGameTrade->species, level, USE_RANDOM_IVS, TRUE, inGameTrade->personality, OT_ID_PRESET, inGameTrade->otId);
 
-    SetMonData(pokemon, MON_DATA_HP_IV, &inGameTrade->ivs[0]);
-    SetMonData(pokemon, MON_DATA_ATK_IV, &inGameTrade->ivs[1]);
-    SetMonData(pokemon, MON_DATA_DEF_IV, &inGameTrade->ivs[2]);
-    SetMonData(pokemon, MON_DATA_SPEED_IV, &inGameTrade->ivs[3]);
-    SetMonData(pokemon, MON_DATA_SPATK_IV, &inGameTrade->ivs[4]);
-    SetMonData(pokemon, MON_DATA_SPDEF_IV, &inGameTrade->ivs[5]);
+    RollGiftMonIVs(ivs);
+    SetMonData(pokemon, MON_DATA_HP_IV, &ivs[0]);
+    SetMonData(pokemon, MON_DATA_ATK_IV, &ivs[1]);
+    SetMonData(pokemon, MON_DATA_DEF_IV, &ivs[2]);
+    SetMonData(pokemon, MON_DATA_SPEED_IV, &ivs[3]);
+    SetMonData(pokemon, MON_DATA_SPATK_IV, &ivs[4]);
+    SetMonData(pokemon, MON_DATA_SPDEF_IV, &ivs[5]);
     SetMonData(pokemon, MON_DATA_NICKNAME, inGameTrade->nickname);
     SetMonData(pokemon, MON_DATA_OT_NAME, inGameTrade->otName);
     SetMonData(pokemon, MON_DATA_OT_GENDER, &inGameTrade->otGender);

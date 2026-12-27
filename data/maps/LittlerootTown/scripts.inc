@@ -2053,7 +2053,7 @@ LittlerootTown_EventScript_SuppliesMan::
 # 1027 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LittlerootTown_Text_SuppliesManIntro, MSGBOX_DEFAULT
 # 1028 "data/maps/LittlerootTown/scripts.pory"
-	giveitem ITEM_RARE_CANDY, 900
+	call Common_EventScript_GiveEndlessCandy
 # 1029 "data/maps/LittlerootTown/scripts.pory"
 	giveitem ITEM_MAX_REPEL, 900
 # 1030 "data/maps/LittlerootTown/scripts.pory"

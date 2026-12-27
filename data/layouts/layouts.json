@@ -4620,6 +4620,116 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/FrostveilCavern_Lake/border.bin",
       "blockdata_filepath": "data/layouts/FrostveilCavern_Lake/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_STUDY",
+      "name": "BossRoom_Study_Layout",
+      "width": 16,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_OceanicMuseum",
+      "border_filepath": "data/layouts/BossRoom_Study/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Study/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_CELLAR",
+      "name": "BossRoom_Cellar_Layout",
+      "width": 17,
+      "height": 12,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_InsideShip",
+      "border_filepath": "data/layouts/BossRoom_Cellar/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Cellar/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_CASINO",
+      "name": "BossRoom_Casino_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_MauvilleGameCorner",
+      "border_filepath": "data/layouts/BossRoom_Casino/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Casino/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_BATHHOUSE",
+      "name": "BossRoom_Bathhouse_Layout",
+      "width": 15,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lavaridge",
+      "border_filepath": "data/layouts/BossRoom_Bathhouse/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Bathhouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_TREETOP",
+      "name": "BossRoom_Treetop_Layout",
+      "width": 12,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/BossRoom_Treetop/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Treetop/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_OBSERVATORY",
+      "name": "BossRoom_Observatory_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/BossRoom_Observatory/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Observatory/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOSS_ROOM_SHRINE",
+      "name": "BossRoom_Shrine_Layout",
+      "width": 21,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/BossRoom_Shrine/border.bin",
+      "blockdata_filepath": "data/layouts/BossRoom_Shrine/map.bin"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_HOUSE1_BOSS",
+      "name": "RustboroCity_House1_Boss_Layout",
+      "width": 13,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/RustboroCity_House1_Boss/border.bin",
+      "blockdata_filepath": "data/layouts/RustboroCity_House1_Boss/map.bin"
+    },
+    {
+      "id": "LAYOUT_DEWFORD_TOWN_HOUSE2_BOSS",
+      "name": "DewfordTown_House2_Boss_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/DewfordTown_House2_Boss/border.bin",
+      "blockdata_filepath": "data/layouts/DewfordTown_House2_Boss/map.bin"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_HOUSE_BOSS",
+      "name": "LavaridgeTown_House_Boss_Layout",
+      "width": 10,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/LavaridgeTown_House_Boss/border.bin",
+      "blockdata_filepath": "data/layouts/LavaridgeTown_House_Boss/map.bin"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_HOUSE1_BOSS",
+      "name": "MossdeepCity_House1_Boss_Layout",
+      "width": 11,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/MossdeepCity_House1_Boss/border.bin",
+      "blockdata_filepath": "data/layouts/MossdeepCity_House1_Boss/map.bin"
     }
   ]
 }

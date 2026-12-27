@@ -110,7 +110,14 @@
     "MoonfenMire",
     "HollowbrookCemetery",
     "HollowbrookCemetery_Crypt",
-    "DragontideIsle"
+    "DragontideIsle",
+    "BossRoom_Study",
+    "BossRoom_Cellar",
+    "BossRoom_Casino",
+    "BossRoom_Bathhouse",
+    "BossRoom_Treetop",
+    "BossRoom_Observatory",
+    "BossRoom_Shrine"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",

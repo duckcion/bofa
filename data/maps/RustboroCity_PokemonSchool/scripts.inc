@@ -55,7 +55,7 @@ RustboroCity_PokemonSchool_EventScript_GameboyKid1::
 	end
 
 RustboroCity_PokemonSchool_EventScript_GameboyKid2::
-	msgbox RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot, MSGBOX_NPC
+	msgbox RustboroCity_PokemonSchool_Text_NeverTradeMine, MSGBOX_NPC
 	end
 
 RustboroCity_PokemonSchool_EventScript_RichBoy::
@@ -263,9 +263,9 @@ RustboroCity_PokemonSchool_Text_TradingRightNow:
 	.string "I'm trading POKéMON with my friend\n"
 	.string "right now.$"
 
-RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
-	.string "I always wanted a SEEDOT, and\n"
-	.string "I'm finally getting one!$"
+RustboroCity_PokemonSchool_Text_NeverTradeMine:
+	.string "My friend wants to trade, but I could\n"
+	.string "never give up my POKéMON!$"
 
 RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems:
 	.string "POKéMON can hold items, but they\n"

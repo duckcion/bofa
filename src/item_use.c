@@ -853,10 +853,29 @@ void ItemUseOutOfBattle_PPUp(u8 taskId)
     SetUpItemUseCallback(taskId);
 }
 
+static void Task_OpenRegisteredEndlessCandy(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        CleanupOverworldWindowsAndTilemaps();
+        OpenPartyMenuForRegisteredCandy();
+        DestroyTask(taskId);
+    }
+}
+
 void ItemUseOutOfBattle_RareCandy(u8 taskId)
 {
     gItemUseCB = ItemUseCB_RareCandy;
-    SetUpItemUseCallback(taskId);
+    if (gTasks[taskId].tUsingRegisteredKeyItem == TRUE) // Endless Candy on SELECT
+    {
+        gFieldCallback = FieldCB_ReturnToFieldNoScript;
+        FadeScreen(FADE_TO_BLACK, 0);
+        gTasks[taskId].func = Task_OpenRegisteredEndlessCandy;
+    }
+    else
+    {
+        SetUpItemUseCallback(taskId);
+    }
 }
 
 void ItemUseOutOfBattle_DynamaxCandy(u8 taskId)

@@ -34,7 +34,6 @@ MauvilleCity_Mart_Pokemart:
 	.2byte ITEM_SHINY_STONE
 	.2byte ITEM_DUSK_STONE
 	.2byte ITEM_DAWN_STONE
-	.2byte ITEM_RARE_CANDY
 	pokemartlistend
 
 MauvilleCity_Mart_EventScript_ExpertM::

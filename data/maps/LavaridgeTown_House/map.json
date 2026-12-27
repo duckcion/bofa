@@ -1,7 +1,7 @@
 {
   "id": "MAP_LAVARIDGE_TOWN_HOUSE",
   "name": "LavaridgeTown_House",
-  "layout": "LAYOUT_HOUSE3",
+  "layout": "LAYOUT_LAVARIDGE_TOWN_HOUSE_BOSS",
   "music": "MUS_OLDALE",
   "region_map_section": "MAPSEC_LAVARIDGE_TOWN",
   "requires_flash": false,
@@ -52,6 +52,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "LavaridgeTown_House_EventScript_MimicTutor",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_EXPERT_F",
+      "x": 4,
+      "y": 2,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LavaridgeTown_House_EventScript_SukiGuard",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -68,6 +81,13 @@
       "elevation": 0,
       "dest_map": "MAP_LAVARIDGE_TOWN",
       "dest_warp_id": "4"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_BOSS_ROOM_BATHHOUSE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

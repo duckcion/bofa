@@ -48,3 +48,30 @@ Common_EventScript_NoMoreRoomForPokemon::
 	msgbox gText_NoMoreRoomForPokemon, MSGBOX_DEFAULT
 	release
 	end
+
+@ Call right after givemon, with the species in VAR_TEMP_TRANSFERRED_SPECIES: fanfare, nickname prompt, PC message.
+@ Returns only if the Pokemon was received; with no room anywhere it ends the script, so set the "received" flag afterwards.
+Common_EventScript_ReceiveGiftMon::
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+	copyvar VAR_0x8006, VAR_RESULT
+	bufferspeciesname STR_VAR_2, VAR_TEMP_TRANSFERRED_SPECIES
+	playfanfare MUS_OBTAIN_ITEM
+	message Common_Text_PlayerReceivedGiftMon
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, VAR_TEMP_TRANSFERRED_SPECIES
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_0x8006, MON_GIVEN_TO_PC, Common_EventScript_ReceiveGiftMonPC
+	goto_if_eq VAR_RESULT, NO, Common_EventScript_ReceiveGiftMonEnd
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+Common_EventScript_ReceiveGiftMonEnd::
+	return
+
+Common_EventScript_ReceiveGiftMonPC::
+	call_if_eq VAR_RESULT, YES, Common_EventScript_NameReceivedBoxMon
+	call Common_EventScript_TransferredToPC
+	return
+
+Common_Text_PlayerReceivedGiftMon:
+	.string "{PLAYER} received {STR_VAR_2}!$"

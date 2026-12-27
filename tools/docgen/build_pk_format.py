@@ -44,6 +44,8 @@ sys.path.insert(0, HERE)
 import extract as X  # noqa: E402
 import custom_locations  # noqa: E402
 import item_sheet  # noqa: E402
+import optional_bosses  # noqa: E402
+from optional_bosses import BOSSES  # noqa: E402
 import split1_plan as plan  # noqa: E402
 
 DECOMP = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -212,6 +214,9 @@ def sprite_formula(species, size=None):
 def pretty_loc(loc):
     if blank(loc) or str(loc).startswith("UNVERIFIED"):
         return "Unknown Location (no script reference)"
+    for b in BOSSES:
+        if b[0] in str(loc):
+            return f"{b[3]} - {b[5]}"
     parts = []
     loc = str(loc).replace("AquaHideout_UnusedRubyMap", "OldMagmaBase_Room")
     for piece in str(loc).split(", "):
@@ -260,6 +265,9 @@ def trainer_loc_key(t):
 
 def loc_key(loc):
     loc = "" if blank(loc) else str(loc)
+    for b in BOSSES:      # optional bosses come right before the gym, after everything else in the split
+        if b[0] in loc:
+            return (True, -1, -1, [], b[0])
     first = loc.split(", ")[0]
     base = first.split("_")[0]
     is_gym = "_Gym" in loc
@@ -1069,6 +1077,8 @@ STORY_FIGHTS = {"TRAINER_MATT_MUSEUM", "TRAINER_GRUNT_MT_CHIMNEY_2", "TRAINER_GR
 def trainer_title(t):
     name = str(t["Trainer"]).title()
     cls = "" if blank(t["Class"]) else str(t["Class"])
+    if any(b[0] in str(t["Location"]) for b in BOSSES):
+        cls = "PKMN Trainer"      # the class shares its ID with Rival
     title = f"{cls} {name}".strip()
     tid = str(t["Trainer ID"])
     if tid in _REMATCH_TIER:
@@ -1424,7 +1434,8 @@ def merge_rival_variants(trainers):
     """The game keeps one rival fight per gender x starter; BOFA gives them all one team. Show one card."""
     out, seen = [], {}
     for t in trainers:
-        if str(t.get("Class")) != "Rival" or "WALLY" in str(t.get("Trainer ID")):
+        # The Rival class is also "PKMN TRAINER", so go by ID: Wally, Red and the optional bosses use it too.
+        if str(t.get("Class")) != "Rival" or not re.search("BRENDAN|MAY", str(t.get("Trainer ID"))):
             out.append(t)
             continue
         key = tuple((str(m["Species"]), str(m["Level"]), str(m.get("Held Item"))) for m in t["mons"])
@@ -1555,6 +1566,13 @@ for name, sp, vals in [("Custom locations, Split 4 on", None, None)] + custom_lo
         ws.row_dimensions[rr].height = 13.5 * (len(v) // 100 + 1) + 5
         rr += 1
     rr += 1
+
+# ---- Optional Bosses
+plain_sheet("Optional Bosses", pd.DataFrame(
+    [{"Split": f"Split {s}", "Boss": n, "Town": t, "How to get in": way, "Room": room, "Opens": opens,
+      "Closes": f"When you beat {optional_bosses.LEADERS[s]}", "Ace Lv": ace,
+      "Reward": ", ".join(["1 Rare Candy", "1 Heart Scale"] + [item_sheet.label(i) for i in extra] + ([mon] if mon else []))}
+     for _, n, s, t, way, room, ace, opens, extra, mon in BOSSES]), [10, 12, 18, 62, 22, 48, 26, 8, 70])
 
 # ---- Gift Pokemon (BOFA detail list behind Non-Wild Encounters)
 gift_df = pd.DataFrame([g for g in plan.GIFT_POKEMON], columns=["Split", "Location", "How you get it", "You give",

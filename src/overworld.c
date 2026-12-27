@@ -1776,6 +1776,20 @@ static void FieldCB_FadeTryShowMapPopup(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
+// BOFA: saves from before the Endless Candy existed carry hundreds of free Rare Candies.
+static void SwapOldRareCandiesForEndlessCandy(void)
+{
+    if ((FlagGet(FLAG_RECEIVED_STARTER_SUPPLIES) || FlagGet(FLAG_SYS_POKEDEX_GET)) && !CheckBagHasItem(ITEM_ENDLESS_CANDY, 1))
+    {
+        if (AddBagItem(ITEM_ENDLESS_CANDY, 1))
+        {
+            u32 count = CountTotalItemQuantityInBag(ITEM_RARE_CANDY);
+            if (count != 0)
+                RemoveBagItem(ITEM_RARE_CANDY, count);
+        }
+    }
+}
+
 void CB2_ContinueSavedGame(void)
 {
     u8 trainerHillMapId;
@@ -1786,6 +1800,7 @@ void CB2_ContinueSavedGame(void)
     if (gSaveFileStatus == SAVE_STATUS_ERROR)
         ResetWinStreaks();
 
+    SwapOldRareCandiesForEndlessCandy();
     LoadSaveblockMapHeader();
     ClearDiveAndHoleWarps();
     trainerHillMapId = GetCurrentTrainerHillMapId();

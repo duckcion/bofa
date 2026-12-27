@@ -290,7 +290,7 @@
 #define FLAG_RECEIVED_TM_HIDDEN_POWER        0x108
 #define FLAG_RECEIVED_TM_TORMENT             0x109
 #define FLAG_RECEIVED_LAVARIDGE_EGG          0x10A
-#define FLAG_RECEIVED_REVIVED_FOSSIL_MON     0x10B
+#define FLAG_RECEIVED_STRAY_PET              0x10B // BOFA: the pet that runs into you in Petalburg after Norman
 #define FLAG_SECRET_BASE_REGISTRY_ENABLED    0x10C
 #define FLAG_RECEIVED_TM_THIEF               0x10D
 #define FLAG_CONTEST_SKETCH_CREATED          0x10E  // Set but never read
@@ -360,8 +360,8 @@
 #define NUM_WONDER_CARD_FLAGS                (1 + FLAG_WONDER_CARD_UNUSED_17 - FLAG_RECEIVED_AURORA_TICKET)
 
 #define FLAG_MIRAGE_TOWER_VISIBLE            0x14E
-#define FLAG_CHOSE_ROOT_FOSSIL               0x14F
-#define FLAG_CHOSE_CLAW_FOSSIL               0x150
+#define FLAG_CHOSE_JAW_FOSSIL               0x14F
+#define FLAG_CHOSE_SAIL_FOSSIL               0x150
 #define FLAG_RECEIVED_POWDER_JAR             0x151
 
 #define FLAG_CHOSEN_MULTI_BATTLE_NPC_PARTNER 0x152
@@ -667,7 +667,7 @@
 #define FLAG_HIDDEN_ITEM_PETALBURG_COAST_HEART_SCALE  (FLAG_HIDDEN_ITEMS_START + 0x78)
 #define FLAG_HIDDEN_ITEM_VIRIDIAN_FOREST_CHILAN_BERRY  (FLAG_HIDDEN_ITEMS_START + 0x79)
 #define FLAG_HIDDEN_ITEM_PETALBURG_WOODS_SILVER_POWDER  (FLAG_HIDDEN_ITEMS_START + 0x7A)
-#define FLAG_HIDDEN_ITEM_RUSTURF_TUNNEL_SPELL_TAG  (FLAG_HIDDEN_ITEMS_START + 0x7B)
+#define FLAG_HIDDEN_ITEM_PETALBURG_WOODS_HEART_SCALE  0x26F // BOFA scale plan (was FLAG_HIDDEN_ITEM_RUSTURF_TUNNEL_SPELL_TAG)
 #define FLAG_HIDDEN_ITEM_RUSTBORO_GYM_RARE_CANDY  (FLAG_HIDDEN_ITEMS_START + 0x7C)
 #define FLAG_HIDDEN_ITEM_HOLLOWBROOK_HEART_SCALE  (FLAG_HIDDEN_ITEMS_START + 0x7D) // 0x271
 #define FLAG_ITEM_HOLLOWBROOK_ULTRA_BALL 0x272
@@ -740,10 +740,10 @@
 #define FLAG_HIDDEN_ITEM_CEMETERY_MAX_ELIXIR  0x2B5 // BOFA custom locations
 #define FLAG_ITEM_DRAGONTIDE_DRAGON_FANG  0x2B6 // BOFA custom locations
 #define FLAG_ITEM_DRAGONTIDE_HABAN_BERRY  0x2B7 // BOFA custom locations
-#define FLAG_UNUSED_0x2B8  0x2B8 // Unused Flag
-#define FLAG_UNUSED_0x2B9  0x2B9 // Unused Flag
-#define FLAG_UNUSED_0x2BA  0x2BA // Unused Flag
-#define FLAG_UNUSED_0x2BB  0x2BB // Unused Flag
+#define FLAG_HIDDEN_ITEM_ROUTE_116_HEART_SCALE  0x2B8 // BOFA scale plan (was FLAG_UNUSED_0x2B8)
+#define FLAG_HIDDEN_ITEM_HONEYWIND_MEADOW_HEART_SCALE  0x2B9 // BOFA scale plan (was FLAG_UNUSED_0x2B9)
+#define FLAG_HIDDEN_ITEM_JAGGED_PASS_HEART_SCALE  0x2BA // BOFA scale plan (was FLAG_UNUSED_0x2BA)
+#define FLAG_HIDDEN_ITEM_ROUTE_120_HEART_SCALE  0x2BB // BOFA scale plan (was FLAG_UNUSED_0x2BB)
 
 // Event Flags
 #define FLAG_HIDE_ROUTE_101_BIRCH_STARTERS_BAG                      0x2BC
@@ -770,13 +770,13 @@
 #define FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH                  0x2D1
 #define FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM          0x2D2
 #define FLAG_HIDE_ROUTE_103_RIVAL                                   0x2D3
-#define FLAG_HIDE_PETALBURG_WOODS_DEVON_EMPLOYEE                    0x2D4
-#define FLAG_HIDE_PETALBURG_WOODS_AQUA_GRUNT                        0x2D5
+#define FLAG_HIDDEN_ITEM_ROUTE_123_HEART_SCALE  0x2D4 // BOFA scale plan (was FLAG_HIDE_PETALBURG_WOODS_DEVON_EMPLOYEE)
+#define FLAG_HIDDEN_ITEM_MT_PYRE_EXTERIOR_HEART_SCALE  0x2D5 // BOFA scale plan (was FLAG_HIDE_PETALBURG_WOODS_AQUA_GRUNT)
 #define FLAG_HIDE_PETALBURG_CITY_WALLY                              0x2D6
 #define FLAG_HIDE_MOSSDEEP_CITY_STEVENS_HOUSE_INVISIBLE_NINJA_BOY   0x2D7
 #define FLAG_HIDE_PETALBURG_CITY_WALLYS_MOM                         0x2D8
 
-#define FLAG_UNUSED_0x2D9                                           0x2D9 // Unused Flag
+#define FLAG_REVIVED_MUSEUM_FOSSIL                                  0x2D9 // BOFA: revived a Jaw or Sail Fossil at the Oceanic Museum
 
 #define FLAG_HIDE_LILYCOVE_FAN_CLUB_INTERVIEWER                     0x2DA
 #define FLAG_HIDE_RUSTBORO_CITY_AQUA_GRUNT                          0x2DB
@@ -1011,8 +1011,8 @@
 #define FLAG_HIDE_ROUTE_111_SECRET_POWER_MAN                        0x3C0
 #define FLAG_HIDE_SLATEPORT_MUSEUM_POPULATION                       0x3C1
 #define FLAG_HIDE_LILYCOVE_DEPARTMENT_STORE_ROOFTOP_SALE_WOMAN      0x3C2
-#define FLAG_HIDE_MIRAGE_TOWER_ROOT_FOSSIL                          0x3C3
-#define FLAG_HIDE_MIRAGE_TOWER_CLAW_FOSSIL                          0x3C4
+#define FLAG_HIDE_MIRAGE_TOWER_JAW_FOSSIL                          0x3C3
+#define FLAG_HIDE_MIRAGE_TOWER_SAIL_FOSSIL                          0x3C4
 #define FLAG_HIDE_SLATEPORT_CITY_OCEANIC_MUSEUM_FAMILIAR_AQUA_GRUNT 0x3C5
 #define FLAG_HIDE_ROUTE_118_STEVEN                                  0x3C6
 #define FLAG_HIDE_MOSSDEEP_CITY_STEVENS_HOUSE_STEVEN                0x3C7
@@ -1178,7 +1178,7 @@
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MASTER_BALL                 0x465 // Unused Flag, leftover from the Ruby Magma hideout
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MAX_ELIXIR                  0x466 // Unused Flag, leftover from the Ruby Magma hideout
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B2F_NEST_BALL                   0x467 // Unused Flag, leftover from the Ruby Magma hideout
-#define FLAG_UNUSED_0x468                                           0x468 // Unused Flag
+#define FLAG_HIDE_PETALBURG_CITY_STRAY_PET 0x468 // BOFA
 #define FLAG_ITEM_MT_PYRE_2F_ULTRA_BALL                             0x469
 #define FLAG_ITEM_MT_PYRE_4F_SEA_INCENSE                            0x46A
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_WEST_MAX_REVIVE                 0x46B
@@ -1186,16 +1186,16 @@
 #define FLAG_ITEM_MOSSDEEP_STEVENS_HOUSE_HM08                       0x46D // Unused Flag, leftover from R/S. HM08 is given to the player directly in Emerald
 #define FLAG_ITEM_ROUTE_119_NUGGET                                  0x46E
 #define FLAG_ITEM_ROUTE_104_POTION                                  0x46F
-#define FLAG_UNUSED_0x470                                           0x470 // Unused Flag
+#define FLAG_RECEIVED_ROUTE117_EGG 0x470 // BOFA: the rancher's random egg
 #define FLAG_ITEM_ROUTE_103_PP_UP                                   0x471
-#define FLAG_UNUSED_0x472                                           0x472 // Unused Flag
+#define FLAG_ITEM_ROUTE_113_HEART_SCALE  0x472 // BOFA scale plan (was FLAG_UNUSED_0x472)
 #define FLAG_ITEM_ROUTE_108_STAR_PIECE                              0x473
 #define FLAG_ITEM_ROUTE_109_POTION                                  0x474
 #define FLAG_ITEM_ROUTE_110_ELIXIR                                  0x475
 #define FLAG_ITEM_ROUTE_111_ELIXIR                                  0x476
 #define FLAG_ITEM_ROUTE_113_HYPER_POTION                            0x477
 #define FLAG_ITEM_ROUTE_115_HEAL_POWDER                             0x478
-#define FLAG_UNUSED_0x479                                           0x479 // Unused Flag
+#define FLAG_ITEM_ROUTE_114_HEART_SCALE  0x479 // BOFA scale plan (was FLAG_UNUSED_0x479)
 #define FLAG_ITEM_ROUTE_116_POTION                                  0x47A
 #define FLAG_ITEM_ROUTE_119_ELIXIR_2                                0x47B
 #define FLAG_ITEM_ROUTE_120_REVIVE                                  0x47C
@@ -1239,14 +1239,14 @@
 #define FLAG_ITEM_MOSSDEEP_CITY_TM_DAZZLING_GLEAM                   0x4A1
 #define FLAG_ITEM_ROUTE_120_TM_FOUL_PLAY                            0x4A2
 #define FLAG_ITEM_SOOTOPOLIS_CITY_TM_VOLT_SWITCH                    0x4A3
-#define FLAG_UNUSED_0x4A4                                           0x4A4 // Unused Flag
-#define FLAG_UNUSED_0x4A5                                           0x4A5 // Unused Flag
-#define FLAG_UNUSED_0x4A6                                           0x4A6 // Unused Flag
-#define FLAG_UNUSED_0x4A7                                           0x4A7 // Unused Flag
-#define FLAG_UNUSED_0x4A8                                           0x4A8 // Unused Flag
-#define FLAG_UNUSED_0x4A9                                           0x4A9 // Unused Flag
-#define FLAG_UNUSED_0x4AA                                           0x4AA // Unused Flag
-#define FLAG_UNUSED_0x4AB                                           0x4AB // Unused Flag
+#define FLAG_MET_SCALE_TRADER 0x4A4 // BOFA: heard the scale trader's explanation
+#define FLAG_RECEIVED_DORIAN_REWARD 0x4A5 // BOFA: optional boss, split 2
+#define FLAG_RECEIVED_VESPER_REWARD 0x4A6 // BOFA: optional boss, split 3
+#define FLAG_RECEIVED_ROYCE_REWARD 0x4A7 // BOFA: optional boss, split 4
+#define FLAG_RECEIVED_SUKI_REWARD 0x4A8 // BOFA: optional boss, split 5
+#define FLAG_RECEIVED_THORNE_REWARD 0x4A9 // BOFA: optional boss, split 6
+#define FLAG_RECEIVED_CELESTE_REWARD 0x4AA // BOFA: optional boss, split 7
+#define FLAG_RECEIVED_RED_REWARD 0x4AB // BOFA: optional boss, split 8
 #define FLAG_UNUSED_0x4AC                                           0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD                                           0x4AD // Unused Flag
 #define FLAG_UNUSED_0x4AE                                           0x4AE // Unused Flag

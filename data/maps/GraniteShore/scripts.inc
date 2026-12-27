@@ -25,9 +25,9 @@ GraniteShore_EventScript_RancherAndy::
 # 18 "data/maps/GraniteShore/scripts.pory"
 	copyvar VAR_0x8008, VAR_RESULT
 # 19 "data/maps/GraniteShore/scripts.pory"
-	givemon SPECIES_DWEBBLE, 20, nature=NATURE_ADAMANT, abilityNum=0, hpIv=31, atkIv=31, defIv=31, speedIv=31, spAtkIv=31, spDefIv=31, move1=MOVE_ROCK_BLAST, move2=MOVE_BUG_BITE, move3=MOVE_PIN_MISSILE, move4=MOVE_PROTECT
+	givemon SPECIES_SKORUPI, 20, nature=NATURE_JOLLY, abilityNum=0, move1=MOVE_POISON_JAB, move2=MOVE_LEECH_LIFE, move3=MOVE_BITE, move4=MOVE_SLASH
 # 20 "data/maps/GraniteShore/scripts.pory"
-	msgbox GraniteShore_Text_RancherAndyDwebble, MSGBOX_DEFAULT
+	msgbox GraniteShore_Text_RancherAndySkorupi, MSGBOX_DEFAULT
 # 21 "data/maps/GraniteShore/scripts.pory"
 	goto_if_ne VAR_RESULT, MON_GIVEN_TO_PARTY, GraniteShore_EventScript_RancherAndySkipLocation
 # 22 "data/maps/GraniteShore/scripts.pory"
@@ -83,9 +83,9 @@ GraniteShore_Text_RancherAndyOffer:
 # 47 "data/maps/GraniteShore/scripts.pory"
 	.string "rocks down by the tide line.\p"
 # 48 "data/maps/GraniteShore/scripts.pory"
-	.string "Little fella hauls its own boulder\n"
+	.string "A SKORUPI. Armored shell, thick as\n"
 # 49 "data/maps/GraniteShore/scripts.pory"
-	.string "around. Won't be shifted for anything.\p"
+	.string "bark, and pincers that won't let go.\p"
 # 50 "data/maps/GraniteShore/scripts.pory"
 	.string "Reckon it'd rather travel than sit\n"
 # 51 "data/maps/GraniteShore/scripts.pory"
@@ -93,13 +93,13 @@ GraniteShore_Text_RancherAndyOffer:
 # 52 "data/maps/GraniteShore/scripts.pory"
 
 # 53 "data/maps/GraniteShore/scripts.pory"
-GraniteShore_Text_RancherAndyDwebble:
+GraniteShore_Text_RancherAndySkorupi:
 # 54 "data/maps/GraniteShore/scripts.pory"
 	.string "RANCHER ANDY: Ha! Good.\p"
 # 55 "data/maps/GraniteShore/scripts.pory"
-	.string "That shell of its takes a hit better\n"
+	.string "Keep it fed and it'll grow into\n"
 # 56 "data/maps/GraniteShore/scripts.pory"
-	.string "than any beast I ever raised.$"
+	.string "something fierce. Mind its tail!$"
 # 57 "data/maps/GraniteShore/scripts.pory"
 
 # 58 "data/maps/GraniteShore/scripts.pory"

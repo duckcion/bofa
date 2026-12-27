@@ -50,7 +50,7 @@ Each split has 1-4 cap bosses. Regular trainers ramp from the last cap up to abo
 | | Archie, Seafloor Cavern | 91 (R&B 90) |
 | | Juan | 93 (R&B 93) |
 | 9 Elite Four | **Wally, Victory Road** | 97 (R&B Vito 97) |
-| | Elite Four and Champion Wallace, all about 99-100 as in R&B | 100 |
+| | Elite Four and Champion Garett, all exactly 100 | 100 |
 
 The curve follows Run & Bun's boss caps from `Trainer Battles.xlsx`. Its third badge is at 35, the same as your Brawly, so after that each BOFA cap sits at or within a level or two of the matching R&B boss. Only R&B's spacing and levels are used. None of its teams are, since they use Gen 7+ Pokémon and Megas.
 

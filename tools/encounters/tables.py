@@ -11,59 +11,59 @@ Several maps separated by commas share one table. Splits 1-3 grass and rod table
 LAND = """
 # ---- Split 4 (caps 41 / 44 / 47)
 ROUTE110 | 4 | 34-36 | Blitzle Gulpin Abra Doduo Meowth^ Poochyena Plusle^ Minun^ Elekid Voltorb Mime_Jr Mime_Jr
-ROUTE117 | 4 | 35-37 | Bunnelby Ledyba Aipom^ Lillipup Togepi Illumise^ Ralts Miltank^ Scatterbug Volbeat^ Chansey Chansey
+ROUTE117 | 4 | 35-37 | Bunnelby Ledyba Aipom^ Lillipup Togepi Illumise^ Ralts Miltank^ Scatterbug Volbeat^ Shinx Shinx
 # ---- Split 5 (caps 54 / 56 / 58)
 ROUTE112 | 5 | 44-46 | Ponyta Numel Machop Cubone^ Meowth Rattata^ Girafarig Kangaskhan^ Miltank Tauros^ Chimchar Chimchar
 FIERY_PATH | 5 | 45-47 | Slugma Koffing Grimer Magby^ Heatmor Pansear^ Darumaka^ Torkoal Growlithe Vulpix Torchic Torchic
 ROUTE113 | 5 | 45-47 | Spinda Nincada Dunsparce^ Torkoal Klink Heatmor^ Drilbur^ Pawniard Durant Durant Larvesta Larvesta
 ROUTE114 | 5 | 45-47 | Seviper Zangoose Teddiursa Seedot^ Swablu Surskit^ Lickitung Lotad^ Stantler^ Snubbull Chespin Chespin
 METEOR_FALLS_1F_1R | 5 | 46-48 | Zubat Solrock Lunatone Clefairy^ Baltoy Elgyem Munna^ Carbink Sigilyph^ Sigilyph^ Bagon Bagon
-JAGGED_PASS | 5 | 47-49 | Machop Rhyhorn Skorupi Numel^ Diglett Spoink^ Houndour^ Whismur Scraggy Magby^ Fennekin Fennekin
+JAGGED_PASS | 5 | 47-49 | Machop Rhyhorn Torkoal Numel^ Diglett Spoink^ Houndour^ Whismur Scraggy Magby^ Fennekin Fennekin
 # ---- Split 6 (caps 66 / 70), after Surf and the Go-Goggles
-ROUTE111 | 6 | 56-58 | Cacnea Hippopotas Baltoy Skorupi^ Maractus^ Trapinch Sandile^ Helioptile Sigilyph Darumaka^ Gible Gible
-MIRAGE_TOWER_1F,MIRAGE_TOWER_2F | 6 | 57-59 | Baltoy Dwebble Yamask Golett^ Trapinch Bronzor^ Sandshrew^ Hippopotas Lileep Anorith^ Archen Aerodactyl
-MIRAGE_TOWER_3F,MIRAGE_TOWER_4F | 6 | 58-60 | Baltoy Yamask Golett Dwebble^ Omanyte^ Kabuto Lileep Anorith^ Shieldon Cranidos^ Archen Aerodactyl
-ROUTE118 | 6 | 56-58 | Electrike Girafarig Tauros Kecleon^ Lillipup Bouffalant Pachirisu^ Blitzle^ Zigzagoon^ Kangaskhan Eevee Eevee
+ROUTE111 | 6 | 56-58 | Cacnea Hippopotas Baltoy Gligar^ Maractus^ Trapinch Sandile^ Helioptile Sigilyph Darumaka^ Gible Gible
+MIRAGE_TOWER_1F,MIRAGE_TOWER_2F | 6 | 57-59 | Baltoy Dwebble Yamask Golett^ Trapinch Bronzor^ Sandshrew^ Hippopotas Sigilyph Darumaka^ Gible Larvesta
+MIRAGE_TOWER_3F,MIRAGE_TOWER_4F | 6 | 58-60 | Baltoy Yamask Golett Dwebble^ Bronzor^ Trapinch Sandile Darumaka^ Sigilyph Hippopotas^ Gible Larvesta
+ROUTE118 | 6 | 56-58 | Electrike Girafarig Tauros Kecleon^ Lillipup Bouffalant Pachirisu^ Blitzle^ Zigzagoon^ Kangaskhan Minccino Minccino
 ROUTE119 | 6 | 57-59 | Tropius Paras Tangela Pansage^ Scyther Yanma Aipom^ Joltik Kecleon^ Venipede^ Treecko Treecko
 NEW_MAUVILLE_ENTRANCE,NEW_MAUVILLE_INSIDE | 6 | 57-59 | Voltorb Magnemite Klink Ditto^ Tynamo Pachirisu^ Elekid Elgyem^ Joltik Porygon^ Rotom Rotom
 ROUTE115 | 6 | 57-59 | Taillow Jigglypuff Swablu Hoothoot^ Machop Abra^ Stantler Drowzee^ Ralts Chatot^ Piplup Piplup
 # ---- Split 7 (caps 73 / 80 / 86)
 ROUTE120 | 7 | 61-63 | Seedot Carnivine Zorua Sewaddle Scyther^ Deerling^ Absol Budew^ Kecleon Pidove^ Bulbasaur Bulbasaur
 SCORCHED_SLAB | 7 | 62-64 | Heatmor Solrock Ponyta Torkoal^ Rhyhorn Pansear^ Darumaka Growlithe Vulpix Magby^ Larvesta Larvesta
-ROUTE121 | 7 | 62-64 | Drowzee Stantler Glameow Shuppet Eevee^ Solosis^ Espurr Gothita^ Furfrou Zigzagoon^ Ralts Ralts
-SAFARI_ZONE_SOUTH | 7 | 62-64 | Girafarig Doduo Tauros Nidoran_F Nidoran_M^ Meowth^ Miltank Bunnelby^ Kangaskhan^ Pinsir Chansey Chansey
-SAFARI_ZONE_SOUTHWEST | 7 | 62-64 | Rhyhorn Doduo Wynaut Lickitung Psyduck^ Natu^ Kangaskhan^ Tauros Exeggcute^ Eevee Chansey Chansey
+ROUTE121 | 7 | 62-64 | Drowzee Stantler Glameow Shuppet Skitty^ Solosis^ Espurr Gothita^ Furfrou Zigzagoon^ Ralts Ralts
+SAFARI_ZONE_SOUTH | 7 | 62-64 | Girafarig Doduo Tauros Nidoran_F Nidoran_M^ Meowth^ Miltank Bunnelby^ Kangaskhan^ Pinsir Riolu Riolu
+SAFARI_ZONE_SOUTHWEST | 7 | 62-64 | Rhyhorn Doduo Wynaut Lickitung Psyduck^ Natu^ Kangaskhan^ Tauros Exeggcute^ Teddiursa Trapinch Trapinch
 SAFARI_ZONE_NORTH | 7 | 64-66 | Phanpy Natu Scyther Gligar^ Rhyhorn Mankey^ Heracross Dunsparce^ Pancham^ Machop Munchlax Munchlax
 SAFARI_ZONE_NORTHWEST | 7 | 64-66 | Bouffalant Deerling Ponyta Shinx^ Girafarig Zangoose^ Pinsir Heracross^ Scyther Slakoth^ Slakoth Munchlax
 SAFARI_ZONE_SOUTHEAST | 7 | 64-66 | Hoothoot Aipom Murkrow Sunkern^ Kricketot^ Mareep Chatot Stantler^ Spinarak^ Gligar Togetic Togetic
 SAFARI_ZONE_NORTHEAST | 7 | 64-66 | Pineco Hoothoot Munchlax^ Houndour Miltank Girafarig^ Teddiursa Murkrow^ Shuckle^ Smeargle Larvitar Larvitar
 MT_PYRE_1F,MT_PYRE_2F,MT_PYRE_3F | 7 | 64-66 | Shuppet Duskull Yamask Gastly^ Litwick Drowzee^ Drifloon^ Phantump Pumpkaboo^ Honedge Rotom Rotom
 MT_PYRE_4F,MT_PYRE_5F,MT_PYRE_6F | 7 | 65-67 | Duskull Sableye Golett Misdreavus^ Gastly Yamask^ Honedge^ Absol Litwick^ Zorua Rotom Rotom
-MT_PYRE_EXTERIOR | 7 | 64-66 | Murkrow Vulpix Stunky Hoothoot^ Espurr Snubbull^ Houndour^ Chingling Misdreavus^ Absol Eevee Eevee
+MT_PYRE_EXTERIOR | 7 | 64-66 | Murkrow Vulpix Stunky Hoothoot^ Espurr Snubbull^ Houndour^ Chingling Misdreavus^ Absol Litwick Litwick
 MT_PYRE_SUMMIT | 7 | 66-68 | Chingling Sableye Natu Gothita^ Munna Solosis^ Absol Girafarig^ Sigilyph^ Ralts Beldum Beldum
 ROUTE123 | 7 | 65-67 | Seviper Zangoose Shroomish Cacnea^ Budew Pancham^ Exeggcute Heracross^ Bouffalant^ Taillow Snivy Snivy
 MAGMA_HIDEOUT_1F,MAGMA_HIDEOUT_2F_1R,MAGMA_HIDEOUT_2F_2R,MAGMA_HIDEOUT_2F_3R | 7 | 67-69 | Slugma Torkoal Geodude Koffing^ Magby Rhyhorn^ Onix Houndour^ Numel^ Darumaka Charmander Larvesta
 MAGMA_HIDEOUT_3F_1R,MAGMA_HIDEOUT_3F_2R,MAGMA_HIDEOUT_3F_3R,MAGMA_HIDEOUT_4F | 7 | 68-70 | Heatmor Torkoal Rhyhorn Drilbur^ Darumaka Ponyta^ Houndour Magby^ Carbink Growlithe Charmander Larvesta
 # ---- Split 8 (caps 90 / 92 / 96)
 SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM,SHOAL_CAVE_LOW_TIDE_INNER_ROOM | 8 | 78-80 | Spheal Zubat Seel Krabby^ Snorunt Binacle^ Shellder^ Smoochum Delibird^ Cryogonal Lapras Lapras
-SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM,SHOAL_CAVE_LOW_TIDE_LOWER_ROOM | 8 | 79-81 | Zubat Snorunt Swinub Cubchoo^ Bergmite Spheal^ Vanillite Smoochum^ Sneasel^ Cryogonal Amaura Amaura
-SHOAL_CAVE_LOW_TIDE_ICE_ROOM | 8 | 80-82 | Snorunt Swinub Lapras Vanillite^ Cubchoo Snover^ Smoochum Sneasel^ Cryogonal^ Bergmite Amaura Amaura
-SEAFLOOR_CAVERN_ROOM1,SEAFLOOR_CAVERN_ROOM2,SEAFLOOR_CAVERN_ROOM3,SEAFLOOR_CAVERN_ROOM4 | 8 | 80-82 | Zubat Roggenrola Dwebble Mawile^ Sableye Carbink^ Krabby Druddigon^ Aron^ Beldum Beldum Omanyte
-SEAFLOOR_CAVERN_ROOM5,SEAFLOOR_CAVERN_ROOM6,SEAFLOOR_CAVERN_ROOM7,SEAFLOOR_CAVERN_ROOM8 | 8 | 81-83 | Roggenrola Zubat Onix Sableye^ Binacle Geodude^ Druddigon Aron^ Kabuto^ Beldum Beldum Drilbur
+SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM,SHOAL_CAVE_LOW_TIDE_LOWER_ROOM | 8 | 79-81 | Zubat Snorunt Swinub Cubchoo^ Bergmite Spheal^ Vanillite Smoochum^ Sneasel^ Cryogonal Absol Absol
+SHOAL_CAVE_LOW_TIDE_ICE_ROOM | 8 | 80-82 | Snorunt Swinub Lapras Vanillite^ Cubchoo Snover^ Smoochum Sneasel^ Cryogonal^ Bergmite Absol Absol
+SEAFLOOR_CAVERN_ROOM1,SEAFLOOR_CAVERN_ROOM2,SEAFLOOR_CAVERN_ROOM3,SEAFLOOR_CAVERN_ROOM4 | 8 | 80-82 | Zubat Roggenrola Dwebble Mawile^ Sableye Carbink^ Krabby Druddigon^ Aron^ Beldum Beldum Spheal
+SEAFLOOR_CAVERN_ROOM5,SEAFLOOR_CAVERN_ROOM6,SEAFLOOR_CAVERN_ROOM7,SEAFLOOR_CAVERN_ROOM8 | 8 | 81-83 | Roggenrola Zubat Onix Sableye^ Binacle Geodude^ Druddigon Aron^ Krabby^ Beldum Beldum Drilbur
 CAVE_OF_ORIGIN_ENTRANCE,CAVE_OF_ORIGIN_1F,CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP1,CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP2,CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP3 | 8 | 82-84 | Sableye Zubat Noibat Solrock^ Baltoy Chingling^ Bronzor^ Lunatone Carbink^ Bagon Axew Druddigon
-METEOR_FALLS_1F_2R,METEOR_FALLS_B1F_1R | 8 | 80-82 | Zubat Solrock Aerodactyl Clefairy^ Elgyem Druddigon^ Noibat Carbink^ Sigilyph^ Bagon Lunatone Axew
-METEOR_FALLS_B1F_2R | 8 | 81-83 | Zubat Druddigon Noibat Axew Solrock^ Carbink^ Aerodactyl^ Lunatone Bagon Bagon Deino Goomy
-SKY_PILLAR_1F,SKY_PILLAR_3F,SKY_PILLAR_5F | 8 | 84-86 | Shuppet Baltoy Golett Sableye^ Sigilyph Swablu^ Bronzor^ Noibat Skarmory^ Aerodactyl Archen Bagon
+METEOR_FALLS_1F_2R,METEOR_FALLS_B1F_1R | 8 | 80-82 | Zubat Solrock Woobat Clefairy^ Elgyem Druddigon^ Noibat Carbink^ Sigilyph^ Bagon Lunatone Axew
+METEOR_FALLS_B1F_2R | 8 | 81-83 | Zubat Druddigon Noibat Axew Solrock^ Carbink^ Elgyem^ Lunatone Bagon Bagon Deino Goomy
+SKY_PILLAR_1F,SKY_PILLAR_3F,SKY_PILLAR_5F | 8 | 84-86 | Shuppet Baltoy Golett Sableye^ Sigilyph Swablu^ Bronzor^ Noibat Skarmory^ Lunatone Dratini Bagon
 ROUTE130 | 8 | 76-78 | Wynaut Wynaut Wynaut Wynaut Wynaut Wynaut Wynaut Wynaut Wynaut Wynaut Ditto Ditto
 # ---- Victory Road
 VICTORY_ROAD_1F | 9 | 86-88 | Makuhita Whismur Machop Zubat^ Meditite Onix^ Aron Druddigon^ Deino Pawniard^ Deino Drilbur
 VICTORY_ROAD_B1F | 9 | 87-89 | Rhyhorn Roggenrola Mawile Scraggy^ Golett Sableye^ Durant^ Bronzor Riolu Axew^ Larvitar Larvitar
 VICTORY_ROAD_B2F | 9 | 88-90 | Throh Sawk Zubat Klink^ Noibat Skarmory^ Drilbur Druddigon^ Aron^ Beldum Gible Pawniard
 # ---- Postgame
-METEOR_FALLS_STEVENS_CAVE | 10 | 92-94 | Aron Roggenrola Carbink Bronzor^ Druddigon Klink^ Mawile^ Skarmory Aerodactyl^ Lunatone Beldum Beldum
-DESERT_UNDERPASS | 10 | 92-94 | Ditto Whismur Lileep Anorith^ Omanyte Kabuto^ Cranidos Shieldon^ Tirtouga Tyrunt^ Amaura Archen
+METEOR_FALLS_STEVENS_CAVE | 10 | 92-94 | Aron Roggenrola Carbink Bronzor^ Druddigon Klink^ Mawile^ Skarmory Solrock^ Lunatone Beldum Beldum
+DESERT_UNDERPASS | 10 | 92-94 | Ditto Whismur Baltoy Dwebble^ Sandile Trapinch^ Drilbur Golett^ Onix Yamask^ Larvitar Gible
 ARTISAN_CAVE_1F,ARTISAN_CAVE_B1F | 10 | 92-94 | Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle Smeargle
-ALTERING_CAVE | 10 | 92-94 | Ditto Wynaut Unown Smeargle^ Kecleon Zubat^ Porygon Eevee^ Munchlax^ Aerodactyl Larvesta Beldum
+ALTERING_CAVE | 10 | 92-94 | Ditto Wynaut Unown Smeargle^ Kecleon Zubat^ Porygon Togetic^ Munchlax^ Riolu Larvesta Beldum
 """
 SURF = """
 # ---- Split 6: everything on water waits for Surf (from Flannery)
@@ -104,17 +104,17 @@ ROUTE123 | 7 | 65-67 | Slowpoke Psyduck^ Ducklett Goomy Oshawott
 ROUTE124 | 7 | 69-71 | Tentacool Spheal Shellder^ Staryu^ Dratini
 MOSSDEEP_CITY | 7 | 69-71 | Wailmer Clauncher Corsola^ Mantyke^ Lapras
 # ---- Split 8
-UNDERWATER_ROUTE124 | 8 | 77-79 | Clamperl Horsea Relicanth^ Chinchou^ Omanyte
-UNDERWATER_ROUTE126 | 8 | 77-79 | Skrelp Relicanth^ Frillish Clamperl^ Kabuto
+UNDERWATER_ROUTE124 | 8 | 77-79 | Clamperl Horsea Relicanth^ Chinchou^ Staryu
+UNDERWATER_ROUTE126 | 8 | 77-79 | Skrelp Relicanth^ Frillish Clamperl^ Qwilfish
 ROUTE125 | 8 | 76-78 | Spheal Shellder^ Seel Delibird^ Piplup
 ROUTE126 | 8 | 76-78 | Alomomola Mantyke^ Luvdisc Qwilfish^ Relicanth
 ROUTE127 | 8 | 76-78 | Carvanha Horsea Basculin^ Buizel^ Magikarp
-ROUTE128 | 8 | 76-78 | Corsola Staryu Binacle^ Luvdisc^ Tirtouga
+ROUTE128 | 8 | 76-78 | Corsola Staryu Binacle^ Luvdisc^ Horsea
 ROUTE129 | 8 | 76-78 | Wailmer Finneon^ Relicanth Mantyke^ Lapras
 ROUTE130 | 8 | 76-78 | Frillish Alomomola^ Slowpoke Skrelp^ Dratini
 ROUTE131 | 8 | 76-78 | Finneon Clauncher Binacle^ Corsola^ Squirtle
-PACIFIDLOG_TOWN | 8 | 76-78 | Buizel Clauncher Remoraid^ Corsola^ Tirtouga
-ROUTE132 | 8 | 77-79 | Qwilfish Horsea Krabby^ Carvanha^ Kabuto
+PACIFIDLOG_TOWN | 8 | 76-78 | Buizel Clauncher Remoraid^ Corsola^ Krabby
+ROUTE132 | 8 | 77-79 | Qwilfish Horsea Krabby^ Carvanha^ Binacle
 ROUTE133 | 8 | 77-79 | Krabby Shellder^ Qwilfish Clamperl^ Oshawott
 ROUTE134 | 8 | 77-79 | Binacle Horsea Basculin^ Krabby^ Mudkip
 SOOTOPOLIS_CITY | 8 | 78-80 | Goldeen Magikarp Psyduck^ Feebas^ Dratini
@@ -176,8 +176,8 @@ VICTORY_ROAD_B2F | 9 | 87-89 | Barboach Basculin^ Feebas
 """
 ROCK = """
 ROUTE111 | 4 | 36-38 | Geodude Dwebble^ Nosepass Bonsly^ Shuckle
-ROUTE114 | 5 | 45-47 | Dwebble Geodude^ Bonsly Roggenrola^ Kabuto
-SAFARI_ZONE_NORTH | 7 | 64-66 | Geodude Sudowoodo^ Shuckle Roggenrola^ Aerodactyl
+ROUTE114 | 5 | 45-47 | Dwebble Geodude^ Bonsly Roggenrola^ Onix
+SAFARI_ZONE_NORTH | 7 | 64-66 | Geodude Sudowoodo^ Shuckle Roggenrola^ Rhyhorn
 SAFARI_ZONE_NORTHEAST | 7 | 64-66 | Shuckle Geodude^ Sudowoodo Nosepass^ Larvitar
 VICTORY_ROAD_B1F | 9 | 87-89 | Geodude Roggenrola^ Dwebble Nosepass^ Larvitar
 """

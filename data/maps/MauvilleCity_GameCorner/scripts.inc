@@ -798,3 +798,45 @@ MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 	.string "You can't play if you don't have\n"
 	.string "a COIN CASE.$"
 
+MauvilleCity_GameCorner_EventScript_RoyceGuard::
+	lock
+	faceplayer
+	setvar VAR_0x8004, 4
+	specialvar VAR_RESULT, GetOptionalBossState
+	goto_if_eq VAR_RESULT, 1, MauvilleCity_GameCorner_EventScript_RoyceGuardOpen
+	msgbox MauvilleCity_GameCorner_Text_RoyceNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_RoyceGuardOpen::
+	msgbox MauvilleCity_GameCorner_Text_RoyceOpen, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_RoyceGuardLeave
+	closemessage
+	playse SE_EXIT
+	warp MAP_BOSS_ROOM_CASINO, 0
+	waitstate
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_RoyceGuardLeave::
+	msgbox MauvilleCity_GameCorner_Text_RoyceLater, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_Text_RoyceNotYet:
+	.string "This curtain is for high rollers\n"
+	.string "only.\p"
+	.string "Clear MAGMA out of RUSTURF TUNNEL\n"
+	.string "and get yourself ready for WATTSON.\l"
+	.string "Then we'll talk.$"
+
+MauvilleCity_GameCorner_Text_RoyceOpen:
+	.string "Well, well. The one who ran MAGMA\n"
+	.string "out of the tunnel! Royce is holding\l"
+	.string "a seat for you, until you win\l"
+	.string "WATTSON's badge.\p"
+	.string "Step through the curtain?$"
+
+MauvilleCity_GameCorner_Text_RoyceLater:
+	.string "Suit yourself. Talk to me when you\n"
+	.string "change your mind.$"

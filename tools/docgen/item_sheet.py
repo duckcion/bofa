@@ -11,6 +11,10 @@ import os
 import re
 import struct
 from collections import deque
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from optional_bosses import BOSSES, REWARDS  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 AFTER = 9        # after Juan: Waterfall areas, Victory Road
@@ -25,6 +29,7 @@ def _read(*p):
 
 # (item, split, where). Item may carry a count: "TM_ROCK_TOMB x2".
 GIFTS = [
+    ("ENDLESS_CANDY", 1, "Littleroot Town: the supplies you get at the start"),
     ("MEGA_RING", 3, "Brawly, right after the tag battle"),
     # Mega Stones won from trainers
     ("BEEDRILLITE", 4, "Route 117: beat Bug Maniac Derek"),
@@ -142,7 +147,9 @@ GIFTS = [
     ("PREMIER_BALL", 2, "Rustboro City: boy in the flats"),
 ]
 
-SPLIT_OF = {}
+for _m, _n, _s, _t, *_, _x, _p in BOSSES:      # optional bosses
+    GIFTS += [(_i, _s, f"{_t}: beat {_n} (optional boss)") for _i in REWARDS + _x]
+SPLIT_OF = {b[0]: b[2] for b in BOSSES}
 for _s, _names in {
     1: "LittlerootTown StarterRoom Route101 Route102 OldaleTown PetalburgCity PetalburgCoast TrainerGrove ViridianForest",
     2: "Route103 PetalburgWoods Route104 LostCave RustboroCity Route116",

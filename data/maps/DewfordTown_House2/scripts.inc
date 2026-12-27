@@ -1,5 +1,20 @@
+.set LOCALID_DEWFORD_TOWN_HOUSE2_VESPER_GUARD, 3
+
 DewfordTown_House2_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, DewfordTown_House2_OnTransition
 	.byte 0
+
+@ BOFA: the guard stands in front of the stairs unless the optional boss can be fought
+DewfordTown_House2_OnTransition:
+	setvar VAR_0x8004, 3
+	specialvar VAR_RESULT, GetOptionalBossState
+	call_if_eq VAR_RESULT, 1, DewfordTown_House2_EventScript_VesperGuardAside
+	end
+
+DewfordTown_House2_EventScript_VesperGuardAside::
+	setobjectxyperm LOCALID_DEWFORD_TOWN_HOUSE2_VESPER_GUARD, 7, 2
+	setobjectmovementtype LOCALID_DEWFORD_TOWN_HOUSE2_VESPER_GUARD, MOVEMENT_TYPE_FACE_LEFT
+	return
 
 DewfordTown_House2_EventScript_Man::
 	lock
@@ -55,3 +70,43 @@ DewfordTown_House2_Text_BrawlySoCool:
 	.string "He's so cool…\n"
 	.string "Everyone idolizes him.$"
 
+DewfordTown_House2_EventScript_VesperGuard::
+	lock
+	faceplayer
+	setvar VAR_0x8004, 3
+	specialvar VAR_RESULT, GetOptionalBossState
+	goto_if_eq VAR_RESULT, 1, DewfordTown_House2_EventScript_VesperGuardOpen
+	goto_if_eq VAR_RESULT, 2, DewfordTown_House2_EventScript_VesperGuardGone
+	msgbox DewfordTown_House2_Text_VesperNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_House2_EventScript_VesperGuardOpen::
+	msgbox DewfordTown_House2_Text_VesperOpen, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_House2_EventScript_VesperGuardGone::
+	msgbox DewfordTown_House2_Text_VesperGone, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_House2_Text_VesperNotYet:
+	.string "Nothing down here but fish and\n"
+	.string "rope. Off you go.\p"
+	.string "…Unless you've settled that\n"
+	.string "business on the beach and you're\l"
+	.string "about to take on BRAWLY. Come back\l"
+	.string "then.$"
+
+DewfordTown_House2_Text_VesperOpen:
+	.string "So you're the one going after\n"
+	.string "BRAWLY. Vesper's been asking about\l"
+	.string "you.\p"
+	.string "Down the stairs, and mind the\n"
+	.string "crates. Once you hold that badge,\l"
+	.string "the ship sails.$"
+
+DewfordTown_House2_Text_VesperGone:
+	.string "The cellar's empty. Vesper sailed\n"
+	.string "the night you won BRAWLY's badge.$"

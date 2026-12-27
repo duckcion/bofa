@@ -1025,7 +1025,7 @@ LittlerootTown_EventScript_SuppliesMan::
 	faceplayer
 	goto_if_set FLAG_RECEIVED_STARTER_SUPPLIES, LittlerootTown_EventScript_SuppliesManMore
 	msgbox LittlerootTown_Text_SuppliesManIntro, MSGBOX_DEFAULT
-	giveitem ITEM_RARE_CANDY, 900
+	call Common_EventScript_GiveEndlessCandy
 	giveitem ITEM_MAX_REPEL, 900
 	giveitem ITEM_FULL_RESTORE, 900
 	giveitem ITEM_ESCAPE_ROPE, 900

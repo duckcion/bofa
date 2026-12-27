@@ -189,11 +189,23 @@ def _evolutions(block):
     return [tuple(p.strip() for p in t.split(",")) for t in re.findall(r"\{([^}]*)\}", inner)]
 
 
+def _fill_macros(text):
+    """Florges and Gengar keep their stats or abilities in a #define: {macro name: its text}."""
+    return {m.group(1): m.group(0) for m in
+            re.finditer(r"#define (FLORGES_MISC_INFO|GENGAR_ABILITIES)\b(?:[^\n]*\\\n)*[^\n]*", text)}
+
+
 def parse_species(text, revision=None):
     out = {}
     if not text:
         return out
+    macros = _fill_macros(text)
     for const, block in _iter_species_blocks(text):
+        if "FLORGES_MISC_INFO" in macros and "FLORGES_MISC_INFO" in block:
+            block += re.sub(r"[ \t]*\\\n", "\n", macros["FLORGES_MISC_INFO"])
+        if "GENGAR_ABILITIES" in macros and ".abilities = GENGAR_ABILITIES" in block:
+            body = macros["GENGAR_ABILITIES"].partition("GENGAR_ABILITIES")[2].strip()
+            block = block.replace(".abilities = GENGAR_ABILITIES", ".abilities = " + body)
         name_m = re.search(r'\.speciesName\s*=\s*_\("([^"]+)"\)', block)
         dex_m = re.search(r"\.natDexNum\s*=\s*(NATIONAL_DEX_[A-Z0-9_]+)", block)
         ls_m = re.search(r"\.levelUpLearnset\s*=\s*(\w+)", block)

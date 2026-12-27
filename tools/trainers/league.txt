@@ -1,0 +1,197 @@
+# BOFA League - Victory Road and the Elite Four. Caps: Wally 97 -> 100 until the Champion falls.
+# PK's Elite Four split: 6 Pokemon on every Victory Road trainer (~500-560 BST), bosses climbing 500 -> 621.
+# Run & Bun: Vito is the road's strongest trainer; every Elite Four member has a mega and a box legendary.
+# Megas on regulars: Vito (Pinsir) and Edgar (Charizard Y). The only legendary on a regular is Vito's Terrakion.
+
+# ---------------------------------------------------------------- Victory Road 1F, before Wally
+cap 97
+=== TRAINER_ALBERT
+Tauros @ Life Orb | Sheer Force | Jolly | 94 | Body Slam, Zen Headbutt, Rock Slide, Earthquake
+Nidoqueen @ Black Sludge | Sheer Force | Modest | 94 | Earth Power, Sludge Wave, Ice Beam, Stealth Rock
+Slowking @ Assault Vest | Regenerator | Calm | 94 | Scald, Psyshock, Fire Blast, Dragon Tail
+Skarmory @ Leftovers | Filter | Impish | 94 | Spikes, Brave Bird, Whirlwind, Roost
+Typhlosion @ Choice Scarf | Flash Fire | Timid | 95 | Eruption, Fire Blast, Focus Blast, Extrasensory
+Carnivine @ Life Orb | Levitate | Adamant | 94 | Power Whip, Crunch, Sludge Bomb, Swords Dance
+
+=== TRAINER_WALLY_VR_1 mega
+Altaria @ Lum Berry | Cloud Nine | Jolly | 96 | Dragon Dance, Outrage, Earthquake, Roost
+Magnezone @ Leftovers | Levitate | Modest | 96 | Thunderbolt, Flash Cannon, Volt Switch, Thunder Wave
+Roserade @ Focus Sash | Technician | Timid | 96 | Sleep Powder, Giga Drain, Sludge Bomb, Shadow Ball
+Electivire @ Life Orb | Adaptability | Jolly | 96 | Wild Charge, Ice Punch, Cross Chop, Earthquake
+Jirachi @ Leftovers | Serene Grace | Jolly | 96 | Iron Head, Fire Punch, Thunder Wave, Wish
+Gardevoir @ Gardevoirite | Trace | Timid | 97 | Hyper Voice, Psyshock, Focus Blast, Calm Mind
+
+# ---------------------------------------------------------------- Victory Road, after Wally
+cap 100
+=== TRAINER_HOPE
+Milotic @ Flame Orb | Marvel Scale | Bold | 95 | Scald, Ice Beam, Recover, Dragon Tail
+Lopunny @ Silk Scarf | Scrappy | Jolly | 95 | Fake Out, Return, High Jump Kick, Ice Punch
+Ninetales @ Life Orb | Magic Guard | Timid | 95 | Nasty Plot, Fire Blast, Energy Ball, Extrasensory
+Lilligant @ Lum Berry | Own Tempo | Timid | 95 | Quiver Dance, Petal Dance, Giga Drain, Sleep Powder
+Mismagius @ Focus Sash | Levitate | Timid | 95 | Shadow Ball, Dazzling Gleam, Will-O-Wisp, Destiny Bond
+Sylveon @ Choice Specs | Pixilate | Modest | 96 | Hyper Voice, Psyshock, Shadow Ball, Hyper Beam
+
+=== TRAINER_JULIE
+Stoutland @ Choice Band | Scrappy | Jolly | 95 | Return, Superpower, Crunch, Wild Charge
+Tangrowth @ Leftovers | Regenerator | Relaxed | 95 | Power Whip, Knock Off, Earthquake, Sleep Powder
+Blastoise @ White Herb | Torrent | Modest | 95 | Shell Smash, Hydro Pump, Ice Beam, Aura Sphere
+Zebstrika @ Life Orb | Reckless | Jolly | 95 | Wild Charge, Double-Edge, Overheat, Volt Switch
+Vespiquen @ Leftovers | Tinted Lens | Careful | 95 | Defend Order, Attack Order, Toxic, Roost
+Flygon @ Life Orb | Levitate | Jolly | 96 | Dragon Dance, Earthquake, Dragon Claw, Fire Punch
+
+=== TRAINER_SAMUEL
+Golem @ Custap Berry | Shell Armor | Adamant | 96 | Stealth Rock, Earthquake, Stone Edge, Explosion
+Steelix @ Leftovers | Rock Head | Impish | 96 | Head Smash, Heavy Slam, Earthquake, Curse
+Magcargo @ White Herb | Weak Armor | Modest | 95 | Shell Smash, Fire Blast, Earth Power, Ancient Power
+Swampert @ Assault Vest | Damp | Adamant | 96 | Waterfall, Earthquake, Ice Punch, Avalanche
+Crustle @ Red Card | Sturdy | Adamant | 95 | Spikes, X-Scissor, Stone Edge, Knock Off
+Emboar @ Choice Scarf | Reckless | Adamant | 97 | Flare Blitz, Superpower, Wild Charge, Head Smash
+
+=== TRAINER_SHANNON
+Klefki @ Light Clay | Prankster | Calm | 96 | Reflect, Light Screen, Thunder Wave, Dazzling Gleam
+Claydol @ Leftovers | Levitate | Bold | 96 | Stealth Rock, Earth Power, Psychic, Ice Beam
+Reuniclus @ Life Orb | Magic Guard | Quiet | 96 | Calm Mind, Psyshock, Focus Blast, Recover
+Umbreon @ Leftovers | Inner Focus | Careful | 96 | Foul Play, Curse, Moonlight, Baton Pass
+Sigilyph @ Flame Orb | Magic Guard | Timid | 96 | Stored Power, Air Slash, Cosmic Power, Roost
+Heliolisk @ Life Orb | Solar Power | Timid | 97 | Thunderbolt, Hyper Voice, Surf, Focus Blast
+
+=== TRAINER_HALLE
+Weavile @ Focus Sash | Pickpocket | Jolly | 96 | Fake Out, Knock Off, Icicle Crash, Ice Shard
+Volcarona @ Lum Berry | Flame Body | Timid | 97 | Quiver Dance, Fiery Dance, Bug Buzz, Giga Drain
+Quagsire @ Leftovers | Unaware | Relaxed | 96 | Scald, Earthquake, Recover, Toxic
+Ferrothorn @ Occa Berry | Iron Barbs | Relaxed | 96 | Leech Seed, Power Whip, Gyro Ball, Thunder Wave
+Mienshao @ Life Orb | Reckless | Jolly | 96 | High Jump Kick, Stone Edge, Knock Off, U-turn
+SPECIES_ROTOM_WASH @ Choice Specs | Levitate | Modest | 97 | Hydro Pump, Thunderbolt, Volt Switch, Shadow Ball
+
+=== TRAINER_OWEN
+Staraptor @ Choice Scarf | Reckless | Adamant | 97 | Brave Bird, Double-Edge, Close Combat, U-turn
+Crobat @ Black Sludge | Infiltrator | Jolly | 97 | Brave Bird, Cross Poison, Super Fang, Roost
+Gliscor @ Toxic Orb | Poison Heal | Impish | 97 | Earthquake, Toxic, Protect, Stone Edge
+Lanturn @ Leftovers | Volt Absorb | Calm | 96 | Scald, Thunderbolt, Ice Beam, Confuse Ray
+Scizor @ Life Orb | Technician | Adamant | 97 | Swords Dance, Bullet Punch, Bug Bite, Superpower
+Victreebel @ Life Orb | Chlorophyll | Naive | 96 | Leaf Blade, Sludge Bomb, Sucker Punch, Sleep Powder
+
+=== TRAINER_VITO mega
+Aerodactyl @ Focus Sash | Rock Head | Jolly | 97 | Stealth Rock, Stone Edge, Earthquake, Taunt
+Vaporeon @ Leftovers | Hydration | Bold | 97 | Scald, Ice Beam, Wish, Protect
+Porygon-Z @ Life Orb | Download | Timid | 97 | Nasty Plot, Tri Attack, Thunderbolt, Ice Beam
+Haxorus @ Lum Berry | Mold Breaker | Jolly | 98 | Dragon Dance, Outrage, Earthquake, Poison Jab
+Terrakion @ Choice Band | Justified | Jolly | 98 | Close Combat, Stone Edge, Earthquake, X-Scissor
+Pinsir @ Pinsirite | Moxie | Jolly | 99 | Swords Dance, Return, Close Combat, Quick Attack
+
+=== TRAINER_MITCHELL
+Lunatone @ Light Clay | Levitate | Timid | 96 | Stealth Rock, Psychic, Earth Power, Explosion
+Solrock @ Life Orb | Levitate | Adamant | 96 | Rock Polish, Stone Edge, Zen Headbutt, Earthquake
+Clefable @ Life Orb | Magic Guard | Modest | 96 | Calm Mind, Moonblast, Flamethrower, Soft-Boiled
+Garbodor @ Rocky Helmet | Aftermath | Impish | 96 | Toxic Spikes, Gunk Shot, Drain Punch, Explosion
+Ampharos @ Assault Vest | No Guard | Modest | 97 | Zap Cannon, Focus Blast, Dragon Pulse, Volt Switch
+Malamar @ Leftovers | Contrary | Adamant | 97 | Superpower, Knock Off, Psycho Cut, Hypnosis
+
+=== TRAINER_CAROLINE
+Sableye @ Leftovers | Prankster | Careful | 96 | Will-O-Wisp, Knock Off, Recover, Taunt
+Cofagrigus @ Leftovers | Cursed Body | Bold | 96 | Nasty Plot, Shadow Ball, Energy Ball, Pain Split
+Jynx @ Focus Sash | Dry Skin | Timid | 96 | Lovely Kiss, Ice Beam, Psyshock, Focus Blast
+Houndoom @ Life Orb | Unnerve | Timid | 97 | Nasty Plot, Dark Pulse, Fire Blast, Sludge Bomb
+Seviper @ Life Orb | Infiltrator | Adamant | 96 | Coil, Poison Tail, Earthquake, Sucker Punch
+Golurk @ Choice Band | No Guard | Adamant | 97 | Dynamic Punch, Phantom Force, Earthquake, Ice Punch
+
+=== TRAINER_DIANNE
+Lucario @ Life Orb | Adaptability | Jolly | 97 | Swords Dance, Close Combat, Extreme Speed, Bullet Punch
+Feraligatr @ Life Orb | Sheer Force | Jolly | 97 | Dragon Dance, Waterfall, Ice Punch, Crunch
+Jolteon @ Choice Specs | Quick Feet | Timid | 97 | Thunderbolt, Volt Switch, Shadow Ball, Signal Beam
+Torterra @ Leftovers | Shell Armor | Adamant | 97 | Rock Polish, Wood Hammer, Earthquake, Stone Edge
+Bisharp @ Black Glasses | Defiant | Adamant | 97 | Swords Dance, Sucker Punch, Iron Head, Knock Off
+Flareon @ Toxic Orb | Guts | Adamant | 98 | Flare Blitz, Facade, Superpower, Quick Attack
+
+=== TRAINER_FELIX
+Druddigon @ Rocky Helmet | Rough Skin | Adamant | 97 | Stealth Rock, Outrage, Earthquake, Fire Punch
+Kingdra @ Scope Lens | Swift Swim | Modest | 97 | Rain Dance, Hydro Pump, Draco Meteor, Ice Beam
+Noivern @ Choice Specs | Infiltrator | Timid | 97 | Draco Meteor, Hurricane, Boomburst, Flamethrower
+Sceptile @ Life Orb | Unburden | Jolly | 97 | Swords Dance, Leaf Blade, Earthquake, Rock Slide
+Gyarados @ Leftovers | Intimidate | Jolly | 97 | Dragon Dance, Waterfall, Earthquake, Ice Fang
+Escavalier @ Assault Vest | Overcoat | Adamant | 98 | Megahorn, Iron Head, Drill Run, Knock Off
+
+=== TRAINER_MICHELLE
+Medicham @ Choice Scarf | Pure Power | Jolly | 97 | High Jump Kick, Zen Headbutt, Ice Punch, Thunder Punch
+Ludicolo @ Leftovers | Rain Dish | Calm | 97 | Scald, Leech Seed, Giga Drain, Ice Beam
+Torkoal @ Heat Rock | White Smoke | Bold | 97 | Sunny Day, Lava Plume, Rapid Spin, Explosion
+Hawlucha @ Sitrus Berry | Unburden | Jolly | 97 | Swords Dance, Acrobatics, High Jump Kick, Stone Edge
+Drapion @ Black Sludge | Battle Armor | Jolly | 97 | Knock Off, Poison Jab, Earthquake, Taunt
+Kangaskhan @ Silk Scarf | Scrappy | Adamant | 98 | Fake Out, Double-Edge, Hammer Arm, Sucker Punch
+
+=== TRAINER_EDGAR mega
+Whimsicott @ Heat Rock | Prankster | Timid | 97 | Sunny Day, Tailwind, Moonblast, Encore
+Donphan @ Leftovers | Battle Armor | Adamant | 97 | Earthquake, Stone Edge, Knock Off, Ice Shard
+Venusaur @ Life Orb | Chlorophyll | Modest | 98 | Growth, Solar Beam, Sludge Bomb, Earth Power
+Slowbro @ Leftovers | Regenerator | Bold | 97 | Scald, Psyshock, Thunder Wave, Slack Off
+Cacturne @ Focus Sash | Water Absorb | Adamant | 97 | Spikes, Sucker Punch, Seed Bomb, Drain Punch
+Charizard @ Charizardite Y | Solar Power | Timid | 98 | Fire Blast, Air Slash, Focus Blast, Solar Beam
+
+# Under the bridge on the last stretch before the exit
+=== TRAINER_KATELYNN
+Breloom @ Focus Sash | Technician | Jolly | 97 | Spore, Mach Punch, Seed Bomb, Rock Tomb
+Togekiss @ Leftovers | Serene Grace | Timid | 97 | Air Slash, Thunder Wave, Aura Sphere, Roost
+Starmie @ Life Orb | Analytic | Timid | 97 | Hydro Pump, Psyshock, Ice Beam, Thunderbolt
+Arcanine @ Sitrus Berry | Intimidate | Adamant | 97 | Flare Blitz, Extreme Speed, Wild Charge, Close Combat
+Piloswine @ Eviolite | Thick Fat | Adamant | 97 | Earthquake, Icicle Crash, Ice Shard, Stealth Rock
+Luxray @ Flame Orb | Guts | Adamant | 98 | Facade, Wild Charge, Crunch, Superpower
+
+=== TRAINER_QUINCY
+Machamp @ Lum Berry | No Guard | Adamant | 97 | Dynamic Punch, Stone Edge, Knock Off, Bullet Punch
+Bronzong @ Leftovers | Levitate | Relaxed | 97 | Stealth Rock, Gyro Ball, Earthquake, Hypnosis
+Toxicroak @ Life Orb | Dry Skin | Adamant | 97 | Swords Dance, Gunk Shot, Drain Punch, Sucker Punch
+Honchkrow @ Scope Lens | Super Luck | Adamant | 97 | Brave Bird, Night Slash, Sucker Punch, Heat Wave
+Miltank @ Leftovers | Scrappy | Impish | 97 | Body Slam, Milk Drink, Heal Bell, Earthquake
+Poliwrath @ Assault Vest | Swift Swim | Adamant | 98 | Waterfall, Close Combat, Ice Punch, Earthquake
+
+# ---------------------------------------------------------------- Elite Four: every Pokemon Lv 100
+=== TRAINER_SIDNEY mega
+Krookodile @ Focus Sash | Intimidate | Jolly | 100 | Stealth Rock, Earthquake, Knock Off, Stone Edge
+Hydreigon @ Choice Scarf | Levitate | Timid | 100 | Draco Meteor, Dark Pulse, Fire Blast, Earth Power
+Nidoking @ Life Orb | Sheer Force | Timid | 100 | Earth Power, Sludge Wave, Ice Beam, Thunderbolt
+Spiritomb @ Leftovers | Infiltrator | Calm | 100 | Will-O-Wisp, Foul Play, Shadow Ball, Pain Split
+Yveltal @ Life Orb | Dark Aura | Naive | 100 | Oblivion Wing, Dark Pulse, Sucker Punch, Heat Wave
+Absol @ Absolite | Justified | Jolly | 100 | Swords Dance, Knock Off, Play Rough, Sucker Punch
+
+=== TRAINER_PHOEBE mega
+Dusknoir @ Leftovers | Frisk | Adamant | 100 | Will-O-Wisp, Shadow Punch, Earthquake, Ice Punch
+Trevenant @ Sitrus Berry | Harvest | Adamant | 100 | Horn Leech, Phantom Force, Will-O-Wisp, Leech Seed
+Chandelure @ Choice Scarf | Infiltrator | Timid | 100 | Fire Blast, Shadow Ball, Energy Ball, Psychic
+SPECIES_FLORGES_RED @ Leftovers | Flower Veil | Bold | 100 | Moonblast, Calm Mind, Wish, Psychic
+SPECIES_GIRATINA_ORIGIN @ Griseous Orb | Levitate | Naive | 100 | Shadow Force, Draco Meteor, Shadow Sneak, Earthquake
+Gengar @ Gengarite | Shadow Tag | Timid | 100 | Shadow Ball, Sludge Wave, Focus Blast, Destiny Bond
+
+=== TRAINER_GLACIA mega
+Froslass @ Focus Sash | Cursed Body | Timid | 100 | Spikes, Ice Beam, Shadow Ball, Destiny Bond
+Mamoswine @ Life Orb | Thick Fat | Jolly | 100 | Earthquake, Icicle Crash, Ice Shard, Stone Edge
+Walrein @ Leftovers | Filter | Calm | 100 | Surf, Freeze-Dry, Toxic, Rest
+Suicune @ Leftovers | Pressure | Bold | 100 | Calm Mind, Scald, Ice Beam, Protect
+SPECIES_KYUREM_WHITE @ Life Orb | Turboblaze | Timid | 100 | Ice Beam, Draco Meteor, Fusion Flare, Earth Power
+Glalie @ Glalitite | Moody | Naive | 100 | Double-Edge, Freeze-Dry, Earthquake, Explosion
+
+=== TRAINER_DRAKE mega
+Tyrantrum @ Choice Scarf | Rock Head | Adamant | 100 | Head Smash, Outrage, Earthquake, Fire Fang
+Dragonite @ Lum Berry | Multiscale | Adamant | 100 | Dragon Dance, Outrage, Extreme Speed, Fire Punch
+Dragalge @ Black Sludge | Adaptability | Modest | 100 | Draco Meteor, Sludge Bomb, Scald, Toxic Spikes
+Metagross @ Assault Vest | Clear Body | Adamant | 100 | Meteor Mash, Zen Headbutt, Earthquake, Bullet Punch
+Reshiram @ Leftovers | Turboblaze | Timid | 100 | Blue Flare, Dragon Pulse, Earth Power, Roost
+Salamence @ Salamencite | Intimidate | Jolly | 100 | Dragon Dance, Return, Earthquake, Roost
+
+# ---------------------------------------------------------------- Champion Garett (battle and map sprites of Palace Maven Spenser)
+# Replaces Wallace. No Pokemon shared with the Elite Four; average BST ~614 (PK's Cynthia 621).
+=== TRAINER_CHAMPION_GARETT mega
+Gyarados @ Lum Berry | Intimidate | Jolly | 100 | Dragon Dance, Aqua Tail, Ice Fang, Earthquake
+Meganium @ Light Clay | Thick Fat | Bold | 100 | Reflect, Light Screen, Giga Drain, Leech Seed
+Entei @ Choice Band | Pressure | Adamant | 100 | Flare Blitz, Extreme Speed, Stone Edge, Crunch
+Garchomp @ Life Orb | Rough Skin | Jolly | 100 | Earthquake, Outrage, Poison Jab, Fire Fang
+SPECIES_XERNEAS_NEUTRAL @ Leftovers | Fairy Aura | Modest | 100 | Moonblast, Thunder, Focus Blast, Psyshock
+Tyranitar @ Tyranitarite | Solid Rock | Jolly | 100 | Dragon Dance, Stone Edge, Crunch, Earthquake
+
+# ---------------------------------------------------------------- Wally again, at the Victory Road exit after the Hall of Fame
+=== TRAINER_WALLY_VR_2 mega
+Talonflame @ Choice Band | Gale Wings | Adamant | 99 | Brave Bird, Flare Blitz, U-turn, Steel Wing
+Magnezone @ Leftovers | Levitate | Modest | 99 | Thunderbolt, Flash Cannon, Volt Switch, Thunder Wave
+Roserade @ Focus Sash | Technician | Timid | 99 | Sleep Powder, Giga Drain, Sludge Bomb, Shadow Ball
+Garchomp @ Lum Berry | Rough Skin | Jolly | 99 | Swords Dance, Outrage, Earthquake, Stone Edge
+Jirachi @ Leftovers | Serene Grace | Jolly | 99 | Iron Head, Fire Punch, Thunder Wave, Wish
+Gallade @ Galladite | Justified | Jolly | 100 | Swords Dance, Close Combat, Psycho Cut, Knock Off

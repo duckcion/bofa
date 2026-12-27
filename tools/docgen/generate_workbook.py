@@ -21,6 +21,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import extract as E  # noqa: E402
+from optional_bosses import BOSSES  # noqa: E402
 
 from openpyxl import Workbook, load_workbook  # noqa: E402
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side  # noqa: E402
@@ -226,6 +227,7 @@ def classify_map(mapname, table):
     for prefix, label in (("BattleFrontier", "Postgame"), ("TrainerHill", "Postgame"),
                           ("EverGrandeCity", "Elite Four & Champion"),
                           ("VictoryRoad", "Elite Four & Champion"),
+                          *((b[0], f"Split {b[2]}") for b in BOSSES),
                           ("HoneywindMeadow", "Split 4"), ("FrostveilCavern", "Split 5"), ("GalecrestCliffs", "Split 6"),
                           ("MoonfenMire", "Split 7"), ("HollowbrookCemetery", "Split 7"), ("DragontideIsle", "Split 8"),
                           ("MtPyre", "Split 7"), ("SeafloorCavern", "Split 8"),
@@ -673,7 +675,7 @@ def main():
     prog_rows.append(["-", "Level cap system", "src/caps.c, include/config/caps.h", "-",
                       f"B_LEVEL_CAP_TYPE = {lvl_cap_type or 'UNVERIFIED'}",
                       ("No cap is enforced." if cap_status == STATUS_NOT_IMPL else
-                       "Hard caps: no EXP or Rare Candy past the cap. Each split sheet lists its caps; "
+                       "Hard caps: no EXP past the cap, and the Endless Candy stops there. Only the 17 Rare Candies go past it. Each split sheet lists its caps; "
                        "the table is sLevelCaps in src/caps.c."),
                       cap_status])
     if cap_status == STATUS_NOT_IMPL:

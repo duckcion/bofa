@@ -1818,3 +1818,46 @@ SootopolisCity_Text_GymDrakeGuard:
 	.string "DRAKE is on DRAGONTIDE ISLE, just\n"
 	.string "east of ROUTE 127. He says he'll\l"
 	.string "test anyone who wants in.$"
+
+SootopolisCity_EventScript_RedGuard::
+	lock
+	faceplayer
+	setvar VAR_0x8004, 8
+	specialvar VAR_RESULT, GetOptionalBossState
+	goto_if_eq VAR_RESULT, 1, SootopolisCity_EventScript_RedGuardOpen
+	msgbox SootopolisCity_Text_RedNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+SootopolisCity_EventScript_RedGuardOpen::
+	msgbox SootopolisCity_Text_RedOpen, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SootopolisCity_EventScript_RedGuardLeave
+	closemessage
+	playse SE_EXIT
+	warp MAP_BOSS_ROOM_SHRINE, 0
+	waitstate
+	release
+	end
+
+SootopolisCity_EventScript_RedGuardLeave::
+	msgbox SootopolisCity_Text_RedLater, MSGBOX_DEFAULT
+	release
+	end
+
+SootopolisCity_Text_RedNotYet:
+	.string "There's an old shrine right under\n"
+	.string "this island. Someone went down\l"
+	.string "there and hasn't said a word since.\p"
+	.string "Meet DRAKE's challenge first. Then\n"
+	.string "I'll show you the way.$"
+
+SootopolisCity_Text_RedOpen:
+	.string "You smell of dragons. DRAKE let you\n"
+	.string "pass, then.\p"
+	.string "The one in the shrine won't stay\n"
+	.string "once you win JUAN's badge. Shall I\l"
+	.string "take you down?$"
+
+SootopolisCity_Text_RedLater:
+	.string "Suit yourself. Talk to me when you\n"
+	.string "change your mind.$"

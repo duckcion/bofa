@@ -229,6 +229,14 @@
       "elevation": 3,
       "item": "ITEM_STAR_PIECE",
       "flag": "FLAG_HIDDEN_ITEM_HONEYWIND_STAR_PIECE"
+    },
+    {
+      "type": "hidden_item",
+      "x": 14,
+      "y": 16,
+      "elevation": 3,
+      "item": "ITEM_HEART_SCALE",
+      "flag": "FLAG_HIDDEN_ITEM_HONEYWIND_MEADOW_HEART_SCALE"
     }
   ]
 }

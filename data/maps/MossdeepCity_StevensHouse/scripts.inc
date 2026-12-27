@@ -17,7 +17,13 @@ MossdeepCity_StevensHouse_EventScript_HideStevensNote::
 
 MossdeepCity_StevensHouse_OnTransition:
 	call_if_eq VAR_STEVENS_HOUSE_STATE, 2, MossdeepCity_StevensHouse_EventScript_SetStevenPos
+	call_if_unset FLAG_RECEIVED_BELDUM, MossdeepCity_StevensHouse_EventScript_ShowMetangBall
 	end
+
+@ The ball is there from the first visit, not only after the Hall of Fame.
+MossdeepCity_StevensHouse_EventScript_ShowMetangBall::
+	clearflag FLAG_HIDE_MOSSDEEP_CITY_STEVENS_HOUSE_BELDUM_POKEBALL
+	return
 
 MossdeepCity_StevensHouse_EventScript_SetStevenPos::
 	setobjectxyperm LOCALID_STEVEN, 6, 5
@@ -85,8 +91,8 @@ MossdeepCity_StevensHouse_EventScript_LeaveBeldum::
 	end
 
 MossdeepCity_StevensHouse_EventScript_GiveBeldum::
-	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BELDUM
-	givemon SPECIES_BELDUM, 5
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_METANG
+	givemon SPECIES_METANG, 78, nature=NATURE_ADAMANT, abilityNum=0, move1=MOVE_METEOR_MASH, move2=MOVE_ZEN_HEADBUTT, move3=MOVE_EARTHQUAKE, move4=MOVE_ICE_PUNCH
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, MossdeepCity_StevensHouse_EventScript_SendBeldumParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, MossdeepCity_StevensHouse_EventScript_SendBeldumPC
 	goto Common_EventScript_NoMoreRoomForPokemon
@@ -115,13 +121,13 @@ MossdeepCity_StevensHouse_EventScript_BeldumTransferredToPC::
 	end
 
 MossdeepCity_StevensHouse_EventScript_ReceivedBeldumFanfare::
-	bufferspeciesname STR_VAR_2, SPECIES_BELDUM
+	bufferspeciesname STR_VAR_2, SPECIES_METANG
 	removeobject LOCALID_BELDUM_BALL
 	playfanfare MUS_OBTAIN_ITEM
 	message MossdeepCity_StevensHouse_Text_ObtainedBeldum
 	waitmessage
 	waitfanfare
-	bufferspeciesname STR_VAR_1, SPECIES_BELDUM
+	bufferspeciesname STR_VAR_1, SPECIES_METANG
 	return
 
 MossdeepCity_StevensHouse_EventScript_ReceivedBeldum::
@@ -178,13 +184,14 @@ MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
 	.string "found in his submarine.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checked the POKé BALL.\p"
-	.string "It contained the POKéMON\n"
-	.string "BELDUM.\p"
+	.string "There's a note under the POKé BALL.\p"
+	.string "“To the TRAINER who made it this far:\n"
+	.string "this METANG needs a real challenge.\l"
+	.string "Take it with you. STEVEN”\p"
 	.string "Take the POKé BALL?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} obtained a BELDUM.$"
+	.string "{PLAYER} obtained a METANG.$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
@@ -202,12 +209,9 @@ MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "searching and train on the road.\p"
 	.string "I don't plan to return home for some\n"
 	.string "time.\p"
-	.string "I have a favor to ask of you.\p"
-	.string "I want you to take the POKé BALL on\n"
-	.string "the desk.\p"
-	.string "Inside it is a BELDUM, my favorite\n"
-	.string "POKéMON.\p"
-	.string "I'm counting on you.\p"
+	.string "The METANG I left on the desk comes\n"
+	.string "from my favorite family of POKéMON.\p"
+	.string "I'm counting on you to raise it well.\p"
 	.string "May our paths cross someday.\p"
 	.string "STEVEN STONE$"
 

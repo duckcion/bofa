@@ -86,6 +86,18 @@ def load():
             dm = re.search(r"\.natDexNum\s*=\s*NATIONAL_DEX_(\w+)", block)
             s["dex"] = dm.group(1) if dm else None
             syms[c] = s
+    # Species whose data sits in a macro (GENGAR_ABILITIES, FLORGES_MISC_INFO): read it from the #define.
+    for rel in X.SPECIES_FILES:
+        text = X.read_current(rel) or ""
+        defs = {m.group(1): m.group(0) for m in re.finditer(r"#define (\w+)(?:\([^)]*\))?(?:[^\n]*\\\r?\n)*[^\n]*", text)}
+        for c, block in X._iter_species_blocks(text):
+            if c not in species or (species[c]["abilities"] and syms[c]["dex"]):
+                continue
+            body = block + "".join(d for n, d in defs.items() if re.search(r"\b" + n + r"\b", block))
+            species[c]["abilities"] = species[c]["abilities"] or list(dict.fromkeys(re.findall(r"\bABILITY_\w+", body)))
+            dm = re.search(r"\.natDexNum\s*=\s*NATIONAL_DEX_(\w+)", body)
+            if dm and not syms[c]["dex"]:
+                syms[c]["dex"] = dm.group(1)
     prevo = {}
     for c, e in species.items():
         for evo in e["evolutions"]:
@@ -177,7 +189,8 @@ def check(D, trainers):
             if dx is None or D["dexnum"].get("NATIONAL_DEX_" + dx, 9999) > 721 or LATER_FORMS.search(sp):
                 errs.append(f"{w}: not a Gen 1-6 Pokemon")
             ab = const("ABILITY_", m["ability"])
-            if ab not in e["abilities"]:
+            # BOFA: Zorua and Zoroark have Infiltrator for the player, but trainers may still use Illusion.
+            if ab not in e["abilities"] and not (ab == "ABILITY_ILLUSION" and sp in ("SPECIES_ZORUA", "SPECIES_ZOROARK")):
                 errs.append(f"{w}: {m['ability']} is not one of its abilities {[a.replace('ABILITY_', '') for a in e['abilities'] if a != 'ABILITY_NONE']}")
             if ab in BANNED_ABILITIES:
                 errs.append(f"{w}: banned ability {m['ability']}")

@@ -1,73 +1,28 @@
+.set LOCALID_RUSTBORO_CITY_HOUSE1_DORIAN_GUARD, 3
+
 RustboroCity_House1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, RustboroCity_House1_OnTransition
 	.byte 0
 
+@ BOFA: the guard stands in front of the stairs unless the optional boss can be fought
+RustboroCity_House1_OnTransition:
+	setvar VAR_0x8004, 2
+	specialvar VAR_RESULT, GetOptionalBossState
+	call_if_eq VAR_RESULT, 1, RustboroCity_House1_EventScript_DorianGuardAside
+	end
+
+RustboroCity_House1_EventScript_DorianGuardAside::
+	setobjectxyperm LOCALID_RUSTBORO_CITY_HOUSE1_DORIAN_GUARD, 5, 2
+	setobjectmovementtype LOCALID_RUSTBORO_CITY_HOUSE1_DORIAN_GUARD, MOVEMENT_TYPE_FACE_LEFT
+	return
+
 RustboroCity_House1_EventScript_Trader::
-	lock
-	faceplayer
-	goto_if_set FLAG_RUSTBORO_NPC_TRADE_COMPLETED, RustboroCity_House1_EventScript_TradeCompleted
-	setvar VAR_0x8008, INGAME_TRADE_SEEDOT
-	copyvar VAR_0x8004, VAR_0x8008
-	specialvar VAR_RESULT, GetInGameTradeSpeciesInfo
-	copyvar VAR_0x8009, VAR_RESULT
-	msgbox RustboroCity_House1_Text_IllTradeIfYouWant, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, RustboroCity_House1_EventScript_DeclineTrade
-	special ChoosePartyMon
-	waitstate
-	copyvar VAR_0x800A, VAR_0x8004
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, RustboroCity_House1_EventScript_DeclineTrade
-	copyvar VAR_0x8005, VAR_0x800A
-	specialvar VAR_RESULT, GetTradeSpecies
-	copyvar VAR_0x800B, VAR_RESULT
-	goto_if_ne VAR_RESULT, VAR_0x8009, RustboroCity_House1_EventScript_NotRequestedMon
-	copyvar VAR_0x8004, VAR_0x8008
-	copyvar VAR_0x8005, VAR_0x800A
-	special CreateInGameTradePokemon
-	special DoInGameTradeScene
-	waitstate
-	msgbox RustboroCity_House1_Text_PleaseBeGoodToMyPokemon, MSGBOX_DEFAULT
-	setflag FLAG_RUSTBORO_NPC_TRADE_COMPLETED
-	release
-	end
-
-RustboroCity_House1_EventScript_DeclineTrade::
-	msgbox RustboroCity_House1_Text_YouDontWantToThatsOkay, MSGBOX_DEFAULT
-	release
-	end
-
-RustboroCity_House1_EventScript_NotRequestedMon::
-	bufferspeciesname STR_VAR_1, VAR_0x8009
-	msgbox RustboroCity_House1_Text_DoesntLookLikeMonToMe, MSGBOX_DEFAULT
-	release
-	end
-
-RustboroCity_House1_EventScript_TradeCompleted::
-	msgbox RustboroCity_House1_Text_AnyPokemonCanBeCute, MSGBOX_DEFAULT
-	release
+	msgbox RustboroCity_House1_Text_AnyPokemonCanBeCute, MSGBOX_NPC
 	end
 
 RustboroCity_House1_EventScript_Hiker::
 	msgbox RustboroCity_House1_Text_AllSortsOfPlaces, MSGBOX_NPC
 	end
-
-RustboroCity_House1_Text_IllTradeIfYouWant:
-	.string "Huh? My POKéMON is cute?\n"
-	.string "Sure, I knew that.\p"
-	.string "But if you really want, I'm willing\n"
-	.string "to trade it to you.\p"
-	.string "I'll trade you my {STR_VAR_2} for\n"
-	.string "a {STR_VAR_1} if you want.$"
-
-RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
-	.string "Eheheh…\n"
-	.string "Please be good to my POKéMON.$"
-
-RustboroCity_House1_Text_DoesntLookLikeMonToMe:
-	.string "Huh? That doesn't look anything like\n"
-	.string "a {STR_VAR_1} to me.$"
-
-RustboroCity_House1_Text_YouDontWantToThatsOkay:
-	.string "Oh, if you don't want to, that's okay.\n"
-	.string "But my POKéMON is cute, you know…$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
 	.string "Any POKéMON can be cute if you raise\n"
@@ -110,3 +65,43 @@ RustboroCity_House1_Text_ResistBerriesIntro:
 RustboroCity_House1_Text_ResistBerriesAfter:
 	.string "They only work once, so save them\n"
 	.string "for the battle that matters.$"
+
+RustboroCity_House1_EventScript_DorianGuard::
+	lock
+	faceplayer
+	setvar VAR_0x8004, 2
+	specialvar VAR_RESULT, GetOptionalBossState
+	goto_if_eq VAR_RESULT, 1, RustboroCity_House1_EventScript_DorianGuardOpen
+	goto_if_eq VAR_RESULT, 2, RustboroCity_House1_EventScript_DorianGuardGone
+	msgbox RustboroCity_House1_Text_DorianNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_House1_EventScript_DorianGuardOpen::
+	msgbox RustboroCity_House1_Text_DorianOpen, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_House1_EventScript_DorianGuardGone::
+	msgbox RustboroCity_House1_Text_DorianGone, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_House1_Text_DorianNotYet:
+	.string "Shh! Dorian is upstairs with the\n"
+	.string "fossils and sees no one yet.\p"
+	.string "Finish your business around town\n"
+	.string "first. Dorian only bothers with\l"
+	.string "trainers who are ready for ROXANNE.$"
+
+RustboroCity_House1_Text_DorianOpen:
+	.string "You're ready for ROXANNE, aren't\n"
+	.string "you? Then Dorian will want to meet\l"
+	.string "you. Go on up!\p"
+	.string "Dorian packs up the moment you win\n"
+	.string "that badge, so don't wait.$"
+
+RustboroCity_House1_Text_DorianGone:
+	.string "Dorian heard you beat ROXANNE,\n"
+	.string "packed up every fossil and left\l"
+	.string "town. There's nothing up there now.$"

@@ -1,48 +1,48 @@
-.set LOCALID_ROOT_FOSSIL, 1
-.set LOCALID_CLAW_FOSSIL, 2
+.set LOCALID_JAW_FOSSIL, 1
+.set LOCALID_SAIL_FOSSIL, 2
 
 MirageTower_4F_MapScripts::
 	.byte 0
 
-MirageTower_4F_EventScript_RootFossil::
+MirageTower_4F_EventScript_JawFossil::
 	lock
 	faceplayer
-	msgbox MirageTower_4F_Text_TakeRootFossil, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, MirageTower_4F_EventScript_LeaveRootFossil
-	giveitem ITEM_ROOT_FOSSIL
+	msgbox MirageTower_4F_Text_TakeJawFossil, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MirageTower_4F_EventScript_LeaveJawFossil
+	giveitem ITEM_JAW_FOSSIL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	closemessage
-	setflag FLAG_HIDE_MIRAGE_TOWER_ROOT_FOSSIL
-	setflag FLAG_HIDE_MIRAGE_TOWER_CLAW_FOSSIL
-	removeobject LOCALID_ROOT_FOSSIL
+	setflag FLAG_HIDE_MIRAGE_TOWER_JAW_FOSSIL
+	setflag FLAG_HIDE_MIRAGE_TOWER_SAIL_FOSSIL
+	removeobject LOCALID_JAW_FOSSIL
 	delay 30
-	setflag FLAG_CHOSE_ROOT_FOSSIL
+	setflag FLAG_CHOSE_JAW_FOSSIL
 	goto MirageTower_4F_EventScript_CollapseMirageTower
 	end
 
-MirageTower_4F_EventScript_LeaveRootFossil::
-	msgbox MirageTower_4F_Text_LeftRootFossilAlone, MSGBOX_DEFAULT
+MirageTower_4F_EventScript_LeaveJawFossil::
+	msgbox MirageTower_4F_Text_LeftJawFossilAlone, MSGBOX_DEFAULT
 	release
 	end
 
-MirageTower_4F_EventScript_ClawFossil::
+MirageTower_4F_EventScript_SailFossil::
 	lock
 	faceplayer
-	msgbox MirageTower_4F_Text_TakeClawFossil, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, MirageTower_4F_EventScript_LeaveClawFossil
-	giveitem ITEM_CLAW_FOSSIL
+	msgbox MirageTower_4F_Text_TakeSailFossil, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MirageTower_4F_EventScript_LeaveSailFossil
+	giveitem ITEM_SAIL_FOSSIL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	closemessage
-	setflag FLAG_HIDE_MIRAGE_TOWER_CLAW_FOSSIL
-	setflag FLAG_HIDE_MIRAGE_TOWER_ROOT_FOSSIL
-	removeobject LOCALID_CLAW_FOSSIL
+	setflag FLAG_HIDE_MIRAGE_TOWER_SAIL_FOSSIL
+	setflag FLAG_HIDE_MIRAGE_TOWER_JAW_FOSSIL
+	removeobject LOCALID_SAIL_FOSSIL
 	delay 30
-	setflag FLAG_CHOSE_CLAW_FOSSIL
+	setflag FLAG_CHOSE_SAIL_FOSSIL
 	goto MirageTower_4F_EventScript_CollapseMirageTower
 	end
 
-MirageTower_4F_EventScript_LeaveClawFossil::
-	msgbox MirageTower_4F_Text_LeaveClawFossilAlone, MSGBOX_DEFAULT
+MirageTower_4F_EventScript_LeaveSailFossil::
+	msgbox MirageTower_4F_Text_LeaveSailFossilAlone, MSGBOX_DEFAULT
 	release
 	end
 
@@ -62,21 +62,21 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	release
 	end
 
-MirageTower_4F_Text_TakeRootFossil:
-	.string "You found the ROOT FOSSIL.\p"
+MirageTower_4F_Text_TakeJawFossil:
+	.string "You found the JAW FOSSIL.\p"
 	.string "If this FOSSIL is taken, the ground\n"
 	.string "around it will likely crumble away…\p"
-	.string "Take the ROOT FOSSIL anyway?$"
+	.string "Take the JAW FOSSIL anyway?$"
 
-MirageTower_4F_Text_LeftRootFossilAlone:
-	.string "{PLAYER} left the ROOT FOSSIL alone.$"
+MirageTower_4F_Text_LeftJawFossilAlone:
+	.string "{PLAYER} left the JAW FOSSIL alone.$"
 
-MirageTower_4F_Text_TakeClawFossil:
-	.string "You found the CLAW FOSSIL.\p"
+MirageTower_4F_Text_TakeSailFossil:
+	.string "You found the SAIL FOSSIL.\p"
 	.string "If this FOSSIL is taken, the ground\n"
 	.string "around it will likely crumble away…\p"
-	.string "Take the CLAW FOSSIL anyway?$"
+	.string "Take the SAIL FOSSIL anyway?$"
 
-MirageTower_4F_Text_LeaveClawFossilAlone:
-	.string "{PLAYER} left the CLAW FOSSIL alone.$"
+MirageTower_4F_Text_LeaveSailFossilAlone:
+	.string "{PLAYER} left the SAIL FOSSIL alone.$"
 

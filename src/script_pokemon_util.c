@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "battle_gfx_sfx_util.h"
 #include "berry.h"
+#include "caps.h"
 #include "data.h"
 #include "daycare.h"
 #include "decompress.h"
@@ -20,12 +21,14 @@
 #include "pokemon_storage_system.h"
 #include "random.h"
 #include "script.h"
+#include "script_pokemon_util.h"
 #include "sprite.h"
 #include "string_util.h"
 #include "tv.h"
 #include "wild_encounter.h"
 #include "constants/abilities.h"
 #include "constants/items.h"
+#include "constants/opponents.h"
 #include "constants/battle_frontier.h"
 
 static void CB2_ReturnFromChooseHalfParty(void);
@@ -61,12 +64,34 @@ static void HealPlayerBoxes(void)
     }
 }
 
+// What can be inside the ranch eggs on Route 117 (Split 4): the player picks one of the two pools.
+// The pools are matched in final base stats and usefulness; only Miltank (5% on Route 117) is in the wild before Split 5.
+static const u16 sRanchEggSpecies[2][5] =
+{
+    { SPECIES_PONYTA, SPECIES_TAUROS, SPECIES_BOUFFALANT, SPECIES_STANTLER, SPECIES_DUCKLETT }, // pasture
+    { SPECIES_TORCHIC, SPECIES_SWINUB, SPECIES_GIRAFARIG, SPECIES_MILTANK, SPECIES_KANGASKHAN }, // barn
+};
+
+// VAR_0x8004: 0 pasture, 1 barn
+u16 GetRanchEggSpecies(void)
+{
+    return sRanchEggSpecies[gSpecialVar_0x8004 & 1][Random() % ARRAY_COUNT(sRanchEggSpecies[0])];
+}
+
+// A gift egg follows the gift IV rule (see RollGiftMonIVs) and hatches quickly.
 u8 ScriptGiveEgg(u16 species)
 {
     struct Pokemon mon;
     u8 isEgg;
+    u8 eggCycles = 5;
+    u8 ivs[NUM_STATS];
+    u32 i;
 
-    CreateEgg(&mon, species, TRUE);
+    CreateEgg(&mon, species, FALSE);
+    RollGiftMonIVs(ivs);
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(&mon, MON_DATA_HP_IV + i, &ivs[i]);
+    SetMonData(&mon, MON_DATA_FRIENDSHIP, &eggCycles);
     isEgg = TRUE;
     SetMonData(&mon, MON_DATA_IS_EGG, &isEgg);
 
@@ -464,6 +489,21 @@ u32 ScriptGiveMon(u16 species, u8 level, u16 item)
     return ScriptGiveMonParameterized(0, PARTY_SIZE, species, level, item, ITEM_POKE_BALL, NUM_NATURES, NUM_ABILITY_PERSONALITY, MON_GENDERLESS, evs, ivs, moves, FALSE, FALSE, NUMBER_OF_MON_TYPES);
 }
 
+// Rolls the IVs of a gift or in-game trade Pokémon: all random, with two different random stats set to 31.
+// The others can still come out perfect by luck. The Route 101 starter goes through ScriptGiveMon instead and gets no guarantee.
+void RollGiftMonIVs(u8 *ivs)
+{
+    u32 i, first, second;
+
+    for (i = 0; i < NUM_STATS; i++)
+        ivs[i] = Random() % (MAX_PER_STAT_IVS + 1);
+
+    first = Random() % NUM_STATS;
+    second = (first + 1 + Random() % (NUM_STATS - 1)) % NUM_STATS;
+    ivs[first] = MAX_PER_STAT_IVS;
+    ivs[second] = MAX_PER_STAT_IVS;
+}
+
 #define PARSE_FLAG(n, default_) (flags & (1 << (n))) ? VarGet(ScriptReadHalfword(ctx)) : (default_)
 
 /* Give or create a mon to either player or opponent
@@ -504,6 +544,10 @@ void ScrCmd_createmon(struct ScriptContext *ctx)
     u8 evs[NUM_STATS]        = {hpEv, atkEv, defEv, speedEv, spAtkEv, spDefEv};
     u8 ivs[NUM_STATS]        = {hpIv, atkIv, defIv, speedIv, spAtkIv, spDefIv};
     u16 moves[MAX_MON_MOVES] = {move1, move2, move3, move4};
+
+    // givemon without fixed IVs: the gift rule above
+    if (side == 0 && slot == PARTY_SIZE && !(flags & (0x3F << 11)))
+        RollGiftMonIVs(ivs);
 
     gSpecialVar_Result = ScriptGiveMonParameterized(side, slot, species, level, item, ball, nature, abilityNum, gender, evs, ivs, moves, isShiny, ggMaxFactor, teraType);
 }
@@ -560,4 +604,110 @@ void Script_SetStatus1(struct ScriptContext *ctx)
     {
         SetMonData(&gPlayerParty[slot], MON_DATA_STATUS, &status1);
     }
+}
+
+// BOFA: scale trader in the Pokemon Centers (data/scripts/bofa_scales.inc).
+// VAR_0x8004 is the party slot, VAR_0x8005 the stat (STAT_HP...) or the nature.
+static const u8 *const sScaleStatNames[NUM_STATS] =
+{
+    [STAT_HP]    = COMPOUND_STRING("HP"),
+    [STAT_ATK]   = COMPOUND_STRING("ATTACK"),
+    [STAT_DEF]   = COMPOUND_STRING("DEFENSE"),
+    [STAT_SPEED] = COMPOUND_STRING("SPEED"),
+    [STAT_SPATK] = COMPOUND_STRING("SP. ATK"),
+    [STAT_SPDEF] = COMPOUND_STRING("SP. DEF"),
+};
+
+static const u8 *const sScaleStatLabels[NUM_STATS] =
+{
+    [STAT_HP]    = COMPOUND_STRING("HP "),
+    [STAT_ATK]   = COMPOUND_STRING("  ATK "),
+    [STAT_DEF]   = COMPOUND_STRING("  DEF "),
+    [STAT_SPEED] = COMPOUND_STRING("\nSPE "),
+    [STAT_SPATK] = COMPOUND_STRING("  SPA "),
+    [STAT_SPDEF] = COMPOUND_STRING("  SPD "),
+};
+
+void ScaleTrader_BufferIVs(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u8 *str = gStringVar1;
+    u32 i;
+
+    for (i = 0; i < NUM_STATS; i++)
+    {
+        str = StringCopy(str, sScaleStatLabels[i]);
+        str = ConvertIntToDecimalStringN(str, GetMonData(mon, MON_DATA_HP_IV + i), STR_CONV_MODE_LEFT_ALIGN, 2);
+    }
+}
+
+void ScaleTrader_CheckIV(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u32 iv = GetMonData(mon, MON_DATA_HP_IV + gSpecialVar_0x8005);
+
+    GetMonNickname(mon, gStringVar1);
+    StringCopy(gStringVar2, sScaleStatNames[gSpecialVar_0x8005]);
+    ConvertIntToDecimalStringN(gStringVar3, iv, STR_CONV_MODE_LEFT_ALIGN, 2);
+    gSpecialVar_Result = (iv < MAX_PER_STAT_IVS);
+}
+
+void ScaleTrader_MaxIV(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u32 iv = MAX_PER_STAT_IVS;
+
+    SetMonData(mon, MON_DATA_HP_IV + gSpecialVar_0x8005, &iv);
+    CalculateMonStats(mon);
+}
+
+void ScaleTrader_BufferNature(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+
+    GetMonNickname(mon, gStringVar1);
+    StringCopy(gStringVar2, gNaturesInfo[GetMonData(mon, MON_DATA_HIDDEN_NATURE)].name);
+}
+
+void ScaleTrader_CheckNature(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+
+    GetMonNickname(mon, gStringVar1);
+    StringCopy(gStringVar2, gNaturesInfo[gSpecialVar_0x8005].name);
+    gSpecialVar_Result = (GetMonData(mon, MON_DATA_HIDDEN_NATURE) != gSpecialVar_0x8005);
+}
+
+void ScaleTrader_SetNature(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u32 nature = gSpecialVar_0x8005;
+
+    SetMonData(mon, MON_DATA_HIDDEN_NATURE, &nature);
+    CalculateMonStats(mon);
+}
+
+// BOFA: optional bosses. VAR_0x8004 is the split (2-8). Returns 0 before the split's last story fight,
+// 1 while the split's gym leader is next, and 2 once that badge is won.
+u16 GetOptionalBossState(void)
+{
+    static const struct { u16 badge; u8 cap; } sBosses[] =
+    {
+        {FLAG_BADGE02_GET, 26}, // Dorian, Rustboro
+        {FLAG_BADGE03_GET, 35}, // Vesper, Dewford
+        {FLAG_BADGE04_GET, 47}, // Royce, Mauville
+        {FLAG_BADGE05_GET, 58}, // Suki, Lavaridge
+        {FLAG_BADGE06_GET, 70}, // Thorne, Fortree
+        {FLAG_BADGE07_GET, 86}, // Celeste, Mossdeep
+        {FLAG_BADGE08_GET, 92}, // Red, Sootopolis
+    };
+    u32 i = gSpecialVar_0x8004 - 2;
+
+    if (i >= ARRAY_COUNT(sBosses) || FlagGet(sBosses[i].badge))
+        return 2;
+    if (GetCurrentLevelCap() != sBosses[i].cap)
+        return 0;
+    if (i == 2 && !FlagGet(TRAINER_FLAGS_START + TRAINER_COURTNEY_RUSTURF))
+        return 0;
+    return 1;
 }

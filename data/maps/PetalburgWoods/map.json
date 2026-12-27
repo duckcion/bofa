@@ -378,6 +378,14 @@
       "elevation": 3,
       "item": "ITEM_SILVER_POWDER",
       "flag": "FLAG_HIDDEN_ITEM_PETALBURG_WOODS_SILVER_POWDER"
+    },
+    {
+      "type": "hidden_item",
+      "x": 20,
+      "y": 23,
+      "elevation": 3,
+      "item": "ITEM_HEART_SCALE",
+      "flag": "FLAG_HIDDEN_ITEM_PETALBURG_WOODS_HEART_SCALE"
     }
   ]
 }

@@ -121,6 +121,64 @@ SlateportCity_OceanicMuseum_1F_EventScript_FossilDisplay::
 	msgbox SlateportCity_OceanicMuseum_1F_Text_FossilDisplay, MSGBOX_SIGN
 	end
 
+@ BOFA: revives the Jaw Fossil (Tyrantrum) and Sail Fossil (Aurorus). The museum has its own map section,
+@ so the Pokemon's met location is OCEANIC MUSEUM, in the party or the PC.
+SlateportCity_OceanicMuseum_1F_EventScript_FossilReviver::
+	lock
+	faceplayer
+	checkitem ITEM_JAW_FOSSIL
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_OceanicMuseum_1F_EventScript_AskReviveJaw
+	checkitem ITEM_SAIL_FOSSIL
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_OceanicMuseum_1F_EventScript_AskReviveSail
+	goto_if_set FLAG_REVIVED_MUSEUM_FOSSIL, SlateportCity_OceanicMuseum_1F_EventScript_FossilRevived
+	msgbox SlateportCity_OceanicMuseum_1F_Text_BringMeAFossil, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_OceanicMuseum_1F_EventScript_FossilRevived::
+	msgbox SlateportCity_OceanicMuseum_1F_Text_HowIsRevivedMon, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_OceanicMuseum_1F_EventScript_AskReviveJaw::
+	msgbox SlateportCity_OceanicMuseum_1F_Text_ReviveJawFossil, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_OceanicMuseum_1F_EventScript_DeclineRevival
+	call SlateportCity_OceanicMuseum_1F_EventScript_RunMachine
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TYRANTRUM
+	givemon SPECIES_TYRANTRUM, 62, nature=NATURE_ADAMANT, abilityNum=0, move1=MOVE_CRUNCH, move2=MOVE_DRAGON_CLAW, move3=MOVE_EARTHQUAKE, move4=MOVE_ROCK_SLIDE
+	call Common_EventScript_ReceiveGiftMon
+	removeitem ITEM_JAW_FOSSIL
+	goto SlateportCity_OceanicMuseum_1F_EventScript_FinishRevival
+
+SlateportCity_OceanicMuseum_1F_EventScript_AskReviveSail::
+	msgbox SlateportCity_OceanicMuseum_1F_Text_ReviveSailFossil, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_OceanicMuseum_1F_EventScript_DeclineRevival
+	call SlateportCity_OceanicMuseum_1F_EventScript_RunMachine
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_AURORUS
+	givemon SPECIES_AURORUS, 62, nature=NATURE_MODEST, abilityNum=0, move1=MOVE_HYPER_VOICE, move2=MOVE_FREEZE_DRY, move3=MOVE_EARTH_POWER, move4=MOVE_THUNDERBOLT
+	call Common_EventScript_ReceiveGiftMon
+	removeitem ITEM_SAIL_FOSSIL
+
+SlateportCity_OceanicMuseum_1F_EventScript_FinishRevival::
+	setflag FLAG_REVIVED_MUSEUM_FOSSIL
+	msgbox SlateportCity_OceanicMuseum_1F_Text_TakeCareOfIt, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_OceanicMuseum_1F_EventScript_RunMachine::
+	msgbox SlateportCity_OceanicMuseum_1F_Text_StartingRevival, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_M_CHARGE
+	delay 60
+	fadescreen FADE_FROM_BLACK
+	return
+
+SlateportCity_OceanicMuseum_1F_EventScript_DeclineRevival::
+	msgbox SlateportCity_OceanicMuseum_1F_Text_ComeBackForRevival, MSGBOX_DEFAULT
+	release
+	end
+
 SlateportCity_OceanicMuseum_1F_EventScript_DepthMeasuringMachine::
 	msgbox SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine, MSGBOX_SIGN
 	end
@@ -362,6 +420,41 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
 	.string "the planet, and the rest is land.\p"
 	.string "“The sea is therefore more than twice\n"
 	.string "the size of land.”$"
+
+SlateportCity_OceanicMuseum_1F_Text_BringMeAFossil:
+	.string "Our FOSSIL exhibit is a little quiet.\p"
+	.string "DEVON lent us a machine that can bring\n"
+	.string "a FOSSIL back to life!\p"
+	.string "They say the desert on ROUTE 111 hides\n"
+	.string "JAW and SAIL FOSSILS.\p"
+	.string "Bring me one, and what wakes up\n"
+	.string "is yours to keep.$"
+
+SlateportCity_OceanicMuseum_1F_Text_ReviveJawFossil:
+	.string "Is that a JAW FOSSIL?!\p"
+	.string "Look at the size of those teeth!\p"
+	.string "Shall I bring it back to life?$"
+
+SlateportCity_OceanicMuseum_1F_Text_ReviveSailFossil:
+	.string "Is that a SAIL FOSSIL?!\p"
+	.string "It's still cold to the touch!\p"
+	.string "Shall I bring it back to life?$"
+
+SlateportCity_OceanicMuseum_1F_Text_StartingRevival:
+	.string "Stand back, everyone!$"
+
+SlateportCity_OceanicMuseum_1F_Text_TakeCareOfIt:
+	.string "The best exhibit this museum ever had,\n"
+	.string "and it's walking out with you!$"
+
+SlateportCity_OceanicMuseum_1F_Text_HowIsRevivedMon:
+	.string "How is your ancient friend doing?\p"
+	.string "If you ever dig up another FOSSIL,\n"
+	.string "you know where to find me!$"
+
+SlateportCity_OceanicMuseum_1F_Text_ComeBackForRevival:
+	.string "It waited this long. A bit longer\n"
+	.string "won't hurt it.$"
 
 SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
 	.string "It's a fossil with wavy ridges on it.\p"

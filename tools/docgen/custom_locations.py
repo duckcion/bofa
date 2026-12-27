@@ -70,7 +70,7 @@ LOCATIONS = [
         "Drake tests whether you are ready for Kyogre, then has Juan open his gym."]),
 ]
 NOTES = [
-    "All six are in the game. Item spots and coordinates are on the Item Locations sheet; full teams are on each split's sheet.",
+    "All six are in the game. The seven optional boss rooms have their own sheet, Optional Bosses. Item spots and coordinates are on the Item Locations sheet; full teams are on each split's sheet.",
     "Adds 39 regular trainers plus the bosses. Splits 4, 5 and 7 get the most, since 6 and 8 already have the most fights.",
     "Glacia (Lv 56) and Drake (Lv 90) each have their own level cap.",
     "Wild levels sit about 6 to 12 under the split's cap, like your Split 3 areas.",

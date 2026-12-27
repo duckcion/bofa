@@ -31,7 +31,6 @@ FortreeCity_Mart_Pokemart:
 	.2byte ITEM_MAGMARIZER
 	.2byte ITEM_PRISM_SCALE
 	.2byte ITEM_RAZOR_FANG
-	.2byte ITEM_RARE_CANDY
 	pokemartlistend
 
 FortreeCity_Mart_EventScript_Woman::

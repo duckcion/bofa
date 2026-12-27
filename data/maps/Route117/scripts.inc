@@ -277,3 +277,96 @@ Route117_Text_Gatekeeper:
 	.string "She's in the GREENHOUSE at the far\n"
 	.string "end of HONEYWIND MEADOW, south of\l"
 	.string "here.$"
+
+@ Split 4 gift: one egg from the ranch. The player picks the pasture or the barn; what's inside is random
+@ (lists: sRanchEggSpecies in src/script_pokemon_util.c).
+Route117_EventScript_Rancher::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_ROUTE117_EGG, Route117_EventScript_RancherDone
+	msgbox Route117_Text_RancherWelcome, MSGBOX_DEFAULT
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, Route117_EventScript_RancherNoRoom
+	message Route117_Text_RancherWhichEgg
+	waitmessage
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Route117_Text_PastureEgg, Route117_Text_BarnEgg, Route117_Text_NoEgg
+	goto_if_eq VAR_RESULT, 2, Route117_EventScript_RancherDecline
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Route117_EventScript_RancherDecline
+	copyvar VAR_0x8004, VAR_RESULT
+	specialvar VAR_0x8005, GetRanchEggSpecies
+	giveegg VAR_0x8005
+	setflag FLAG_RECEIVED_ROUTE117_EGG
+	playfanfare MUS_OBTAIN_ITEM
+	message Route117_Text_ReceivedRanchEgg
+	waitfanfare
+	waitmessage
+	waitbuttonpress
+	msgbox Route117_Text_RancherHatching, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_GetGiftMonPartySlot
+	special EggHatch
+	waitstate
+Route117_EventScript_RancherDone::
+	msgbox Route117_Text_RancherDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route117_EventScript_RancherDecline::
+	msgbox Route117_Text_RancherDecline, MSGBOX_DEFAULT
+	release
+	end
+
+Route117_EventScript_RancherNoRoom::
+	msgbox Route117_Text_RancherNoRoom, MSGBOX_DEFAULT
+	release
+	end
+
+Route117_EventScript_RanchSign::
+	msgbox Route117_Text_RanchSign, MSGBOX_SIGN
+	end
+
+Route117_Text_RanchSign:
+	.string "ANNIE'S RANCH\n"
+	.string "“Fresh air and happy POKéMON!”$"
+
+Route117_Text_RancherWelcome:
+	.string "RANCHER ANNIE: Welcome to the ranch!\p"
+	.string "My brother ANDY packed up and moved\n"
+	.string "to the coast, and now I'm up to my\l"
+	.string "elbows in EGGS! Take one with you!\p"
+	.string "The PASTURE has ponies, bulls, deer\n"
+	.string "and ducks.\p"
+	.string "The BARN has chicks, pigs, cows and a\n"
+	.string "few odd ones.$"
+
+Route117_Text_RancherWhichEgg:
+	.string "I can't tell you what's inside, but\n"
+	.string "which EGG do you want?$"
+
+Route117_Text_PastureEgg:
+	.string "PASTURE$"
+
+Route117_Text_BarnEgg:
+	.string "BARN$"
+
+Route117_Text_NoEgg:
+	.string "NOT NOW$"
+
+Route117_Text_ReceivedRanchEgg:
+	.string "{PLAYER} received the EGG!$"
+
+Route117_Text_RancherHatching:
+	.string "RANCHER ANNIE: Oh! It's moving!\n"
+	.string "It's hatching right now!$"
+
+Route117_Text_RancherDone:
+	.string "RANCHER ANNIE: Aww, it likes you\n"
+	.string "already! Take good care of it!$"
+
+Route117_Text_RancherDecline:
+	.string "RANCHER ANNIE: Take your time. There's\n"
+	.string "always one waiting for you here.$"
+
+Route117_Text_RancherNoRoom:
+	.string "RANCHER ANNIE: You've got no room for\n"
+	.string "an EGG! Come back with a free spot.$"

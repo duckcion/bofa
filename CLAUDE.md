@@ -57,7 +57,7 @@ Branch `garett2` on https://github.com/duckcion/bofa.
 ## Level caps
 
 - **Hard caps.** `EXP_CAP_HARD` and `LEVEL_CAP_FLAG_LIST` are set in `include/config/caps.h`.
-  - At the cap, Pokémon get no EXP, and Rare Candy also stops at it.
+  - At the cap, Pokémon get no EXP and the Endless Candy stops. Only the 17 Rare Candies go past it.
   - There's no bonus EXP under the cap (`B_LEVEL_CAP_EXP_UP FALSE`).
 - **At most 2 caps per split, plus the leader's** (3 only in long splits with 2 distinct bosses). Other bosses sit under the next cap.
 - **The docs show the caps:** each split sheet lists them on top, on every location header and on the cap boss's card. They're read from `src/caps.c` and the `cap` lines in the specs.
@@ -73,10 +73,10 @@ Branch `garett2` on https://github.com/duckcion/bofa.
 | 6 Winona | Rival (Rt 119) 66, Badge 6 70 |
 | 7 Tate & Liza | Rival (Lilycove) 73, Maxie (Magma Hideout) 80, Badge 7 86 |
 | 8 Juan | Drake (Dragontide Isle) 90, Badge 8 92, Archie (Seafloor) 96 |
-| League | Wally (Victory Road) 97, Elite Four ends at 100 |
+| League | Wally (Victory Road) 97, Elite Four and Champion Garett 100 |
 
 - **Not in the table yet:** Archie at Mt Pyre (77). Add it when that trainer is built.
-- **Limit Candy (planned, not added):** a special item that goes 1 level past the cap, 1–2 per split.
+- **Rare Candy goes past the cap** (2026-12-26): 17 in the game, refused below the cap, and they stack to Lv 100 (user's choice). See "Candies, Heart Scales and optional bosses".
 
 ## Status
 
@@ -115,7 +115,7 @@ Branch `garett2` on https://github.com/duckcion/bofa.
   - Split 8: the Space Center raid is now Team Aqua (graphics, texts and trainer headers on MossdeepCity, Space Center 1F and 2F). `TRAINER_MAXIE_MOSSDEEP` is renamed Admin Shelly and `TRAINER_TABITHA_MOSSDEEP` an Aqua grunt; the multi battle keeps Steven as partner, because the only back pics are Brendan/May/Red/Leaf/RS Brendan/RS May/Wally/Steven. Tabitha stands by as an NPC (object 10 on 2F).
   - Juan's gym opens before the crisis: SootopolisCity OnLoad locks the gym door only while the legendaries are in town. Juan 92 (rain, mega Swampert). Beating him shows Maxie by the gym door (new `TRAINER_MAXIE_SOOTOPOLIS` 936, 94, mega Camerupt; `FLAG_HIDE_SOOTOPOLIS_MAXIE_TEST`). Winning opens Shoal Cave (`FLAG_HIDE_ROUTE_125_MAGMA_GUARD`); beating Courtney in the old base below it sets `FLAG_HIDE_SEAFLOOR_MAGMA_BLOCKER`, which removes the Magma grunt blocking the Seafloor Cavern entrance.
   - Seafloor Room 3: crossing row 4 starts a double against Shelly and new `TRAINER_MATT_SEAFLOOR` (937) via `trainerbattle_two_trainers`, with Maxie in the room saying he'll hold the tunnel (`FLAG_HIDE_SEAFLOOR_ROOM3_TAG`). Then Archie 96 (mega Sharpedo), and the vanilla Kyogre crisis. If Juan is already beaten, Wallace's Waterfall script redoes Juan's clean-up (hides Steven, Wallace and the crowd, state 6) and reloads the map.
-  - Restored to maps for Split 8: Seafloor grunts 1–3, Barry (Rt 126), Alexa (Rt 128), Auron (Rt 125). New flags 0x27F–0x282. `TRAINERS_COUNT` was 981 after this (now 1028, see Custom locations). 56 vanilla Split 7–8 trainers with no custom team are listed in `REMOVED_FROM_MAP`.
+  - Restored to maps for Split 8: Seafloor grunts 1–3, Barry (Rt 126), Alexa (Rt 128), Auron (Rt 125). New flags 0x27F–0x282. `TRAINERS_COUNT` was 981 after this (now 1035, see the optional bosses). 56 vanilla Split 7–8 trainers with no custom team are listed in `REMOVED_FROM_MAP`.
   - **BOFA has no weather-setting abilities** (no Drizzle, Drought, Sand Stream or Snow Warning), so weather teams use Rain Dance / Sunny Day / Hail.
   - Rebuilt 2026-12-24 to PK team sizes (averages 5.2 / 5.0 / 4.9 for Splits 6 / 7 / 8). Splits 6 and 8 have no repeats inside them, and Split 8 takes ~30 species that Split 7 doesn't use; Split 7 uses about 30 species twice.
 - **Added required areas** (2026-12-24, 43 trainers, IDs 938–980; specs `areas4.txt`, `areas6.txt`, `areas8.txt`; flags 0x283–0x28A). Admin Courtney is the recurring boss (Magma Grunt F graphics and pic).
@@ -128,7 +128,14 @@ Branch `garett2` on https://github.com/duckcion/bofa.
 - **Wattson's location** is set in `MauvilleCity_OnTransition`: in his gym until badge 5, then in the city with the New Mauville job, then back in the gym.
 - **`tools/docgen/remove_objects.py MapName Label...`** removes objects by script label and renumbers that map's LOCALIDs.
 - **Object numbers:** `python -I tools/docgen/check_localids.py` (with `GIT` set) checks every map's `LOCALID_*` still points at its object. Earlier trainer removals had broken 20 of them (Route 110 rival/Birch, Route 119 rival/Scott, Route 120 Steven/Kecleon, Route 128, Victory Road Wally, Petalburg Gym Wally); all are fixed (2026-12-22). Run it after any map edit.
-- **Next:** the user reviews Splits 7–8; then the Elite Four, Wally (Victory Road) and the postgame.
+- **Victory Road and the League are done** (2026-12-26): `tools/trainers/league.txt`, 23 fights, 6 Pokemon each, no species more than twice.
+  - Victory Road: 16 regulars + Wally (97, mega Gardevoir). Only Albert comes before Wally (94-95); the rest climb from 95 to 99. Vito (Winstrate; mega Pinsir, Terrakion) is the strongest, Edgar has mega Charizard Y. Albert and Halle were put back on the map; most of the Cooltrainers got other classes.
+  - Katelynn/Quincy and Dianne/Felix have sight 1 on purpose: with 2 they both spot you, and the engine then cuts each to 3 Pokemon.
+  - **Every Elite Four and Champion Pokemon is level 100** (user's rule). Megas: Sidney Absol, Phoebe Gengar, Glacia Glalie, Drake Salamence.
+  - **The Champion is Garett, not Wallace** (user's choice): name GARETT, battle and map sprites of Palace Maven Spenser, `TRAINER_CHAMPION_GARETT` (335, was `TRAINER_WALLACE`). Team picked by the user: Gyarados lead, Meganium, Entei, Garchomp, Xerneas, mega Tyranitar as the ace. Wallace keeps his Sootopolis story role.
+  - Wally waits at the Victory Road exit after the Hall of Fame (99-100, mega Gallade).
+  - Victory Road isn't dark any more (no Flash needed).
+- **Next:** the user reviews Splits 7–8 and the League; then the postgame (Steven in Meteor Falls is still vanilla).
 - **The plan and open questions** are in `development_reports/Trainer_Redesign_Plan.md`.
 
 ## Workflow
@@ -156,13 +163,25 @@ Branch `garett2` on https://github.com/duckcion/bofa.
 ## Items, TMs and Mega Stones
 
 - **Placed for Splits 4-8 and Victory Road** (2026-12-25), spread after PK and Run & Bun. Splits 1-3 follow the user's own plan.
-- **Heart Scales and Rare Candies are on hold:** the user has an idea for them. Leave them where they are.
+- **Heart Scales (34) and Rare Candies (17) are counted:** see the next section before adding or moving any.
 - **Power items come late:** no Choice item, Life Orb, Assault Vest or Leftovers for the player before Split 7. Focus Sash, Expert Belt and Scope Lens are Split 8 (plus Wally's Focus Sash in Split 1).
 - **Mega Ring** comes from Brawly. 25 player stones: Split 4 2, Split 5 3, Split 6 3, Split 7 7, Split 8 6, Victory Road 4. Weakest first by BOFA's own base stats. Only stones whose Pokemon can be obtained are placed. No Metagrossite or Salamencite (700 BST).
-- **26 trainer megas:** Split 4 3, Split 5 4, Split 6 5, Split 7 6, Split 8 8. Every mega is +100 over its BOFA base stats except Audino (+20).
+- **35 trainer megas:** Split 4 3, Split 5 4, Split 6 5, Split 7 6, Split 8 8, League 9 (2 regulars, Wally twice, the Elite Four and Garett). Every mega is +100 over its BOFA base stats except Audino (+20).
 - **Tabitha's mega is Manectric** in both fights, not Absol (630 BST is too much for Split 5).
 - **Safari Zone counts as Split 7.** Bulk Up and the early weather TMs were removed by the user; don't bring them back.
 - **Item docs:** the Item Locations sheet is built by `tools/docgen/item_sheet.py`, straight from the map files. Things handed out by scripts go in its `GIFTS` list.
+
+## Candies, Heart Scales and optional bosses (2026-12-26)
+
+- **Endless Candy** (item 829, key item, can go on SELECT): free levels up to the cap. Given in Littleroot. Old saves get it in place of their free Rare Candies (`src/overworld.c`). No shop sells Rare Candies.
+- **Rare Candy:** 17 = 7 bosses + 10 on maps. Per split: 1, 2, 2, 1, 3, 3, 3, 2.
+- **Heart Scale:** 34 = 7 bosses + 27 on maps. Per split: 2, 3, 3, 4, 4, 5, 5, 8. No hidden-item flags are left, so the ones on Routes 113 and 114 are visible item balls.
+- **Scale trader** in all 16 Pokémon Centers, at (13, 3): 1 scale maxes one IV, 3 change the nature. Script `data/scripts/bofa_scales.inc`, code `src/script_pokemon_util.c`. The Fallarbor move reminder costs 1 scale per move.
+- **Reminder-only moves:** `tools/trainers/reminder_moves.txt` lists 133 level-1 moves for Gen 5-6 lines, so they have as many as PK gives older ones.
+- **Seven optional bosses,** one each for Splits 2-8, in a single room beside the gym. Each opens after the split's last story fight and closes for good with the badge (`GetOptionalBossState`). Each gives 1 Rare Candy, 1 Heart Scale and an extra.
+  - Dorian, Vesper, Royce, Suki, Thorne, Celeste, Red: IDs 1028-1034, teams in `tools/trainers/optional_bosses.txt`, sheet data in `tools/docgen/optional_bosses.py`. Red is `TRAINER_RED_SHRINE`; `TRAINER_RED` (851) is an old unused entry.
+  - Rooms are drawn by `tools/maps/boss_rooms.py`; rerunning it overwrites them.
+  - Their difficulty hasn't been playtested.
 
 ## Custom locations
 
@@ -190,4 +209,17 @@ Branch `garett2` on https://github.com/duckcion/bofa.
   - Every other table comes from `tools/encounters/tables.py`. Edit that, then run `tools/encounters/design.py` (writes `src/data/wild_encounters.json`) and `encounter_validation.py` (must show 0 errors).
   - Reports: `sim.py 10000 sim.json`, then `reports.py sim.json`; they land in `development_reports/encounters/`.
   - Surf tables are all Split 6 or later. `^` marks the Repel slots; never put an S-tier family there. No wild legendaries, nothing past #721.
-  - Known gap: there is no Oval Stone, so Chansey is wild, not Happiny. Piloswine learns Ancient Power at 57 and Lickitung Rollout at 47 because their evolutions need them; keep those moves.
+  - **Happiny, Chansey and Blissey are not available to the player** (user's rule, 2026-12-26); trainers can still use them. **No fossil Pokemon is ever wild.** Tyrunt, Amaura and Skorupi are gift or fossil only; the other nine fossil lines aren't available at all. Piloswine learns Ancient Power at 57 and Lickitung Rollout at 47 because their evolutions need them; keep those moves.
+
+## Gift Pokemon, trades and friendship (2026-12-26)
+
+- **Kept near PK (23) and Run & Bun (16) in number:** 12 before the Champion, 2 after. The only trade is Dustin's (user's choice, 2026-12-26). The list lives in `GIFT_POKEMON` in `tools/docgen/split1_plan.py`; update it with any script change.
+- **IV rule (user):** every gift and in-game trade has at least 2 perfect IVs in random stats, the rest random. `RollGiftMonIVs` does it for any `givemon` without IV arguments and for all trades. The Route 101 starters get no guarantee (they use `ScriptGiveMon`).
+- **New gift script:** `givemon`, then `call Common_EventScript_ReceiveGiftMon` (species in `VAR_TEMP_TRANSFERRED_SPECIES`), then set the flag.
+- **Gift eggs** (`giveegg`) follow the same IV rule and hatch in about 5 egg cycles. Rancher Annie on Route 117 gives one egg, which hatches on the spot (user's choice): the player picks the pasture or barn pool (`sRanchEggSpecies` in `src/script_pokemon_util.c`). The user wants the pools equally strong and rarely wild before Split 5 (dupes clause); keep the lists the same in `GIFT_POKEMON` and `GIFT` in `tools/encounters/sim.py`.
+- **Eevee comes only from the Split 4 optional boss** (user's rule, 2026-12-26): no wild Eevee, no gift from Wally. Royce gives it at Lv 40, once.
+- **Petalburg pet** (Split 2, Lv 20): a random Lillipup, Glameow or Buneary runs into the player at the west exit after Norman's badge (`PetalburgCity_EventScript_StrayPet`). Glameow is also wild on Route 102; the user picked it anyway.
+- **Friendship is always 255** for every Pokemon: set in `CreateBoxMon`, and `AdjustFriendship` only restores it. So `B_AFFECTION_MECHANICS` must stay FALSE, or the player gets free crits, dodges and survived KOs.
+- **All Pokemon always obey**, at any level (`GetAttackerObedienceForAction`).
+- **Fossils:** Mirage Tower has the Jaw and Sail Fossil (pick one; the other is in the Desert Underpass, postgame). The scientist in the Slateport Oceanic Museum revives them as a Lv 62 Tyrantrum or Aurorus. The museum has its own map section, `MAPSEC_OCEANIC_MUSEUM`, so that is their met location. There is no Devon fossil gift anymore.
+- **Zorua and Zoroark have Infiltrator, not Illusion** (user's rule): Illusion fools the trainer AI, Omniscient included. Trainers still get Illusion through `Ability: Illusion` (the enemy ability override). Don't give the player Illusion.

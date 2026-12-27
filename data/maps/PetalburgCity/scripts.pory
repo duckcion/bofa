@@ -5,6 +5,7 @@ raw `
 .set LOCALID_GYM_BOY, 8
 .set LOCALID_SCOTT, 9
 .set LOCALID_SPLIT1_RIVAL, 11
+.set LOCALID_STRAY_PET, 13
 
 PetalburgCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, PetalburgCity_OnTransition
@@ -12,6 +13,7 @@ PetalburgCity_MapScripts::
 	.byte 0
 
 PetalburgCity_OnTransition:
+	setflag FLAG_HIDE_PETALBURG_CITY_STRAY_PET
 	setflag FLAG_VISITED_PETALBURG_CITY
 	call Common_EventScript_SetupRivalGfxId
 	call_if_set FLAG_ITEM_PETALBURG_COAST_EVERSTONE, PetalburgCity_EventScript_Split1GotEverstone
@@ -254,6 +256,112 @@ PetalburgCity_Text_WallyFocusSashAfter:
 	.string "full HP, it can survive any hit!\p"
 	.string "Good luck… I'll catch up to you\n"
 	.string "someday!$"
+
+@ Split 2 gift: on the way to Route 104 after Norman's badge, a random Lillipup, Glameow or Buneary
+@ runs into the player and joins, once.
+PetalburgCity_EventScript_StrayPet::
+	setvar VAR_TEMP_3, 1
+	goto_if_unset FLAG_BADGE01_GET, PetalburgCity_EventScript_StrayPetEnd
+	goto_if_set FLAG_RECEIVED_STRAY_PET, PetalburgCity_EventScript_StrayPetEnd
+	lockall
+	random 3
+	call_if_eq VAR_RESULT, 0, PetalburgCity_EventScript_StrayPetLillipup
+	call_if_eq VAR_RESULT, 1, PetalburgCity_EventScript_StrayPetGlameow
+	call_if_eq VAR_RESULT, 2, PetalburgCity_EventScript_StrayPetBuneary
+	getplayerxy VAR_0x8004, VAR_0x8005
+	setobjectxyperm LOCALID_STRAY_PET, 8, VAR_0x8005
+	clearflag FLAG_HIDE_PETALBURG_CITY_STRAY_PET
+	addobject LOCALID_STRAY_PET
+	applymovement LOCALID_STRAY_PET, PetalburgCity_Movement_StrayPetRunUp
+	waitmovement 0
+	playse SE_WALL_HIT
+	applymovement OBJ_EVENT_ID_PLAYER, PetalburgCity_Movement_PlayerBumped
+	applymovement LOCALID_STRAY_PET, PetalburgCity_Movement_StrayPetBounce
+	waitmovement 0
+	bufferspeciesname STR_VAR_1, VAR_TEMP_TRANSFERRED_SPECIES
+	playmoncry VAR_TEMP_TRANSFERRED_SPECIES, CRY_MODE_NORMAL
+	msgbox PetalburgCity_Text_StrayPetRanIntoYou, MSGBOX_DEFAULT
+	waitmoncry
+	closemessage
+	applymovement LOCALID_STRAY_PET, PetalburgCity_Movement_StrayPetHappy
+	waitmovement 0
+	msgbox PetalburgCity_Text_StrayPetWantsToStay, MSGBOX_DEFAULT
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_LILLIPUP, PetalburgCity_EventScript_GiveLillipup
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_GLAMEOW, PetalburgCity_EventScript_GiveGlameow
+	call_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BUNEARY, PetalburgCity_EventScript_GiveBuneary
+	removeobject LOCALID_STRAY_PET
+	setflag FLAG_HIDE_PETALBURG_CITY_STRAY_PET
+	call Common_EventScript_ReceiveGiftMon
+	setflag FLAG_RECEIVED_STRAY_PET
+	closemessage
+	releaseall
+PetalburgCity_EventScript_StrayPetEnd::
+	end
+
+PetalburgCity_EventScript_StrayPetLillipup::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_LILLIPUP
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_SPECIES(LILLIPUP)
+	return
+
+PetalburgCity_EventScript_StrayPetGlameow::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_GLAMEOW
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_SPECIES(GLAMEOW)
+	return
+
+PetalburgCity_EventScript_StrayPetBuneary::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BUNEARY
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_SPECIES(BUNEARY)
+	return
+
+PetalburgCity_EventScript_GiveLillipup::
+	givemon SPECIES_LILLIPUP, 20, nature=NATURE_JOLLY, abilityNum=0, move1=MOVE_TAKE_DOWN, move2=MOVE_FACADE, move3=MOVE_QUICK_ATTACK, move4=MOVE_YAWN
+	return
+
+PetalburgCity_EventScript_GiveGlameow::
+	givemon SPECIES_GLAMEOW, 20, nature=NATURE_JOLLY, abilityNum=0, move1=MOVE_SLASH, move2=MOVE_FEINT_ATTACK, move3=MOVE_AERIAL_ACE, move4=MOVE_METAL_CLAW
+	return
+
+PetalburgCity_EventScript_GiveBuneary::
+	givemon SPECIES_BUNEARY, 20, nature=NATURE_JOLLY, abilityNum=0, move1=MOVE_DOUBLE_SLAP, move2=MOVE_ROLLING_KICK, move3=MOVE_BITE, move4=MOVE_POUND
+	return
+
+PetalburgCity_Movement_StrayPetRunUp:
+	walk_faster_left
+	walk_faster_left
+	walk_faster_left
+	walk_faster_left
+	walk_faster_left
+	walk_faster_left
+	step_end
+
+PetalburgCity_Movement_PlayerBumped:
+	jump_in_place_left
+	emote_exclamation_mark
+	delay_16
+	delay_16
+	walk_in_place_faster_right
+	step_end
+
+PetalburgCity_Movement_StrayPetBounce:
+	jump_in_place_left
+	delay_16
+	step_end
+
+PetalburgCity_Movement_StrayPetHappy:
+	jump_in_place_left
+	jump_in_place_left
+	emote_heart
+	delay_16
+	delay_16
+	step_end
+
+PetalburgCity_Text_StrayPetRanIntoYou:
+	.string "Oof! A wild {STR_VAR_1} ran right\n"
+	.string "into you!$"
+
+PetalburgCity_Text_StrayPetWantsToStay:
+	.string "It won't leave your side…\p"
+	.string "{STR_VAR_1} wants to stay with you!$"
 
 PetalburgCity_EventScript_Gentleman_Gift::
 	goto_if_set FLAG_RECEIVED_SILK_SCARF_PETALBURG, PetalburgCity_EventScript_Gentleman_GiftDone

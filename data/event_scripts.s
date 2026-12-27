@@ -222,6 +222,13 @@ gStdScripts_End::
 	.include "data/maps/WraithwoodForest/scripts.inc"
 	.include "data/maps/Hollowbrook/scripts.inc"
 	.include "data/maps/DragontideIsle/scripts.inc"
+	.include "data/maps/BossRoom_Shrine/scripts.inc"
+	.include "data/maps/BossRoom_Observatory/scripts.inc"
+	.include "data/maps/BossRoom_Treetop/scripts.inc"
+	.include "data/maps/BossRoom_Bathhouse/scripts.inc"
+	.include "data/maps/BossRoom_Casino/scripts.inc"
+	.include "data/maps/BossRoom_Cellar/scripts.inc"
+	.include "data/maps/BossRoom_Study/scripts.inc"
 	.include "data/maps/HollowbrookCemetery_Crypt/scripts.inc"
 	.include "data/maps/HollowbrookCemetery/scripts.inc"
 	.include "data/maps/MoonfenMire/scripts.inc"
@@ -1116,6 +1123,7 @@ EventScript_VsSeekerChargingDone::
 	end
 
 	.include "data/scripts/pc_transfer.inc"
+	.include "data/scripts/bofa_scales.inc"
 	.include "data/scripts/questionnaire.inc"
 	.include "data/scripts/abnormal_weather.inc"
 	.include "data/scripts/trainer_script.inc"

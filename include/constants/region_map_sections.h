@@ -230,7 +230,8 @@
 #define MAPSEC_GALECREST_CLIFFS             0xE2
 #define MAPSEC_MOONFEN_MIRE                 0xE3
 #define MAPSEC_DRAGONTIDE_ISLE              0xE4
-#define MAPSEC_NONE                         0xE5
+#define MAPSEC_OCEANIC_MUSEUM               0xE5 // its own met location (revived fossils)
+#define MAPSEC_NONE                         0xE6
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

@@ -36,17 +36,17 @@ Route114_FossilManiacsTunnel_EventScript_ManiacMentionCaveIn::
 Route114_FossilManiacsTunnel_EventScript_FossilManiac::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_REVIVED_FOSSIL_MON, Route114_FossilManiacsTunnel_EventScript_PlayerRevivedFossil
-	checkitem ITEM_ROOT_FOSSIL
+	goto_if_set FLAG_REVIVED_MUSEUM_FOSSIL, Route114_FossilManiacsTunnel_EventScript_PlayerRevivedFossil
+	checkitem ITEM_JAW_FOSSIL
 	goto_if_eq VAR_RESULT, TRUE, Route114_FossilManiacsTunnel_EventScript_PlayerHasFossil
-	checkitem ITEM_CLAW_FOSSIL
+	checkitem ITEM_SAIL_FOSSIL
 	goto_if_eq VAR_RESULT, TRUE, Route114_FossilManiacsTunnel_EventScript_PlayerHasFossil
 	msgbox Route114_FossilManiacsTunnel_Text_LookInDesertForFossils, MSGBOX_DEFAULT
 	release
 	end
 
 Route114_FossilManiacsTunnel_EventScript_PlayerHasFossil::
-	msgbox Route114_FossilManiacsTunnel_Text_DevonCorpRevivingFossils, MSGBOX_DEFAULT
+	msgbox Route114_FossilManiacsTunnel_Text_MuseumRevivingFossils, MSGBOX_DEFAULT
 	release
 	end
 
@@ -66,14 +66,14 @@ Route114_FossilManiacsTunnel_Text_LookInDesertForFossils:
 	.string "are boulders and sand that may hide\l"
 	.string "FOSSILS…$"
 
-Route114_FossilManiacsTunnel_Text_DevonCorpRevivingFossils:
+Route114_FossilManiacsTunnel_Text_MuseumRevivingFossils:
 	.string "You found a FOSSIL, didn't you?\n"
 	.string "That's so nice… It's so dreamy…\p"
 	.string "What are you going to do with that\n"
 	.string "FOSSIL?\p"
-	.string "From what I've heard, DEVON is doing\n"
-	.string "research on reviving POKéMON from\l"
-	.string "FOSSILS…\p"
+	.string "From what I've heard, the museum in\n"
+	.string "SLATEPORT is bringing FOSSILS back\l"
+	.string "to life…\p"
 	.string "I love my FOSSILS, so I would never\n"
 	.string "do anything like that…$"
 

@@ -1838,6 +1838,14 @@
       "y": 7,
       "width": 1,
       "height": 1
+    },
+    {
+      "map_section": "MAPSEC_OCEANIC_MUSEUM",
+      "name": "OCEANIC MUSEUM",
+      "x": 8,
+      "y": 10,
+      "width": 1,
+      "height": 2
     }
   ]
 }

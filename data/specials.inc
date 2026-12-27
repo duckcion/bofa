@@ -554,3 +554,11 @@ gSpecials::
 	def_special Script_GetChosenMonOffensiveIVs
 	def_special Script_GetChosenMonDefensiveIVs
 	def_special UseBlankMessageToCancelPokemonPic
+	def_special GetRanchEggSpecies
+	def_special ScaleTrader_BufferIVs
+	def_special ScaleTrader_CheckIV
+	def_special ScaleTrader_MaxIV
+	def_special ScaleTrader_BufferNature
+	def_special ScaleTrader_CheckNature
+	def_special ScaleTrader_SetNature
+	def_special GetOptionalBossState

@@ -42,7 +42,9 @@ BOSSES = [  # label, split, cap, trainers
     ("Rival (Route 110)", 4, 41, [R % "ROUTE_110"]), ("Wally (Mauville)", 4, 44, ["WALLY_MAUVILLE"]), ("Wattson", 4, 47, ["WATTSON_1"]),
     ("Maxie (Mt Chimney)", 5, 54, ["MAXIE_MT_CHIMNEY"]), ("Glacia (Frostveil)", 5, 56, ["GLACIA_FROSTVEIL"]), ("Flannery", 5, 58, ["FLANNERY_1"]),
     ("Rival (Route 119)", 6, 66, [R % "ROUTE_119"]), ("Winona", 6, 70, ["WINONA_1"]), ("Maxie (Magma Hideout)", 7, 80, ["MAXIE_MAGMA_HIDEOUT"]),
-    ("Tate & Liza", 7, 86, ["TATE_AND_LIZA_1"]), ("Drake (Dragontide)", 8, 90, ["DRAKE_DRAGONTIDE"]), ("Juan", 8, 92, ["JUAN_1"]), ("Archie (Seafloor)", 8, 96, ["ARCHIE"])]
+    ("Tate & Liza", 7, 86, ["TATE_AND_LIZA_1"]), ("Drake (Dragontide)", 8, 90, ["DRAKE_DRAGONTIDE"]), ("Juan", 8, 92, ["JUAN_1"]), ("Archie (Seafloor)", 8, 96, ["ARCHIE"]),
+    ("Wally (Victory Road)", 8, 97, ["WALLY_VR_1"]), ("Sidney (League)", 8, 100, ["SIDNEY"]), ("Phoebe (League)", 8, 100, ["PHOEBE"]), ("Glacia (League)", 8, 100, ["GLACIA"]),
+    ("Drake (League)", 8, 100, ["DRAKE"]), ("Champion Garett", 8, 100, ["CHAMPION_GARETT"])]
 SKIP = {"EFFECT_EXPLOSION", "EFFECT_OHKO", "EFFECT_FOCUS_PUNCH", "EFFECT_DREAM_EATER", "EFFECT_FUTURE_SIGHT", "EFFECT_FIRST_TURN_ONLY", "EFFECT_LAST_RESORT",
         "EFFECT_SYNCHRONOISE", "EFFECT_FLING", "EFFECT_NATURAL_GIFT", "EFFECT_SNORE", "EFFECT_BELCH", "EFFECT_FALSE_SWIPE"}
 HALF = {"EFFECT_TWO_TURNS_ATTACK", "EFFECT_RECHARGE", "EFFECT_SOLAR_BEAM", "EFFECT_SEMI_INVULNERABLE"}
@@ -280,7 +282,8 @@ def locations(tab):
     return loc
 
 
-GIFT = [(1, ["Chikorita", "Cyndaquil", "Totodile"]), (1, ["Geodude", "Rhyhorn"]), (2, ["Lileep", "Anorith"]), (3, ["Dwebble"]), (4, ["Skorupi"]), (6, ["Castform_Normal"]), (8, ["Axew", "Deino", "Gible"])]
+GIFT = [(1, ["Chikorita", "Cyndaquil", "Totodile"]), (1, ["Geodude", "Rhyhorn"]), (2, ["Lillipup", "Glameow", "Buneary"]), (3, ["Skorupi"]), (4, ["Ponyta", "Tauros", "Bouffalant", "Stantler", "Ducklett", "Torchic", "Swinub", "Girafarig", "Miltank", "Kangaskhan"]), (4, ["Eevee"]), (5, ["Togepi", "Elekid", "Magby"]), (6, ["Castform_Normal"]), (6, ["Amaura", "Tyrunt"]),
+        (7, ["Beldum"]), (8, ["Axew", "Deino", "Gible"])]
 SPEED = {"MOVE_THUNDER_WAVE", "MOVE_ICY_WIND", "MOVE_TAILWIND", "MOVE_TRICK_ROOM", "MOVE_STICKY_WEB", "MOVE_ELECTROWEB", "MOVE_ROCK_TOMB", "MOVE_BULLDOZE", "MOVE_LOW_SWEEP", "MOVE_GLARE",
          "MOVE_STUN_SPORE", "MOVE_STRING_SHOT", "MOVE_SCARY_FACE", "MOVE_COTTON_SPORE", "MOVE_NUZZLE"}
 WEATHER = {"MOVE_RAIN_DANCE", "MOVE_SUNNY_DAY", "MOVE_HAIL", "MOVE_SANDSTORM"}

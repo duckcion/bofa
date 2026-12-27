@@ -1,0 +1,56 @@
+# The seven optional bosses, one per split 2-8.
+# Rooms: tools/maps/boss_rooms.py. Open/close logic: GetOptionalBossState in src/script_pokemon_util.c.
+cap 26
+=== TRAINER_DORIAN
+Luxio @ Sitrus Berry | Guts | Jolly | 24 | Shock Wave, Bite, Quick Attack, Ice Fang
+Grotle @ Eviolite | Shell Armor | Impish | 24 | Razor Leaf, Bite, Synthesis, Stomp
+Kadabra @ Focus Sash | Magic Guard | Timid | 24 | Psybeam, Shock Wave, Thunder Wave, Encore
+Monferno @ Black Belt | Iron Fist | Jolly | 24 | Mach Punch, Flame Wheel, Fake Out, Power-Up Punch
+Cranidos @ Eviolite | Sheer Force | Adamant | 25 | Rock Tomb, Zen Headbutt, Take Down, Fire Punch
+cap 35
+=== TRAINER_VESPER
+Electabuzz @ Eviolite | Vital Spirit | Timid | 33 | Thunderbolt, Thunder Wave, Low Kick, Light Screen
+Floatzel @ Life Orb | Water Veil | Jolly | 33 | Waterfall, Ice Fang, Crunch, Brick Break
+Butterfree @ Focus Sash | Compound Eyes | Timid | 33 | Sleep Powder, Bug Buzz, Psychic, Air Slash
+Arbok @ Black Sludge | Intimidate | Adamant | 33 | Glare, Gunk Shot, Sucker Punch, Earthquake
+Honchkrow @ Life Orb | Super Luck | Adamant | 34 | Night Slash, Drill Peck, Superpower, Roost
+cap 47
+=== TRAINER_ROYCE
+Persian @ Silk Scarf | Limber | Jolly | 45 | Fake Out, Hypnosis, Body Slam, Knock Off
+Electrode @ Focus Sash | Aftermath | Timid | 45 | Light Screen, Reflect, Thunderbolt, Explosion
+Slowking @ Leftovers | Regenerator | Calm | 45 | Scald, Psychic, Slack Off, Thunder Wave
+Toxicroak @ Life Orb | Dry Skin | Adamant | 45 | Bullet Punch, Drain Punch, Gunk Shot, Ice Punch
+SPECIES_GOURGEIST_AVERAGE @ Sitrus Berry | Frisk | Impish | 45 | Will-O-Wisp, Seed Bomb, Shadow Sneak, Destiny Bond
+Sylveon @ Pixie Plate | Pixilate | Modest | 46 | Moonblast, Shadow Ball, Psychic, Wish
+cap 58
+=== TRAINER_SUKI
+Jynx @ Focus Sash | Dry Skin | Timid | 56 | Lovely Kiss, Ice Beam, Psychic, Nasty Plot
+Exploud @ Choice Specs | Scrappy | Modest | 56 | Hyper Voice, Flamethrower, Ice Beam, Surf
+Tangrowth @ Assault Vest | Regenerator | Relaxed | 56 | Giga Drain, Earthquake, Sludge Bomb, Rock Slide
+Rhyperior @ Weakness Policy | Solid Rock | Adamant | 56 | Stone Edge, Earthquake, Megahorn, Ice Punch
+Scolipede @ Life Orb | Speed Boost | Adamant | 56 | Megahorn, Earthquake, Rock Slide, Protect
+Milotic @ Leftovers | Marvel Scale | Bold | 57 | Scald, Ice Beam, Dragon Tail, Hypnosis
+cap 70
+=== TRAINER_THORNE mega
+Zebstrika @ Life Orb | Reckless | Jolly | 68 | Wild Charge, Double-Edge, Volt Switch, Overheat
+Jumpluff @ Leftovers | Infiltrator | Timid | 68 | Sleep Powder, Energy Ball, Encore, Dazzling Gleam
+Ursaring @ Toxic Orb | Quick Feet | Adamant | 68 | Facade, Close Combat, Crunch, Earthquake
+Clawitzer @ Choice Specs | Mega Launcher | Modest | 68 | Water Pulse, Dark Pulse, Aura Sphere, Ice Beam
+Noivern @ Life Orb | Infiltrator | Timid | 68 | Hurricane, Draco Meteor, Boomburst, Flamethrower
+Scizor @ Scizorite | Technician | Adamant | 69 | Bullet Punch, X-Scissor, Close Combat, Night Slash
+cap 86
+=== TRAINER_CELESTE
+Clefable @ Life Orb | Magic Guard | Modest | 84 | Dazzling Gleam, Flamethrower, Thunderbolt, Soft-Boiled
+Umbreon @ Leftovers | Synchronize | Calm | 84 | Foul Play, Toxic, Moonlight, Protect
+Porygon-Z @ Choice Scarf | Download | Modest | 84 | Tri Attack, Dark Pulse, Ice Beam, Thunderbolt
+Staraptor @ Choice Band | Reckless | Jolly | 84 | Brave Bird, Double-Edge, Close Combat, Knock Off
+Volcarona @ Charcoal | Flame Body | Timid | 84 | Fiery Dance, Bug Buzz, Giga Drain, Hurricane
+SPECIES_AEGISLASH_SHIELD @ Weakness Policy | Stance Change | Adamant | 85 | Shadow Claw, Iron Head, Sacred Sword, Shadow Sneak
+cap 92
+=== TRAINER_RED_SHRINE mega
+Pikachu @ Light Ball | Lightning Rod | Naive | 90 | Volt Tackle, Fake Out, Extreme Speed, Grass Knot
+Snorlax @ Leftovers | Thick Fat | Careful | 90 | Curse, Body Slam, Rest, Sleep Talk
+Venusaur @ Black Sludge | Chlorophyll | Modest | 90 | Giga Drain, Sludge Bomb, Sleep Powder, Leaf Storm
+Lapras @ Assault Vest | Shell Armor | Modest | 90 | Freeze-Dry, Hydro Pump, Ice Beam, Thunderbolt
+Espeon @ Life Orb | Magic Bounce | Timid | 90 | Psychic, Dazzling Gleam, Shadow Ball, Signal Beam
+Charizard @ Charizardite X | Blaze | Jolly | 91 | Dragon Dance, Flare Blitz, Dragon Claw, Earthquake

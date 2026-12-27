@@ -286,6 +286,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SootopolisCity_EventScript_GymDrakeGuard",
       "flag": "FLAG_HIDE_DRAGONTIDE_DRAKE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "x": 28,
+      "y": 34,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SootopolisCity_EventScript_RedGuard",
+      "flag": "FLAG_BADGE08_GET"
     }
   ],
   "warp_events": [
@@ -378,6 +391,13 @@
       "y": 36,
       "elevation": 0,
       "dest_map": "MAP_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 28,
+      "y": 35,
+      "elevation": 3,
+      "dest_map": "MAP_BOSS_ROOM_SHRINE",
       "dest_warp_id": "0"
     }
   ],

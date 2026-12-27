@@ -65,7 +65,7 @@ REMOVED_RIVAL_PREFIXES = ["TRAINER_BRENDAN_ROUTE_103", "TRAINER_MAY_ROUTE_103"]
 
 PROGRESSION = [
     # step, area, what happens, trainers, gate / event, status
-    (1, "Littleroot Town - Birch's lab", "Pokédex, 5 Poké Balls and 90 Rare Candies right after the starter",
+    (1, "Littleroot Town - Birch's lab", "Pokédex, 5 Poké Balls and the Endless Candy right after the starter",
      "-", "Route 103 rival battle removed (FLAG_HIDE_ROUTE_103_RIVAL set)", PLAN_TAG),
     (2, "Littleroot Town - Starter Room", "Free gift: choose Chikorita, Cyndaquil or Totodile (Lv5)",
      "-", "Needs the Pokédex first; one pick only (FLAG_RECEIVED_STARTER_ROOM_JOHTO_MON)", PLAN_TAG),
@@ -97,30 +97,19 @@ GIFTS = {
 # Gift / trade / one-time Pokemon, checked against the map scripts and src/data/trade.h.
 # (split, location, how you get it, what you give up, species, level, nature, ability, IVs, held item, moves, notes)
 GIFT_POKEMON = [
-    ("Split 1", "Route 101", "Starter from Prof. Birch's bag (pick one)", "Nothing", "Treecko / Torchic / Mudkip", 5,
-     "Random", "Treecko: Overgrow / Torchic: Blaze / Mudkip: Huge Power", "Random", "-", "Level-up moves", "Choose one; your rival takes another"),
-    ("Split 1", "Littleroot Town (Starter Room)", "Gift after you get the Pokedex (pick one)", "Nothing", "Chikorita / Cyndaquil / Totodile", 5,
-     "Random", "Chikorita: Overgrow / Cyndaquil: Blaze / Totodile: Torrent", "Random", "-", "Level-up moves", "Free gift, choose one. Evolves at Lv16"),
-    ("Split 1", "Petalburg City", "Trade with Dustin (rock trader)", "Any Pokemon", "Geodude or Rhyhorn (50/50)", 5,
-     "Relaxed", "Geodude: Rock Head / Rhyhorn: Lightning Rod", "31 all", "-", "Level-up moves", "Random which one you get; once only. Nicknamed, OT DUSTIN"),
-    ("Split 2", "Rustboro City (house)", "Trade with Kobe", "Ralts", "Seedot", "Same as the Ralts you give",
-     "Relaxed", "Chlorophyll", "5/4/5/4/4/4", "Chesto Berry", "Level-up moves", "Nickname DOTS, OT KOBE"),
-    ("Split 2", "Rustboro City (Devon Corp 2F)", "Revived fossil from the scientist", "Root Fossil or Claw Fossil", "Lileep or Anorith", 20,
-     "Random", "Lileep: Solid Rock / Anorith: Swift Swim or Battle Armor", "Random", "-", "Level-up moves", "Which one depends on the fossil you bring"),
-    ("Split 3", "Granite Shore", "Gift from the NPC on the shore", "Nothing", "Dwebble", 20,
-     "Adamant", "Sturdy", "31 all", "-", "Rock Blast, Bug Bite, Pin Missile, Protect", "Fixed moveset"),
-    ("Split 4", "Verdanturf Town", "Trade with Caspian (Skorupi trader)", "Any Pokemon", "Skorupi", 20,
-     "Jolly", "Battle Armor", "31 all", "-", "Poison Jab, Leech Life, Bite, Slash", "Once only. Nickname SKORUPI, OT CASPIAN"),
-    ("Split 6", "Fortree City (house)", "Trade", "Volbeat", "Plusle", "Same as the Volbeat you give",
-     "Hasty", "Plus", "4/4/4/5/5/4", "Wood Mail", "Level-up moves", "Vanilla trade, not redesigned yet"),
-    ("Split 6", "Route 119 (Weather Institute)", "Gift after clearing the Weather Institute", "Nothing", "Castform", 25,
-     "Random", "Forecast", "Random", "-", "Level-up moves", "Vanilla gift, not redesigned yet"),
-    ("Split 7", "Mossdeep City (Steven's house)", "Gift (Poke Ball on the table)", "Nothing", "Beldum", 5,
-     "Random", "Clear Body", "Random", "-", "Level-up moves", "Vanilla gift, not redesigned yet"),
-    ("Split 8", "Dragontide Isle", "Gift from Drake after beating him (pick one)", "Nothing", "Axew / Deino / Gible", 70,
-     "Random", "Random", "Random", "-", "Level-up moves", "Choose one"),
-    ("Postgame", "Littleroot Town (Birch's lab)", "Choice after the National Dex", "Nothing", "Chikorita / Cyndaquil / Totodile", 5,
-     "Random", "Chikorita: Overgrow / Cyndaquil: Blaze / Totodile: Torrent", "Random", "-", "Level-up moves", "Vanilla postgame gift"),
+    ("Split 1", "Route 101", "Starter from Prof. Birch's bag (pick one)", "Nothing", "Treecko / Torchic / Mudkip", 5, "Random", "Treecko: Overgrow / Torchic: Blaze / Mudkip: Huge Power", "Random, none guaranteed", "-", "Level-up moves", "Choose one; your rival takes another"),
+    ("Split 1", "Littleroot Town (Starter Room)", "Gift after you get the Pokedex (pick one)", "Nothing", "Chikorita / Cyndaquil / Totodile", 5, "Random", "Chikorita: Overgrow / Cyndaquil: Blaze / Totodile: Torrent", "At least 2 perfect (random stats), rest random", "-", "Level-up moves", "Free gift, choose one. Evolves at Lv16"),
+    ("Split 1", "Petalburg City", "Trade with Dustin (rock trader)", "Any Pokemon", "Geodude or Rhyhorn (50/50)", 5, "Relaxed", "Geodude: Rock Head / Rhyhorn: Lightning Rod", "At least 2 perfect (random stats), rest random", "-", "Level-up moves", "Random which one you get; once only. Nicknamed, OT DUSTIN"),
+    ("Split 2", "Petalburg City (west exit)", "Runs into you as you leave for Route 104 after Norman", "Norman's badge", "Lillipup, Glameow or Buneary (random)", 20, "Jolly", "Lillipup: Vital Spirit / Glameow: Limber / Buneary: Scrappy", "At least 2 perfect (random stats), rest random", "-", "Lillipup: Take Down, Facade, Quick Attack, Yawn / Glameow: Slash, Feint Attack, Aerial Ace, Metal Claw / Buneary: Double Slap, Rolling Kick, Bite, Pound", "Random which one you get, like the stray cat in Platinum Kaizo"),
+    ("Split 3", "Granite Shore", "Gift from Rancher Andy", "Nothing", "Skorupi", 20, "Jolly", "Battle Armor", "At least 2 perfect (random stats), rest random", "-", "Poison Jab, Leech Life, Bite, Slash", "Fixed moveset"),
+    ("Split 4", "Route 117 (Annie's Ranch)", "Egg from Rancher Annie (pick the Pasture or Barn egg)", "A free party slot", "Pasture: Ponyta, Tauros, Bouffalant, Stantler, Ducklett (random) / Barn: Torchic, Swinub, Girafarig, Miltank, Kangaskhan (random)", 1, "Random", "Random", "At least 2 perfect (random stats), rest random", "-", "Level-up moves", "One egg only. The two pools are matched in strength; only Miltank (5% on Route 117) is in the wild before Split 5. Hatches as soon as you get it"),
+    ("Split 4", "Mauville City (Game Corner back room)", "Prize for beating Royce, the optional boss", "Nothing", "Eevee", 40, "Hardy", "Adaptability", "At least 2 perfect (random stats), rest random", "-", "Body Slam, Bite, Double Kick, Take Down", "The only Eevee in the game. Royce leaves once you beat Wattson. Evolution stones are sold in the Mauville Mart"),
+    ("Split 5", "Lavaridge Town (hot springs)", "Gift from the old woman", "Nothing", "Togepi, Elekid or Magby (random)", 50, "Togepi: Modest / Elekid, Magby: Naive", "Togepi: Serene Grace / Elekid: Static / Magby: Flame Body", "At least 2 perfect (random stats), rest random", "-", "Togepi: Dazzling Gleam, Tri Attack, Flamethrower, Thunder Wave / Elekid: Thunderbolt, Ice Punch, Cross Chop, Volt Switch / Magby: Flamethrower, Thunder Punch, Cross Chop, Psychic", "Random which one you get. Evolves at the next level"),
+    ("Split 6", "Slateport City (Oceanic Museum 1F)", "Revive a fossil from Mirage Tower (pick one)", "Jaw Fossil or Sail Fossil", "Tyrantrum (Jaw) / Aurorus (Sail)", 62, "Tyrantrum: Adamant / Aurorus: Modest", "Tyrantrum: Strong Jaw / Aurorus: Refrigerate", "At least 2 perfect (random stats), rest random", "-", "Tyrantrum: Crunch, Dragon Claw, Earthquake, Rock Slide / Aurorus: Hyper Voice, Freeze-Dry, Earth Power, Thunderbolt", "Met location is Oceanic Museum. The other fossil is in the Desert Underpass (postgame)"),
+    ("Split 6", "Route 119 (Weather Institute)", "Gift after clearing the Weather Institute", "Nothing", "Castform", 64, "Timid", "Forecast", "At least 2 perfect (random stats), rest random", "Mystic Water", "Hydro Pump, Thunderbolt, Ice Beam, Flamethrower", "The only Castform in the game"),
+    ("Split 7", "Mossdeep City (Steven's house)", "Gift (Poke Ball on the table)", "Nothing", "Metang", 78, "Adamant", "Clear Body", "At least 2 perfect (random stats), rest random", "-", "Meteor Mash, Zen Headbutt, Earthquake, Ice Punch", "There from your first visit. Evolves at the next level"),
+    ("Split 8", "Dragontide Isle", "Gift from Drake after beating him", "Nothing", "Axew, Deino or Gible (random)", 70, "Random", "Random", "At least 2 perfect (random stats), rest random", "-", "Level-up moves", "Random which one you get"),
+    ("Postgame", "Littleroot Town (Birch's lab)", "Choice after the National Dex", "Nothing", "Chikorita / Cyndaquil / Totodile", 5, "Random", "Chikorita: Overgrow / Cyndaquil: Blaze / Totodile: Torrent", "At least 2 perfect (random stats), rest random", "-", "Level-up moves", "Vanilla postgame gift"),
 ]
 
 # NPC gifts and rewards (the doc generator only sees item balls, hidden items and marts).
@@ -320,6 +309,7 @@ FIGHT_ORDER = {
         ("TRAINER_ROUTE116_COLE", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Cooltrainer Maya"),
         ("TRAINER_ROUTE116_MAYA", "Route116", "REQUIRED", "Tag (2 trainers)", "Double battle with Cooltrainer Cole"),
         ("TRAINER_SIDNEY_ROUTE116", "Route116", "REQUIRED", "Single", "Beating Sidney opens Rustboro Gym"),
+        ("TRAINER_DORIAN", "BossRoom_Study", "Opt-in", "Single", "Optional boss: opens after Sidney, closes when you beat Roxanne"),
         ("TRAINER_JOSH", "RustboroCity_Gym", "REQUIRED", "Single", None),
         ("TRAINER_TOMMY", "RustboroCity_Gym", "REQUIRED", "Single", None),
         ("TRAINER_MARC", "RustboroCity_Gym", "REQUIRED", "Single", None),
@@ -343,6 +333,7 @@ FIGHT_ORDER = {
         ("TRAINER_R106_KINDLER", "Route106", "Forces on sight", "Single", "Fire team. New"),
         ("TRAINER_R106_SWIMMER", "Route106", "Forces on sight", "Single", "Rain team. New"),
         ("TRAINER_ROUTE106_1", "Route106", "Forces on sight", "Single", "Last overworld trainer before Dewford"),
+        ("TRAINER_VESPER", "BossRoom_Cellar", "Opt-in", "Single", "Optional boss: opens after Archie, closes when you beat Brawly"),
         ("TRAINER_LAURA", "DewfordTown_Gym", "REQUIRED", "Single", "Gym Trainer 1"),
         ("TRAINER_BRENDEN", "DewfordTown_Gym", "REQUIRED", "Single", "Gym Trainer 2"),
         ("TRAINER_CRISTIAN", "DewfordTown_Gym", "REQUIRED", "Single", "Gym Trainer 3"),

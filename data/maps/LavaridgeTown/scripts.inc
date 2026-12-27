@@ -238,24 +238,31 @@ LavaridgeTown_EventScript_EggWoman::
 	goto_if_set FLAG_RECEIVED_LAVARIDGE_EGG, LavaridgeTown_EventScript_ReceivedEgg
 	msgbox LavaridgeTown_Text_HaveEggWillYouTakeIt, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, LavaridgeTown_EventScript_DeclineEgg
-	getpartysize
-	goto_if_eq VAR_RESULT, PARTY_SIZE, LavaridgeTown_EventScript_NoRoomForEgg
-	msgbox LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg, MSGBOX_DEFAULT
+	random 3
+	goto_if_eq VAR_RESULT, 1, LavaridgeTown_EventScript_GiveElekid
+	goto_if_eq VAR_RESULT, 2, LavaridgeTown_EventScript_GiveMagby
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TOGEPI
+	givemon SPECIES_TOGEPI, 50, nature=NATURE_MODEST, abilityNum=0, move1=MOVE_DAZZLING_GLEAM, move2=MOVE_TRI_ATTACK, move3=MOVE_FLAMETHROWER, move4=MOVE_THUNDER_WAVE
+	goto LavaridgeTown_EventScript_ReceiveGiftMon
+
+LavaridgeTown_EventScript_GiveElekid::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_ELEKID
+	givemon SPECIES_ELEKID, 50, nature=NATURE_NAIVE, abilityNum=0, move1=MOVE_THUNDERBOLT, move2=MOVE_ICE_PUNCH, move3=MOVE_CROSS_CHOP, move4=MOVE_VOLT_SWITCH
+	goto LavaridgeTown_EventScript_ReceiveGiftMon
+
+LavaridgeTown_EventScript_GiveMagby::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_MAGBY
+	givemon SPECIES_MAGBY, 50, nature=NATURE_NAIVE, abilityNum=0, move1=MOVE_FLAMETHROWER, move2=MOVE_THUNDER_PUNCH, move3=MOVE_CROSS_CHOP, move4=MOVE_PSYCHIC
+
+LavaridgeTown_EventScript_ReceiveGiftMon::
+	call Common_EventScript_ReceiveGiftMon
 	setflag FLAG_RECEIVED_LAVARIDGE_EGG
-	playfanfare MUS_OBTAIN_ITEM
-	message LavaridgeTown_Text_ReceivedTheEgg
-	waitfanfare
-	giveegg SPECIES_WYNAUT
+	msgbox LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg, MSGBOX_DEFAULT
 	release
 	end
 
 LavaridgeTown_EventScript_ReceivedEgg::
 	msgbox LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare, MSGBOX_DEFAULT
-	release
-	end
-
-LavaridgeTown_EventScript_NoRoomForEgg::
-	msgbox LavaridgeTown_Text_NoRoomForThisEgg, MSGBOX_DEFAULT
 	release
 	end
 
@@ -321,38 +328,28 @@ LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
 	.string "See you around!$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "I have here an EGG.\p"
-	.string "I'd hoped to hatch it by covering it in\n"
-	.string "hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be enough…\p"
-	.string "I've heard it would be best if it were\n"
-	.string "kept together with POKéMON and\l"
-	.string "carried about.\p"
+	.string "I kept an EGG warm in the hot sand\n"
+	.string "by the springs, and it hatched!\p"
+	.string "The little dear has grown strong,\n"
+	.string "but it's far too lively for me now.\p"
 	.string "You are a TRAINER, yes?\n"
 	.string "And your POKéMON radiate vitality.\p"
 	.string "So, what say you?\n"
-	.string "Will you take this EGG to hatch?$"
+	.string "Will you take it with you?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
 	.string "Good! I hope you'll walk plenty with\n"
-	.string "this here EGG!$"
-
-LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} received the EGG.$"
-
-LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Oh? You've too many POKéMON.\n"
-	.string "There's no room for this EGG…$"
+	.string "it. A soak in the springs helps, too!$"
 
 LavaridgeTown_Text_AsYouWishThen:
 	.string "As you wish, then…\p"
-	.string "If you have a change of heart about\n"
-	.string "hatching this EGG, I will be here.$"
+	.string "If you have a change of heart,\n"
+	.string "I will be here.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
+	.string "Is the little dear behaving?\p"
 	.string "Every so often, an EGG will be found at\n"
-	.string "the POKéMON DAY CARE.\p"
-	.string "Or at least that's how the rumor goes.$"
+	.string "the POKéMON DAY CARE. Or so I hear.$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry:
 	.string "We draw as much hot water as we need,\n"

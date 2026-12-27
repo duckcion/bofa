@@ -34,42 +34,25 @@ DragontideIsle_EventScript_Drake::
 DragontideIsle_EventScript_DrakeBeaten::
 	goto_if_set FLAG_RECEIVED_DRAGONTIDE_GIFT, DragontideIsle_EventScript_DrakeLeaves
 	msgbox DragontideIsle_Text_DrakeChoose, MSGBOX_DEFAULT
-	dynmultichoice 18, 3, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, DragontideIsle_Text_Axew, DragontideIsle_Text_Deino, DragontideIsle_Text_Gible
+	random 3
 	goto_if_eq VAR_RESULT, 0, DragontideIsle_EventScript_GiveAxew
 	goto_if_eq VAR_RESULT, 1, DragontideIsle_EventScript_GiveDeino
-	goto_if_eq VAR_RESULT, 2, DragontideIsle_EventScript_GiveGible
-	msgbox DragontideIsle_Text_DrakeThink, MSGBOX_DEFAULT
-	release
-	end
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_GIBLE
+	givemon SPECIES_GIBLE, 70
+	goto DragontideIsle_EventScript_GiftGiven
 
 DragontideIsle_EventScript_GiveAxew::
 	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_AXEW
-	bufferspeciesname STR_VAR_2, SPECIES_AXEW
 	givemon SPECIES_AXEW, 70
 	goto DragontideIsle_EventScript_GiftGiven
 
 DragontideIsle_EventScript_GiveDeino::
 	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_DEINO
-	bufferspeciesname STR_VAR_2, SPECIES_DEINO
 	givemon SPECIES_DEINO, 70
-	goto DragontideIsle_EventScript_GiftGiven
-
-DragontideIsle_EventScript_GiveGible::
-	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_GIBLE
-	bufferspeciesname STR_VAR_2, SPECIES_GIBLE
-	givemon SPECIES_GIBLE, 70
-	goto DragontideIsle_EventScript_GiftGiven
 
 DragontideIsle_EventScript_GiftGiven::
-	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+	call Common_EventScript_ReceiveGiftMon
 	setflag FLAG_RECEIVED_DRAGONTIDE_GIFT
-	copyvar VAR_TEMP_1, VAR_RESULT
-	playfanfare MUS_OBTAIN_ITEM
-	message DragontideIsle_Text_GotDragon
-	waitfanfare
-	waitmessage
-	waitbuttonpress
-	call_if_eq VAR_TEMP_1, MON_GIVEN_TO_PC, DragontideIsle_EventScript_SentToPC
 DragontideIsle_EventScript_DrakeLeaves::
 	msgbox DragontideIsle_Text_DrakeBye, MSGBOX_DEFAULT
 	closemessage
@@ -79,10 +62,6 @@ DragontideIsle_EventScript_DrakeLeaves::
 	fadescreen FADE_FROM_BLACK
 	release
 	end
-
-DragontideIsle_EventScript_SentToPC::
-	msgbox DragontideIsle_Text_SentToPC, MSGBOX_DEFAULT
-	return
 
 DragontideIsle_Text_DragonTamer1Intro:
 	.string "The sea raised this island, and\n"
@@ -154,28 +133,9 @@ DragontideIsle_Text_DrakeDefeat:
 
 DragontideIsle_Text_DrakeChoose:
 	.string "DRAKE: You are ready. A dragon\n"
-	.string "should sail with you. Pick one of\l"
-	.string "mine.$"
-
-DragontideIsle_Text_Axew:
-	.string "AXEW$"
-
-DragontideIsle_Text_Deino:
-	.string "DEINO$"
-
-DragontideIsle_Text_Gible:
-	.string "GIBLE$"
-
-DragontideIsle_Text_DrakeThink:
-	.string "DRAKE: No rush. A dragon is a\n"
-	.string "friend for life.$"
-
-DragontideIsle_Text_GotDragon:
-	.string "{PLAYER} obtained a {STR_VAR_2}!$"
-
-DragontideIsle_Text_SentToPC:
-	.string "Your party is full, so {STR_VAR_2}\n"
-	.string "was sent to the PC.$"
+	.string "should sail with you.\p"
+	.string "One of mine has already made up its\n"
+	.string "mind. Go on, it chose you!$"
 
 DragontideIsle_Text_DrakeBye:
 	.string "DRAKE: I'll send word to\n"

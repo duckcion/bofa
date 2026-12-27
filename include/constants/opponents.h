@@ -338,7 +338,7 @@
 #define TRAINER_EDDIE                       332
 #define TRAINER_ALLEN                       333
 #define TRAINER_TIMMY                       334
-#define TRAINER_WALLACE                     335
+#define TRAINER_CHAMPION_GARETT                     335
 #define TRAINER_ANDREW                      336
 #define TRAINER_IVAN                        337
 #define TRAINER_CLAUDE                      338
@@ -1031,6 +1031,14 @@
 #define TRAINER_ISLE_COOLTRAINER_M                       1025
 #define TRAINER_ISLE_COOLTRAINER_F                       1026
 #define TRAINER_DRAKE_DRAGONTIDE                         1027
+// optional bosses, one per split 2-8
+#define TRAINER_DORIAN                                           1028
+#define TRAINER_VESPER                                           1029
+#define TRAINER_ROYCE                                            1030
+#define TRAINER_SUKI                                             1031
+#define TRAINER_THORNE                                           1032
+#define TRAINER_CELESTE                                          1033
+#define TRAINER_RED_SHRINE                               1034
 
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, trainer ID space is capped by MAX_TRAINERS_COUNT
@@ -1041,7 +1049,7 @@
 //       (336 new free slots: 864-1199). This DOES shift every flag number after TRAINER_FLAGS_END and grows the save block by
 //       ~42 bytes, so any existing save files / savestates from before this change are no longer compatible -- start a fresh save.
 
-#define TRAINERS_COUNT                      1028
+#define TRAINERS_COUNT                      1035
 #define MAX_TRAINERS_COUNT                  1200
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 
